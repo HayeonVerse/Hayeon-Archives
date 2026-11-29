@@ -16063,6 +16063,25 @@
                 }
             },
             "updated": 1795690803398
+        },
+        "2026/November/29 - Joobin Cosmo Talk": {
+            "fingerprint": "6d0e974d4f4e58b185a8bf693b0b5c9ab7fcb19f",
+            "album": {
+                "path": "2026/November/29 - Joobin Cosmo Talk",
+                "info": {
+                    "title": "Joobin Cosmo Talk",
+                    "date": "November 29",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "20261129132335_0.png",
+                    "files": [
+                        "20261129132335_0.png"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1795962925346
         }
     }
 }
