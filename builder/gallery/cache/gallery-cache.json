@@ -16082,6 +16082,25 @@
                 }
             },
             "updated": 1795962925346
+        },
+        "2026/November/29 - Yeonji Cosmo Room Update": {
+            "fingerprint": "38053998b7cfcb44ebeba047e45693c1d1685bf7",
+            "album": {
+                "path": "2026/November/29 - Yeonji Cosmo Room Update",
+                "info": {
+                    "title": "Yeonji Cosmo Room Update",
+                    "date": "November 29",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "HYVobQ2WcAArJCM.jpg",
+                    "files": [
+                        "HYVobQ2WcAArJCM.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1796020588732
         }
     }
 }
