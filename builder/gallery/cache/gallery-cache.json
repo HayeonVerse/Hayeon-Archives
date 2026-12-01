@@ -16122,6 +16122,27 @@
                 }
             },
             "updated": 1796032267889
+        },
+        "2026/December/01 - Youtube Shorts Jake $ing": {
+            "fingerprint": "93e1b79b6c51b49c9fda0c9f593500bfec220734",
+            "album": {
+                "path": "2026/December/01 - Youtube Shorts Jake $ing",
+                "info": {
+                    "title": "Youtube Shorts Jake $ing",
+                    "date": "December 01",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [
+                        "https://www.youtube.com/shorts/SDxImv7CzZI"
+                    ],
+                    "cover": "image-hd.jpg",
+                    "files": [
+                        "image-hd.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1796115449151
         }
     }
 }
