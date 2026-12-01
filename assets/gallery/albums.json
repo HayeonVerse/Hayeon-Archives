@@ -1,5 +1,42 @@
 [
     {
+        "path": "2026/December/01 - X Post Lucky Factory Studio",
+        "info": {
+            "title": "X Post Lucky Factory Studio",
+            "date": "December 01",
+            "source": "Archive",
+            "tags": [],
+            "video": [],
+            "cover": "3F92949B-0372-4974-8D6A-553E27F2F72A.jpg",
+            "files": [
+                "3F92949B-0372-4974-8D6A-553E27F2F72A.jpg",
+                "4FDCA8B5-25EF-4F2C-92B9-A14BC3386D75.jpg",
+                "08CB1B9B-8174-424D-9371-C3A05F02292E.jpg",
+                "568D71D8-3F91-4CBA-9335-69F1BAE2E0BA.jpg",
+                "92939777-BF14-4882-AFC8-955E3099D391.jpg",
+                "D08C1651-676D-45A9-A9B9-F10530BD35A3.jpg"
+            ],
+            "coverType": "image"
+        }
+    },
+    {
+        "path": "2026/December/01 - Youtube Lucky Factory Studio",
+        "info": {
+            "title": "Youtube Lucky Factory Studio",
+            "date": "December 01",
+            "source": "Archive",
+            "tags": [],
+            "video": [
+                "https://youtu.be/D3H-2XbyuXY?si=gr00auRfyRD8QyNp"
+            ],
+            "cover": "image-hd.jpg",
+            "files": [
+                "image-hd.jpg"
+            ],
+            "coverType": "image"
+        }
+    },
+    {
         "path": "2026/December/01 - Youtube Shorts Jake $ing",
         "info": {
             "title": "Youtube Shorts Jake $ing",
