@@ -1,0 +1,675 @@
+{
+  "date": "2026-12-03",
+  "messages": [
+    {
+      "type": "hayeon",
+      "ko": "뭐해",
+      "en": "What are you doing?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "미안 촬영을 시작해버렸어 ㅋㄹㅋㄹㅋㅋㅋ",
+      "en": "Sorry, filming already started ㅋㄹㅋㄹㅋㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "첫번째 스케 끝!",
+      "en": "First schedule finished!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "곧 크리스마스네 진짜",
+      "en": "Christmas is really just around the corner."
+    },
+    {
+      "type": "hayeon",
+      "ko": "시간아 멈춰라",
+      "en": "Time, please stop!"
+    },
+    {
+      "type": "fan",
+      "ko": "정하연 크리스마스에 스케쥴잡혀라",
+      "en": "Jeong Hayeon, I hope you have a schedule on Christmas."
+    },
+    {
+      "type": "hayeon",
+      "ko": "응 이미..",
+      "en": "Yeah, I already do.."
+    },
+    {
+      "type": "fan",
+      "ko": "정하연 벌써 스물 중반을 바라보네 ...",
+      "en": "Jeong Hayeon, you're already approaching your mid twenties..."
+    },
+    {
+      "type": "hayeon",
+      "ko": "무슨소리!",
+      "en": "What are you talking about!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아직 극 초라구.",
+      "en": "I'm still at the very beginning."
+    },
+    {
+      "type": "fan",
+      "ko": "하연이 성인이라 산타할아버지 안오신대",
+      "en": "They say Santa Claus doesn't visit Hayeon anymore because she's an adult."
+    },
+    {
+      "type": "hayeon",
+      "ko": "헐",
+      "en": "No way."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그치 이제 내가 산타해야될 나이지",
+      "en": "Right, I'm at the age where I should be Santa now."
+    },
+    {
+      "type": "hayeon",
+      "ko": "옛날에",
+      "en": "Back when I was little,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "어린이집에 산타 분장한분 오셨는데",
+      "en": "someone dressed up as Santa came to my daycare,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "수염안으로",
+      "en": "and underneath his beard,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "너무 젊으신 분이 있어서",
+      "en": "I could see that he was actually a really young man."
+    },
+    {
+      "type": "hayeon",
+      "ko": "엄마한테",
+      "en": "So I told my mom,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "저사람 할아버지가 아닌데?",
+      "en": "That person isn't a grandpa, though?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이랬었는데",
+      "en": "That's what I said."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그치만 순수하게",
+      "en": "But I think, innocently enough,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "저사람은 사칭이고",
+      "en": "I believed that man was just an impostor,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "찐은 따로 있다고 믿었던것 같다",
+      "en": "and that the real Santa was someone else."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 산타 의심한 시점은",
+      "en": "The moment I started doubting Santa was when..."
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭐 가지고 싶다고 몇일을 노래 부르다가",
+      "en": "I'd been going on and on for days about something I wanted,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "크리스마스 전날 눈 꼭감고",
+      "en": "but on Christmas Eve, I squeezed my eyes shut"
+    },
+    {
+      "type": "hayeon",
+      "ko": "빌었던 소원선물은",
+      "en": "and wished for a different present."
+    },
+    {
+      "type": "hayeon",
+      "ko": "계속 노래부르던거랑 다른걸 빌었는데",
+      "en": "I wished for something other than the thing I'd been asking for all along,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "전에 말했던 물건이 왔을때",
+      "en": "but when the thing I'd mentioned before showed up,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "산타가 하루전날 바꾸는것도 못알아챈다고?",
+      "en": "I thought, 'Santa couldn't even notice that I'd changed my mind the day before?'"
+    },
+    {
+      "type": "hayeon",
+      "ko": "능력 너무 없으시네",
+      "en": "He's seriously not very capable."
+    },
+    {
+      "type": "hayeon",
+      "ko": "이러면서 의심했음",
+      "en": "That's how I started doubting him."
+    },
+    {
+      "type": "fan",
+      "ko": "여기에 산타 진짜로 있는줄 아는 웨이브 있으면 어떡하려고…ㅋㅋㅋ",
+      "en": "What if there are WAVs here who genuinely believe Santa is real…ㅋㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "요즘은 어린 친구들도 정말 똑똑하더라",
+      "en": "Kids these days are really smart, too."
+    },
+    {
+      "type": "hayeon",
+      "ko": "말도 잘하고",
+      "en": "And they're so articulate."
+    },
+    {
+      "type": "hayeon",
+      "ko": "우리땐 나뭇잎 뜯어서 요리하는척이나 했었는데..",
+      "en": "Back in our day, all we did was pick leaves and pretend to cook with them.."
+    },
+    {
+      "type": "fan",
+      "ko": "하연이 마법소녀에서 유치원이나 어린이집 가볼 생각 있어??",
+      "en": "Hayeon, would you consider visiting a kindergarten or daycare on Magical Girl??"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이거 정말 실망인데요",
+      "en": "I'm really disappointed to hear that."
+    },
+    {
+      "type": "hayeon",
+      "ko": "이미 유치원 가서 여러 어린팬들을 만들고 왔는데.",
+      "en": "I've already visited a kindergarten and made lots of little fans."
+    },
+    {
+      "type": "hayeon",
+      "ko": "기강 잡아야겠다 오랜만에",
+      "en": "I guess it's time to whip you all into shape again after all this time."
+    },
+    {
+      "type": "hayeon",
+      "ko": "마법소녀 한 회차 10번 이상 시청하고 온다 실시",
+      "en": "Your orders are to go watch the same episode of Magical Girl at least 10 times!"
+    },
+    {
+      "type": "fan",
+      "ko": "갑자기 연대책임ㅠㅠ",
+      "en": "Suddenly we're all being punished together ㅠㅠ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "동지야 잘하자 복창실시",
+      "en": "Comrades, let's do our best! Repeat after me!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아 맞아 수민이 나한테 삐졌어",
+      "en": "Oh, right. Soomin is sulking at me."
+    },
+    {
+      "type": "hayeon",
+      "ko": "삐진거 치곤 계속 말걸긴 하는데",
+      "en": "Although she keeps talking to me for someone who's supposedly upset."
+    },
+    {
+      "type": "hayeon",
+      "ko": "말론 삐졌대",
+      "en": "She says she's upset, though."
+    },
+    {
+      "type": "hayeon",
+      "ko": "100일의 거밋말 스포했다고",
+      "en": "Because I spoiled One Hundred Days of Lies for her."
+    },
+    {
+      "type": "hayeon",
+      "ko": "사실 거짓정보 좀 섞어서 말한건데",
+      "en": "Actually, I mixed in some fake information when I told her."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋ 바보",
+      "en": "ㅋ Silly."
+    },
+    {
+      "type": "hayeon",
+      "ko": "나도 스포 진짜 싫어하구",
+      "en": "I really hate spoilers too,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "짜증나는데",
+      "en": "and they annoy me,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "수민이 짜증난거 보고싶어서",
+      "en": "but I wanted to see Soomin get annoyed,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "해봤어 ㅋ",
+      "en": "so I tried it ㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "너무 악랄한가",
+      "en": "Was that too evil of me?"
+    },
+    {
+      "type": "fan",
+      "ko": "근데 오늘 밥도 같이 먹는거 아니야??",
+      "en": "But aren't you eating together today, too??"
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 다른 스케 가야해서",
+      "en": "I have to go to another schedule,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "같이 못먹는다 했더니",
+      "en": "so when I told her we couldn't eat together,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "너랑 먹을생각에 아침부터 신났는데 너무하다",
+      "en": "she said, 'I was excited since this morning thinking about eating with you. That's so mean.'"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이러면서 또삐짐",
+      "en": "And then she sulked again."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 계속",
+      "en": "I kept asking her,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "수민아 내가 뭘하면 너의 화가 풀릴까",
+      "en": "'Soomin, what can I do to make you stop being mad?'"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이거해줘? 이거해줘?",
+      "en": "'Should I do this for you? Should I do that for you?'"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이래도",
+      "en": "But even then,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "다 시러",
+      "en": "she says, 'I don't want any of it.'"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이러는데",
+      "en": "That's what she says."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아무것도 안하면 또 그거대로 삐지고",
+      "en": "But if I don't do anything, she gets upset about that too."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아주 어려운 여자야",
+      "en": "She's a very difficult woman."
+    },
+    {
+      "type": "fan",
+      "ko": "너도 여자이상형 알려줘",
+      "en": "Tell us your ideal type of woman, too."
+    },
+    {
+      "type": "hayeon",
+      "ko": "여자이상형?",
+      "en": "My ideal type of woman?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "똑똑하게 사는사람",
+      "en": "Someone who lives wisely."
+    },
+    {
+      "type": "fan",
+      "ko": "갓생사는사람?",
+      "en": "Someone who lives a productive, put together life?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그런건 아닌데",
+      "en": "Not exactly that."
+    },
+    {
+      "type": "hayeon",
+      "ko": "본인 인생을 잘 이끌어가는 사람",
+      "en": "Someone who knows how to steer their own life well."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그리고 향 좋은 여자",
+      "en": "And a woman who smells nice."
+    },
+    {
+      "type": "fan",
+      "ko": "하연이의 이상형은 거울 속 자기 자신인 것 같아ㅋㅋㅋㅋㅋㅋㄹㅋㄹㄹㅋㄹㅋ",
+      "en": "I think Hayeon's ideal type is her own reflection in the mirror ㅋㅋㅋㅋㅋㅋㄹㅋㄹㄹㅋㄹㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "근데 맞아",
+      "en": "But that's true."
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 나랑 비슷한 성격 인생",
+      "en": "I think I'd like to be closer to a woman"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그런 여자랑 더 가까이 있고싶은듯",
+      "en": "who has a personality and way of life similar to mine."
+    },
+    {
+      "type": "fan",
+      "ko": "수민이의 이상형과 같아",
+      "en": "That's the same as Soomin's ideal type."
+    },
+    {
+      "type": "hayeon",
+      "ko": "헐",
+      "en": "Whoa."
+    },
+    {
+      "type": "hayeon",
+      "ko": "수민이는 초등학생이 이상형이네",
+      "en": "So Soomin's ideal type is an elementary school student."
+    },
+    {
+      "type": "hayeon",
+      "ko": "얼마나 유치해야되는겨~",
+      "en": "Just how childish does someone have to be~"
+    },
+    {
+      "type": "fan",
+      "ko": "한국 와서 대방어는 먹었니 먹고싶어했잖아",
+      "en": "Have you had winter yellowtail since you got back to Korea? You said you wanted some."
+    },
+    {
+      "type": "hayeon",
+      "ko": "와 맞아",
+      "en": "Oh, right!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "한국 도착하자마자",
+      "en": "As soon as I arrived in Korea,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "졸리고 배도 안고픈데",
+      "en": "I was sleepy and wasn't even hungry,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "1인 대방어 세트 야무지게 시켜서",
+      "en": "but I ordered myself a whole winter yellowtail set"
+    },
+    {
+      "type": "hayeon",
+      "ko": "억지로 막 먹고 잤어",
+      "en": "and forced myself to eat it before going to bed."
+    },
+    {
+      "type": "hayeon",
+      "ko": "꼭 먹어야될것 같았엌ㅋㄹㄹㅋㅋ",
+      "en": "I felt like I absolutely had to eat it ㅋㄹㄹㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "오늘은 생새우 먹어야쥥",
+      "en": "Today, I'm gonna eat raw shrimp."
+    },
+    {
+      "type": "fan",
+      "ko": "근데 하여니 한국 오니까 날씨 확 조아졌어 엄청 추웠는데",
+      "en": "By the way, the weather got so much nicer when you came back to Korea, Hayeon. It was really cold before."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그치",
+      "en": "Right?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 Y/n추워하니까 온도 살짝높이세요.",
+      "en": "I told them, 'Y/n is feeling cold, so please turn the temperature up a little.'"
+    },
+    {
+      "type": "hayeon",
+      "ko": "배고프다..",
+      "en": "I'm hungry.."
+    },
+    {
+      "type": "hayeon",
+      "ko": "지금 시차적응 못해서",
+      "en": "I still haven't adjusted to the time difference,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "일찍자고 일찍일어나서",
+      "en": "so I've been going to bed early and waking up early."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아침에 닭발에 오겹살 먹고",
+      "en": "I had chicken feet and pork belly for breakfast,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㅋ",
+      "en": "ㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "배벌러서 아무것도 못먹다가",
+      "en": "I was so full that I couldn't eat anything for a while,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이짬 배고파서 저녁먹고",
+      "en": "but I got hungry around this time, so I had dinner."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아 닭발에 오삼겹에 우삼겹된찌",
+      "en": "Oh, and I had chicken feet, spicy stir-fried pork belly, and soybean paste stew with beef brisket."
+    },
+    {
+      "type": "hayeon",
+      "ko": "이렇게 먹었다",
+      "en": "That's what I ate."
+    },
+    {
+      "type": "hayeon",
+      "ko": "진짜 야무짐",
+      "en": "I really had a proper feast."
+    },
+    {
+      "type": "hayeon",
+      "ko": "꽃게 무침도 먹어봐야되고",
+      "en": "I also have to try marinated raw blue crab."
+    },
+    {
+      "type": "hayeon",
+      "ko": "먹기만해도 바쁘다",
+      "en": "I'm busy just trying to eat everything."
+    },
+    {
+      "type": "fan",
+      "ko": "하연이는 디저트는 별로 안 좋아하나 요즘 머랭롤 유행이던데",
+      "en": "Does Hayeon not really like desserts? Meringue rolls are trendy these days."
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 그런건 안땡기던데",
+      "en": "I don't really crave things like that."
+    },
+    {
+      "type": "hayeon",
+      "ko": "김채원 맨날 디저트 먹고",
+      "en": "Kim Chaewon is always eating desserts,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그러는거 보면",
+      "en": "and whenever I see her doing that,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "와우",
+      "en": "I'm like, wow."
+    },
+    {
+      "type": "hayeon",
+      "ko": "채원이 별로 없는 미담 하나 말하자면 ㅋ",
+      "en": "Let me tell you one of the few heartwarming stories about Chaewon ㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋ",
+      "en": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "미국에서 내가",
+      "en": "When we were in the US,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "진짜 오랜만에",
+      "en": "I said for the first time in ages"
+    },
+    {
+      "type": "hayeon",
+      "ko": "딸기케이크 먹고싶다고 아침에 얘기했는데",
+      "en": "that morning that I wanted strawberry cake."
+    },
+    {
+      "type": "hayeon",
+      "ko": "스케끝나고 호텔 왔는데",
+      "en": "After our schedule, I came back to the hotel,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "책상에 까만거 보라고!!! 이러는거",
+      "en": "and she was like, 'Look at the black thing on the desk!!!'"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아니 뭔데 안본다고 너 이상한거지 또",
+      "en": "I was like, 'What is it? I'm not looking. You're being weird again.'"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이러고 봤는데 딸기 케이크 사놓음",
+      "en": "But when I finally looked, she'd bought me a strawberry cake."
+    },
+    {
+      "type": "hayeon",
+      "ko": "갬동썰",
+      "en": "A touching story."
+    },
+    {
+      "type": "fan",
+      "ko": "그거 언제나처럼 자기가 먹고 싶어서 먹다 남은거 아냐? ㅠㅠ",
+      "en": "Wasn't that just something she wanted to eat herself, like always, and then left some for you? ㅠㅠ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "엥 근데 그거 맞는듯",
+      "en": "Huh, actually, I think that's right."
+    },
+    {
+      "type": "hayeon",
+      "ko": "이미 지가 반 먹은거",
+      "en": "She'd already eaten half of it herself,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "짬처리한거같기도 하고",
+      "en": "so maybe she was just dumping the leftovers on me."
+    },
+    {
+      "type": "hayeon",
+      "ko": "암튼 날 생각해줬다는 그 마음이 귀여우니까~",
+      "en": "Anyway, it's cute that she thought of me at all~"
+    },
+    {
+      "type": "fan",
+      "ko": "??:배불러... 하연이 줘야겠다",
+      "en": "??: I'm full... I should give this to Hayeon."
+    },
+    {
+      "type": "hayeon",
+      "ko": "김채원 내 코톡하지",
+      "en": "Kim Chaewon, don't CoTalk me."
+    },
+    {
+      "type": "hayeon",
+      "ko": "똑같은데",
+      "en": "That's exactly what you did, though."
+    },
+    {
+      "type": "hayeon",
+      "ko": "암튼 김수민 옆에서",
+      "en": "Anyway, Soomin is next to me,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "100일의거짓말 또 보고있으니까",
+      "en": "watching One Hundred Days of Lies again,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "스포 또 해주고",
+      "en": "so I'll spoil it for her again"
+    },
+    {
+      "type": "hayeon",
+      "ko": "자면서 가야겠다",
+      "en": "and then go to sleep."
+    },
+    {
+      "type": "hayeon",
+      "ko": "안뇽 나 자께",
+      "en": "Byeee, I'm going to sleep."
+    },
+    {
+      "type": "hayeon",
+      "ko": "하랑해❤️❤️",
+      "en": "Haranghae❤️❤️"
+    }
+  ]
+}
