@@ -16227,6 +16227,28 @@
                 }
             },
             "updated": 1796263328790
+        },
+        "2026/December/05 - Cosmo Blog KGMA Behind": {
+            "fingerprint": "ec2b2e5dfb43b4af64f22feee1518d23b0e9662e",
+            "album": {
+                "path": "2026/December/05 - Cosmo Blog KGMA Behind",
+                "info": {
+                    "title": "Cosmo Blog KGMA Behind",
+                    "date": "December 05",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "ec89f573-22f6-47a7-a51d-4ffacd6e6426.png",
+                    "files": [
+                        "ec89f573-22f6-47a7-a51d-4ffacd6e6426.png",
+                        "f84208ae-e07e-446c-9c4d-9a18d2294f6d.png",
+                        "IMG_3400.jpg",
+                        "IMG_3401.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1796473795956
         }
     }
 }
