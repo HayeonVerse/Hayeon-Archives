@@ -1,0 +1,564 @@
+{
+  "date": "2024-01-30",
+      "credit": {
+    "label": "CREDIT",
+    "name": "@Ramen_SSS",
+    "url": "https://x.com/Ramen_SSS"
+},
+      "notices": [
+      {
+      "icon": "🕒",
+      "type": "event",
+      "text": "Later that day, Hayeon came back to Fromm",
+      "position": 65
+    },
+    {
+      "icon": "🌙",
+      "type": "event",
+      "text": "this message continued past midnight and is included in January 31.",
+      "position": 156
+    }
+],
+  "messages": [
+    {
+      "type": "hayeon",
+      "ko": "안농",
+      "en": "Hiii"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 등장하였다",
+      "en": "I have arrived."
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭐하고 있었느냐",
+      "en": "What were you doing?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "😌",
+      "en": "😌"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그래그래",
+      "en": "Alright, alright."
+    },
+    {
+      "type": "hayeon",
+      "ko": "오늘도 알차게 보냈구만",
+      "en": "You had another productive day."
+    },
+    {
+      "type": "hayeon",
+      "ko": "나는 오늘을 제대로 보내지 못하였다",
+      "en": "I, on the other hand, didn’t make good use of today."
+    },
+    {
+      "type": "hayeon",
+      "ko": "하…",
+      "en": "Ha…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "하루종일 너생각만 나서 아무것도 할수없었다",
+      "en": "I couldn’t do anything because I thought about you all day."
+    },
+    {
+      "type": "hayeon",
+      "ko": "언제쯤이면 내 머리속에서 나갈생각인거냐",
+      "en": "When are you planning to leave my mind?"
+    },
+    {
+      "type": "hayeon",
+      "ko": " 대답해!!",
+      "en": "Answer me!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그래",
+      "en": "Alright."
+    },
+    {
+      "type": "hayeon",
+      "ko": "평생있거라",
+      "en": "Stay there forever."
+    },
+    {
+      "type": "hayeon",
+      "ko": "허허헛",
+      "en": "Hehehe."
+    },
+    {
+      "type": "hayeon",
+      "ko": "왜요",
+      "en": "Why?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "매일 다른컨셉",
+      "en": "A different concept every day."
+    },
+    {
+      "type": "hayeon",
+      "ko": "재밌잖아요 ㅎ",
+      "en": "It’s fun, you know ㅎ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "컨셉이 고갈될때까지",
+      "en": "We’ll keep going until we run out of concepts."
+    },
+    {
+      "type": "hayeon",
+      "ko": "반복한다",
+      "en": "And repeat."
+    },
+    {
+      "type": "hayeon",
+      "ko": "원래 개그의 3요소에 ",
+      "en": "Repetition is one of"
+    },
+    {
+      "type": "hayeon",
+      "ko": "반복이 있는것이다",
+      "en": "the three elements of comedy."
+    },
+    {
+      "type": "hayeon",
+      "ko": "좋다",
+      "en": "Sounds good."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그럼 내일 컨셉",
+      "en": "Then I’ll take suggestions"
+    },
+    {
+      "type": "hayeon",
+      "ko": "추천받을게요 ",
+      "en": "for tomorrow’s concept."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅇㅋ 마음속에",
+      "en": "Okay, I’ve"
+    },
+    {
+      "type": "hayeon",
+      "ko": "정했으",
+      "en": "decided in my heart."
+    },
+    {
+      "type": "hayeon",
+      "ko": "이렇게 대화하는게 하루의\n마무리를",
+      "en": "Talking with you like this"
+    },
+    {
+      "type": "hayeon",
+      "ko": "당신이랑 하는것같아서",
+      "en": "feels like I’m wrapping up my day with you,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "좋아영",
+      "en": "and I like it."
+    },
+    {
+      "type": "hayeon",
+      "ko": "에이 머가 피곤해",
+      "en": "Aw, what do you mean I’m tired?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이게 나의 에너지를 채워준다니까요",
+      "en": "This is what recharges my energy."
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 늘 웨이브만 생각한다는거",
+      "en": "Don’t forget that I’m always thinking of WAV,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "잊지말구",
+      "en": "okay?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "콘서트에서 곧보는데…..",
+      "en": "We’ll see each other at the concert soon….."
+    },
+    {
+      "type": "hayeon",
+      "ko": "진짜 조타",
+      "en": "I’m really happy."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 가끔 힐링하러",
+      "en": "Whenever I come here"
+    },
+    {
+      "type": "hayeon",
+      "ko": "올때마다",
+      "en": "to recharge,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "잘 놀아줘서",
+      "en": "you always have fun with me,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "고마운마음뿐~~",
+      "en": "so I’m just grateful~~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "진짜러",
+      "en": "Seriously."
+    },
+    {
+      "type": "hayeon",
+      "ko": "일상 보내다가",
+      "en": "When I’m going about my daily life"
+    },
+    {
+      "type": "hayeon",
+      "ko": "여기오면 내사람들이",
+      "en": "and come here, my people"
+    },
+    {
+      "type": "hayeon",
+      "ko": "좋은얘기",
+      "en": "say such nice things,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "해주니까 고맙죠",
+      "en": "so of course I’m grateful."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아 내 목표",
+      "en": "Ah, I have a goal"
+    },
+    {
+      "type": "hayeon",
+      "ko": "생겼는데",
+      "en": "now."
+    },
+    {
+      "type": "hayeon",
+      "ko": "어디가서 정하연 팬이라고 말해도 안부끄러운",
+      "en": "To become an artist that you can proudly say you’re a Jeong Hayeon fan of"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아티스트가 되기",
+      "en": "without feeling embarrassed."
+    },
+    {
+      "type": "hayeon",
+      "ko": "올해안에 이루도록 노력 해볼게여 ㅎㅎㅎ",
+      "en": "I’ll try to make it happen this year ㅎㅎㅎ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅎㅎ 그동안",
+      "en": "ㅎㅎ In the meantime,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "제말 잘들으면서 옆에있는",
+      "en": "listen to me well and stay by my side,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "육각이들이 되길^^",
+      "en": "my little hexagons^^"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅌㅌㅎㅋㄹㅋㅎㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㄹ육각이랰ㅋㄹㅋㅎㅋㄹㅋㄹㅋㄹㅋㄹ",
+      "en": "ㅌㅌㅎㅋㄹㅋㅎㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㄹThey’re called hexagons ㅋㄹㅋㅎㅋㄹㅋㄹㅋㄹㅋㄹ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "육각이들 ",
+      "en": "My hexagons"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그래서 피카츄 입는다구요?",
+      "en": "So you’re saying you’ll wear Pikachu?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅌㅎㅎㅋㄹㄹㅋㄹㅋㄹㅋㄹㅋㄹ",
+      "en": "ㅌㅎㅎㅋㄹㄹㅋㄹㅋㄹㅋㄹㅋㄹ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그럼 진짜\n시강일텐데",
+      "en": "Then you’d really\nsteal the show."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㅎㄹㅋㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹ",
+      "en": "ㅋㅎㄹㅋㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "무대도중",
+      "en": "In the middle of the performance,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "삐까삐까 까지하면 인정",
+      "en": "if you even do “Pika Pika,” I’ll give you credit."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㅎㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋ",
+      "en": "ㅋㅎㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "으어",
+      "en": "Ughh."
+    },
+    {
+      "type": "hayeon",
+      "ko": "이만 전 가봐야할것 가타요………",
+      "en": "I think I should get going now………"
+    },
+    {
+      "type": "hayeon",
+      "ko": "가기싫지만 다들 내일을 위해..",
+      "en": "I don’t want to leave, but we all have tomorrow to think about.."
+    },
+    {
+      "type": "hayeon",
+      "ko": " 잘자요❤️",
+      "en": "Good night❤️"
+    },
+    {
+      "type": "hayeon",
+      "ko": "치링치링 큐티하연공주 등장!",
+      "en": "Chirring-chirring, cute Princess Hayeon has arrived!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "모하구이떠떠영?",
+      "en": "What are you doooing?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "공주 컨셉이라닁!",
+      "en": "A princess concept, you say?!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 원래 공준뎁",
+      "en": "But I’m a princess already."
+    },
+    {
+      "type": "hayeon",
+      "ko": "움 나눈",
+      "en": "Um, I"
+    },
+    {
+      "type": "hayeon",
+      "ko": "공주답게",
+      "en": "like a proper princess,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "티한잔과 ",
+      "en": "had a cup of tea"
+    },
+    {
+      "type": "hayeon",
+      "ko": "교양책을 읽다와써요!",
+      "en": "and read an educational book!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "진정한공주가 되는법은 넘 어려웡",
+      "en": "It’s so hard to learn how to become a true princess."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아 지굼 ",
+      "en": "Ah, right now,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이웃나라 공듀 린씨가 놀러와서",
+      "en": "Princess Lynn from the neighboring kingdom came to visit,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "얘기중이여썽",
+      "en": "so we were chatting."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그그",
+      "en": "Oh, that…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "저번에내가 말한 마법의 다이어트물은",
+      "en": "That magical diet potion I told you about last time—"
+    },
+    {
+      "type": "hayeon",
+      "ko": "준비 되썽?",
+      "en": "is it ready?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "마법의성에 가서 구해오라 해짜낭!",
+      "en": "I told you to go get it from the magic castle!"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 쿠팡에서 시켰는데 ",
+      "en": "🌊 I ordered it from Coupang,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "\n\n..현명한 신하군..",
+      "en": "\n\n..What a wise subject.."
+    },
+    {
+      "type": "hayeon",
+      "ko": "훔 야식추천이라…",
+      "en": "Hmm, a late-night snack recommendation…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그럼 루비루비성에서 공수해온 치즈로 만든 치즈볼 어떠냥!",
+      "en": "Then how about cheese balls made with cheese brought in from Ruby Ruby Castle!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "오프도스테이지 직캠 봤다구요?",
+      "en": "You watched the Off the Stage fancam?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "…ㅋ",
+      "en": "…ㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "크흠",
+      "en": "Ahem."
+    },
+    {
+      "type": "hayeon",
+      "ko": "영상은 이쁘게 잘찍어주셨지만 ..! ",
+      "en": "The video was filmed beautifully, but ..!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "킹받는 나의얼굴을 차마",
+      "en": "I just couldn’t bring myself to look at"
+    },
+    {
+      "type": "hayeon",
+      "ko": "보지못하였다",
+      "en": "my annoyingly funny face."
+    },
+    {
+      "type": "hayeon",
+      "ko": "귀엽게 봐줬다면",
+      "en": "If you thought it was cute,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "당신은 천사~",
+      "en": "you’re an angel~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "공주빔을 맞아라 뿅",
+      "en": "Take this princess beam! Pew!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아맞다",
+      "en": "Oh, right."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내방 구석에사는 철수라는",
+      "en": "There’s a mouse named Cheolsu"
+    },
+    {
+      "type": "hayeon",
+      "ko": "쥐는 ",
+      "en": "that lives in the corner of my room."
+    },
+    {
+      "type": "hayeon",
+      "ko": "마차를 끌기로 정했니?",
+      "en": "Have you decided to pull my carriage?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그럼 너는 내 아침을 준비하렴~",
+      "en": "Then you can prepare my breakfast~"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 철수 말고 영희가 끈다던데",
+      "en": "🌊 I heard Younghee was pulling it, not Cheolsu."
+    },
+    {
+      "type": "hayeon",
+      "ko": "\n\n아 그래그래 오키~",
+      "en": "\n\nAh, right, right. Okay~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아니 우리지금",
+      "en": "Wait, we’re"
+    },
+    {
+      "type": "hayeon",
+      "ko": "마법의세상에 들어와있는거 잖아요",
+      "en": "in a magical world right now."
+    },
+    {
+      "type": "hayeon",
+      "ko": "NG",
+      "en": "NG"
+    },
+    {
+      "type": "hayeon",
+      "ko": "집중하세요;",
+      "en": "Please focus;"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뿅",
+      "en": "Pew!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "너의 초능력은 뭐니",
+      "en": "What is your superpower?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "골라바",
+      "en": "Pick one."
+    }
+  ]
+}
