@@ -1339,7 +1339,7 @@
             "updated": 1788699215602
         },
         "2024/February/06 - Fromm": {
-            "fingerprint": "f1a9cac8498752c14ecb2c5c948f356b98385c0d",
+            "fingerprint": "c2793c5bb1ea43a8dd514a73d4ffda709796900a",
             "album": {
                 "path": "2024/February/06 - Fromm",
                 "info": {
@@ -1348,15 +1348,15 @@
                     "source": "Archive",
                     "tags": [],
                     "video": [],
-                    "cover": "GFqL_rwXsAApjgb.jpg",
+                    "cover": "image-01.jpg",
                     "files": [
-                        "20240206 Video.mp4",
-                        "GFqL_rwXsAApjgb.jpg"
+                        "image-01.jpg",
+                        "video-01.mp4"
                     ],
                     "coverType": "image"
                 }
             },
-            "updated": 1788699215605
+            "updated": 1796618451990
         },
         "2024/February/08 - Fromm": {
             "fingerprint": "1712c97ac47a9a4144fabc95e7b4901f7f82660d",
