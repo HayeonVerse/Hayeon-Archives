@@ -1,0 +1,631 @@
+{
+  "date": "2024-02-11",
+                          "credit": {
+    "label": "CREDIT",
+    "name": "@Ramen_SSS",
+    "url": "https://x.com/Ramen_SSS"
+},
+    "notices": [
+  {
+    "icon": "🖼️",
+    "type": "event",
+    "text": "Hayeon changed her Fromm profile picture.",
+    "image": "pfp.jpg",
+    "position": 50
+  },
+    {
+    "icon": "🖼️",
+    "type": "event",
+    "text": "Hayeon changed her Fromm background profile picture.",
+    "image": "fbg.jpg",
+    "position": 50
+  }
+],
+  "messages": [
+    {
+      "type": "hayeon",
+      "ko": "뭐해요",
+      "en": "What are you doing?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 치킨 먹어썽",
+      "en": "I'm eating chicken"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뿌…",
+      "en": "Bbur…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뿌링뿌링…",
+      "en": "Bbur-ing Bbur-ing…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "치즈…볼까지….",
+      "en": "Even cheese balls…. "
+    },
+    {
+      "type": "hayeon",
+      "ko": "히히",
+      "en": "Hehe"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 하연이 먼가 치즈볼같음",
+      "en": "🌊 Hayeon kind of looks like a cheese ball"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭔가 칭찬같으면서도…참이게 애매하네",
+      "en": "It kind of sounds like a compliment, but… it's really ambiguous."
+    },
+    {
+      "type": "hayeon",
+      "ko": "치즈볼이 오늘보니",
+      "en": "I noticed today that cheese balls"
+    },
+    {
+      "type": "hayeon",
+      "ko": "많이 동그랗던데….",
+      "en": "were really round…. "
+    },
+    {
+      "type": "hayeon",
+      "ko": "근데 나 진짜",
+      "en": "But seriously, I"
+    },
+    {
+      "type": "hayeon",
+      "ko": "깜짝놀랄정도로",
+      "en": "to a surprising degree,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "살이 잘늘어나",
+      "en": "gain weight really easily"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나중에 보여줄게",
+      "en": "I'll show you later"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아 넘추한가 ㅋ",
+      "en": "Ah, is that too embarrassing? ㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아니 진짜",
+      "en": "No, seriously"
+    },
+    {
+      "type": "hayeon",
+      "ko": "마유언니가 나랑 설날에 같이 다이어트하자고",
+      "en": "Mayu unnie said we should go on a diet together for Lunar New Year"
+    },
+    {
+      "type": "hayeon",
+      "ko": "했으면서",
+      "en": "and then"
+    },
+    {
+      "type": "hayeon",
+      "ko": "갑자기 톡와서",
+      "en": "all of a sudden she texted me"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 포기 다이어트",
+      "en": "saying, 'I'm giving up. Dieting.'"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이러구 설날끝나고 다이어트 같이하재",
+      "en": "Then she said we'd diet together after the holiday ended"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그래서 치킨먹은거야",
+      "en": "So that's why I ate chicken"
+    },
+    {
+      "type": "hayeon",
+      "ko": "진짜로",
+      "en": "For real"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㅋㅋㅋㄹㄹㄹㄹㅋㄹ",
+      "en": "ㅋㅋㅋㅋㄹㄹㄹㄹㅋㄹ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "언니들한테",
+      "en": "I told the unnies"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 반쪽돼서와도",
+      "en": "Even if I come back half my size,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "놀라지 말라했는데",
+      "en": "don't be surprised"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅎㅎㅎ…",
+      "en": "ㅎㅎㅎ…"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 반쪽이 늘어서...",
+      "en": "🌊 So you gained half a…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그정돈 아니라고",
+      "en": "It's not that much."
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 ㅋㅋㅋㅋㅋㅋ 아맞다 하연이 소현이한테 나 보고싶다고 울지마요 이랬다며 엌ㅋㅋㅋㅋㅋㅋ",
+      "en": "🌊 ㅋㅋㅋㅋㅋㅋ Oh right, I heard you told Sohyun, 'Don't cry because you miss me' lolㅋㅋㅋㅋㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "웅 나 지금 언니들 한명씩 플러팅하는중",
+      "en": "Yeah, I'm flirting with each of the unnies right now."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 보여준다했지 다꼬시는거 ㅋ",
+      "en": "I told you I'd show you, I'd flirt with everyone ㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": " 한테는 매일 하는중이라~😉❤️",
+      "en": "I've been doing that to you every day~😉❤️"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 하는중이었어?!",
+      "en": "🌊 You were doing it already?!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "봐봐 하는줄도 모르는새 이미 넘어 왔잖아ㅋ 이게 진정한 고수",
+      "en": "See? Before you even realized I was doing it, you'd already fallen for me ㅋ That's what a real pro is."
+    },
+    {
+      "type": "hayeon",
+      "ko": "요즘막",
+      "en": "These days, like…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "해가 나로 보이거나",
+      "en": "does the sun ever look like me"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그러진 않아?",
+      "en": "or anything?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "텔레토비 동산 누구냐",
+      "en": "Who's the one on Teletubby hill?"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 에이 오바다. 길가다가 하연이 사진 도배된 곳이 종종 보이길래 가봤더니 꽃집이고 뭐 그정도",
+      "en": "🌊 Come on, that's an exaggeration. Sometimes I see a place covered in Hayeon's photos while walking by, so I go check it out and it's just a flower shop, that kind of thing"
+    },
+    {
+      "type": "hayeon",
+      "ko": "스며들었네",
+      "en": "I've sunk in"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭐",
+      "en": "What…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "어떡하냐 진짜",
+      "en": "What am I supposed to do, seriously?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "킹받는 말들이 많이오네",
+      "en": "I'm getting a lot of irritating comments"
+    },
+    {
+      "type": "hayeon",
+      "ko": "누구닮은거임",
+      "en": "Who am I supposed to look like?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나?",
+      "en": "Me?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "😘",
+      "en": "😘"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 요즘 전기 쓰기 아까워서 천장에 하연이 사진 붙이니까 너무 밝더라",
+      "en": "🌊 These days electricity is so expensive that I put Hayeon's photo on the ceiling, and it got really bright"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그 방법이 있었네 그런꿀팁은 바로바로 남기라구",
+      "en": "So that's the trick! You should share those useful tips right away."
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 프사 배사 바꾼거 어때",
+      "en": "What do you think of my new profile and background photos?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이제 좀 섹시해?",
+      "en": "Am I a little sexy now?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아 왜",
+      "en": "Ah, why?"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 빛밖에 안보이는데?",
+      "en": "🌊 I can only see light?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "합격",
+      "en": "Approved."
+    },
+    {
+      "type": "hayeon",
+      "ko": "지금 육각단 뭐하나?",
+      "en": "What's Hexagon up to now?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "배우라고",
+      "en": "Learn from that."
+    },
+    {
+      "type": "hayeon",
+      "ko": "저런걸",
+      "en": "That kind of thing"
+    },
+    {
+      "type": "hayeon",
+      "ko": "조아조아",
+      "en": "Good, good"
+    },
+    {
+      "type": "hayeon",
+      "ko": "더욱 분발하도록",
+      "en": "Try even harder"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅎㄹㅋㅋㄹㄹㅋㅋㄹㄹㅋㅋㄹ",
+      "en": "ㅎㄹㅋㅋㄹㄹㅋㅋㄹㄹㅋㅋㄹ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 좋아하는 색이 뭐라고!?",
+      "en": "What is my favorite color!?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "연보라;;;",
+      "en": "Light purple;;;"
+    },
+    {
+      "type": "hayeon",
+      "ko": "진짜 정확히 한명만 맞춤",
+      "en": "Only one person got it exactly right"
+    },
+    {
+      "type": "hayeon",
+      "ko": "어떻게그래!!!",
+      "en": "How could you!!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "변명이 가지각색이네…",
+      "en": "The excuses are all so different…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "자 다음문제",
+      "en": "Okay, next question"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 좋아하는 음식!!!!",
+      "en": "What's my favorite food!!!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "오이스무디 제외 다 정답~🤍",
+      "en": "Everything except an oy-smoothie is correct~🤍"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그니까",
+      "en": "Exactly"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이걸틀리네",
+      "en": "And you got this wrong"
+    },
+    {
+      "type": "hayeon",
+      "ko": "자자 다음",
+      "en": "Okay, okay, next"
+    },
+    {
+      "type": "hayeon",
+      "ko": "하연이가 미래에 낼 솔로곡 타이틀제목은??",
+      "en": "What will be the title of the solo song Hayeon releases in the future??"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아임큐티걸",
+      "en": "I'm a Cutie Girl"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이거일걸",
+      "en": "I think it'll be this"
+    },
+    {
+      "type": "hayeon",
+      "ko": "미안 나도 헷갈리네",
+      "en": "Sorry, even I'm confused"
+    },
+    {
+      "type": "hayeon",
+      "ko": "패스!",
+      "en": "Pass!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㄹㅋㅎㅋㅋㅎㅋㄹㅎㅋㄹㅋ",
+      "en": "ㅋㄹㄹㅋㅎㅋㅋㅎㅋㄹㅎㅋㄹㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내맘이야!!ㅋㅋㅋㅅㅅㅋㅅㅎㄹ",
+      "en": "It's up to me!!ㅋㅋㅋㅅㅅㅋㅅㅎㄹ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이거 모르는신입 꽤많아",
+      "en": "There are quite a few newbies who don't know this"
+    },
+    {
+      "type": "hayeon",
+      "ko": "육각단의 뜻은???",
+      "en": "What does Hexagon mean???"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 정하연 얼굴 육각형이란 뜻",
+      "en": "🌊 It means Jeong Hayeon's face is a hexagon"
+    },
+    {
+      "type": "hayeon",
+      "ko": "응 경고",
+      "en": "Yep, that's a warning."
+    },
+    {
+      "type": "hayeon",
+      "ko": "바로 완.벽.한 육각형아이돌 정하연을 좋아하는 육각형 면모를 갖춘팬들의 이름이다.",
+      "en": "It's the name for fans with all six sides of a hexagon, who love Jeong Hayeon, the perfectly. perfect. hexagonal idol."
+    },
+    {
+      "type": "hayeon",
+      "ko": "기억하도록",
+      "en": "Remember that"
+    },
+    {
+      "type": "hayeon",
+      "ko": "하얀단은 살짝 서브개념인데 육각단 안에 사랑스러운 킹받지 않는 분들을 하얀단으로 부르기로 했어요^^",
+      "en": "Hayan-dan is kind of a sub-group, and we decided to call the lovely, non-irritating people within Hexagon Hayan-dan^^"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 하얀단은 이름만 있고 단원은 없다는데 맞나요?",
+      "en": "🌊 I heard Hayan-dan only exists in name and has no members. Is that true?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "누가그래.",
+      "en": "Who says that?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "얼마나 많은뎅~ 움뫄",
+      "en": "There are so many~ mwah"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나가지고 싸우지마앙",
+      "en": "Don't fight over meee"
+    },
+    {
+      "type": "hayeon",
+      "ko": "곤란행!",
+      "en": "I'm in a difficult position!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "미안미안미안",
+      "en": "Sorry, sorry, sorry"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㄹㅋㅎㅋㅎㅋㅎㅋㅎㅋㅎㅋㄹㅋ",
+      "en": "ㄹㅋㅎㅋㅎㅋㅎㅋㅎㅋㅎㅋㄹㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "다 맞은사람??",
+      "en": "Who got them all right??"
+    },
+    {
+      "type": "hayeon",
+      "ko": "칭찬해요를 드리겠습니다",
+      "en": "I'll give you a 'Good job'"
+    },
+    {
+      "type": "hayeon",
+      "ko": "다틀린사람은 경고~ 알자나~",
+      "en": "If you got them all wrong, that's a warning~ You know~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아니 칭찬해요가",
+      "en": "No, a 'Good job' is"
+    },
+    {
+      "type": "hayeon",
+      "ko": "얼마나 큰상인데 그래",
+      "en": "such a huge award, you know"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이거 받은사람 별로 없어~",
+      "en": "Not many people have received this~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "완전 대박인거야~~",
+      "en": "It's seriously amazing~~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "Y/n",
+      "en": "Y/n"
+    },
+    {
+      "type": "hayeon",
+      "ko": "영혼 가득임 ",
+      "en": "I'm saying this with all my soul"
+    },
+    {
+      "type": "hayeon",
+      "ko": "오해 ㄴㄴ",
+      "en": "Don't misunderstand ㄴㄴ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㅋㄹㅋㄹㅋㄹㄹㅋㄹㅋㅋㄹ",
+      "en": "ㅋㅋㄹㅋㄹㅋㄹㄹㅋㄹㅋㅋㄹ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "연휴때 나랑 얘기하니까 재밌지??????",
+      "en": "It's fun talking with me during the holiday, right??????"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나두~❤️",
+      "en": "Me too~❤️"
+    },
+    {
+      "type": "hayeon",
+      "ko": "시간 순삭치킨",
+      "en": "Time flies like instant chicken"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㅎㅋㅎㅋㄹㅋㄹㄹㄹㄹㄹ",
+      "en": "ㅋㅎㅋㅎㅋㄹㅋㄹㄹㄹㄹㄹ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "쨋든 이제 더 푹 쉬어",
+      "en": "Anyway, get some more rest now"
+    },
+    {
+      "type": "hayeon",
+      "ko": "연휴가",
+      "en": "The holiday"
+    },
+    {
+      "type": "hayeon",
+      "ko": "끝나간다고^^",
+      "en": "is coming to an end^^"
+    },
+    {
+      "type": "hayeon",
+      "ko": "움하하",
+      "en": "Eumahaha"
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 방학이지 ㅋㅋㅋㅋ",
+      "en": "I'm on school break ㅋㅋㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㅋㅋㅋㅋㅋㅋㅋㅌㅋㅋㅋㅋㅋㅋㅋ",
+      "en": "ㅋㅋㅋㅋㅋㅋㅋㅋㅌㅋㅋㅋㅋㅋㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "힣힣하희하하하하",
+      "en": "히힣하희하하하하"
+    },
+    {
+      "type": "hayeon",
+      "ko": "흐흐흐흐흐흐르흐흫ㅎ",
+      "en": "흐흐흐흐흐흐르흐흫ㅎ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "메롱메롱",
+      "en": "Bleh bleh"
+    },
+    {
+      "type": "hayeon",
+      "ko": "큼",
+      "en": "Ahem"
+    },
+    {
+      "type": "hayeon",
+      "ko": "쨋든",
+      "en": "Anyway"
+    },
+    {
+      "type": "hayeon",
+      "ko": "다들 푹쉬고 푹자고 배부른 설날되길",
+      "en": "I hope you all get plenty of rest, sleep well, and have a filling Lunar New Year"
+    },
+    {
+      "type": "hayeon",
+      "ko": "미리 잘자❤️",
+      "en": "Good night in advance❤️"
+    }
+  ]
+}
