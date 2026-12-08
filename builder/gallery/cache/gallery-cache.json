@@ -16269,6 +16269,51 @@
                 }
             },
             "updated": 1796569138485
+        },
+        "2026/December/08 - X Post Lucky Factory Studio": {
+            "fingerprint": "785bfbc956ba922e7d61bd5b80d3ac22aba13516",
+            "album": {
+                "path": "2026/December/08 - X Post Lucky Factory Studio",
+                "info": {
+                    "title": "X Post Lucky Factory Studio",
+                    "date": "December 08",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "HY81aubbMAc0uTX.jpg",
+                    "files": [
+                        "HY81aubbMAc0uTX.jpg",
+                        "HY81aucaMAAV79r.jpg",
+                        "HY81aucbMAIOQJp.jpg",
+                        "HY81aucbMAMePOK.jpg",
+                        "HY81auebEAAsK7A.jpg",
+                        "HY81auZaIAAgPbz.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1796725356317
+        },
+        "2026/December/08 - Youtube Lucky Factory Studio": {
+            "fingerprint": "cd94e574ac1d7d22270597ce183f23d90ed8f4d6",
+            "album": {
+                "path": "2026/December/08 - Youtube Lucky Factory Studio",
+                "info": {
+                    "title": "Youtube Lucky Factory Studio",
+                    "date": "December 08",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [
+                        "https://www.youtube.com/watch?v=iflgUv7Uoc4&feature=youtu.be"
+                    ],
+                    "cover": "image-hd.jpg",
+                    "files": [
+                        "image-hd.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1796725356319
         }
     }
 }
