@@ -1,5 +1,495 @@
 [
     {
+        "folder": "2026/12/08",
+        "date": "2026 12 08",
+        "messages": [
+            {
+                "type": "hayeon",
+                "ko": "머햐",
+                "en": "What're you doing?"
+            },
+            {
+                "type": "fan",
+                "ko": "나방금마법소녀정하연다보고아직도A정하연보는중이다",
+                "en": "I just finished watching Magical Girl Jeong Hayeon, and I'm still watching A stage Hayeon."
+            },
+            {
+                "type": "hayeon",
+                "ko": "나랑 똑같네",
+                "en": "You're just like me."
+            },
+            {
+                "type": "hayeon",
+                "ko": "정하연 입덕했어",
+                "en": "I've become a Jeong Hayeon fan."
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹ",
+                "en": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "한번 더봐야지",
+                "en": "I should watch it one more time."
+            },
+            {
+                "type": "hayeon",
+                "ko": "나 오늘 대박이야",
+                "en": "I'm something else today."
+            },
+            {
+                "type": "hayeon",
+                "ko": "일어나자마자",
+                "en": "As soon as I woke up,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "꽃게무침에 소면 추가해서 먹고",
+                "en": "I had marinated blue crab with extra somyeon noodles,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "과일찹쌀떡 3개 시켜서 다먹었어",
+                "en": "then ordered three fruit filled glutinous rice cakes and ate them all."
+            },
+            {
+                "type": "hayeon",
+                "ko": "시상식 남았으니까",
+                "en": "Since there are still award shows coming up,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "2배이벤트 말구",
+                "en": "instead of a double reward event,"
+            },
+            {
+                "type": "hayeon",
+                "image": "image-01.png"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이쁘니이벤트 할게",
+                "en": "I'll do a pretty girl event!"
+            },
+            {
+                "type": "hayeon",
+                "ko": "아니 진짜",
+                "en": "No, seriously,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "A무대 한거로 셀카를 못찍은거야",
+                "en": "I didn't get to take any selfies in my A stage outfit."
+            },
+            {
+                "type": "hayeon",
+                "ko": "바보같은 내가",
+                "en": "My silly self..."
+            },
+            {
+                "type": "hayeon",
+                "ko": "그래서 회사셀카폰으로 찍은거라도 받아야하나 ㅠㅠ",
+                "en": "I'm wondering if I should at least get the pictures taken with the company's selfie phone ㅠㅠ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이러고 있지",
+                "en": "That's what I'm sitting here thinking about."
+            },
+            {
+                "type": "hayeon",
+                "ko": "베플착으론 이쁜사진 많이 찍었어",
+                "en": "But I took lots of pretty pictures in my stage outfit."
+            },
+            {
+                "type": "hayeon",
+                "ko": "나중에 와아아ㅏ 올려줄게",
+                "en": "I'll poooost them for you later!"
+            },
+            {
+                "type": "hayeon",
+                "ko": "남은 시상식들도",
+                "en": "I'll make the remaining award shows"
+            },
+            {
+                "type": "hayeon",
+                "ko": "레전드 찍어볼테니",
+                "en": "legendary too,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "기대해주",
+                "en": "so look forward to them!"
+            },
+            {
+                "type": "hayeon",
+                "ko": "나만 보라구. 나만 Y/n",
+                "en": "Just look at me. Only me, Y/n."
+            },
+            {
+                "type": "fan",
+                "ko": "다른 멤버들을 보는 것이 들통나면 어떻게 되나요?",
+                "en": "What happens if I get caught looking at the other members?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "그럼 혼나",
+                "en": "Then you'll get scolded."
+            },
+            {
+                "type": "fan",
+                "ko": "채원이 직캠 보러가야징,,",
+                "en": "I'm gonna go watch Chaewon's fancam,,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "?",
+                "en": "?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "혼나 봐야 정신차리지",
+                "en": "Maybe getting scolded will teach you."
+            },
+            {
+                "type": "hayeon",
+                "ko": "장난치지마라",
+                "en": "Don't mess with me."
+            },
+            {
+                "type": "fan",
+                "ko": "그래도 하연이가 아기 기린이 태어나서 아직 제대로 못 서는 모습 흉내 내는 거 보고 싶어 ㅋㅋ",
+                "en": "Still, I want to see you imitate a baby giraffe that's just been born and can't stand properly yet ㅋㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "그건 나 진짜",
+                "en": "That one, seriously..."
+            },
+            {
+                "type": "hayeon",
+                "ko": "내가 더 나이먹고 더더 가까워지면 보여줄게",
+                "en": "I'll show you when I'm older and we're even closer."
+            },
+            {
+                "type": "hayeon",
+                "ko": "정떨어질수도",
+                "en": "You might lose all affection for me."
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㅎㅋㄹㅋㄹㄹㅋㅋㄹㅎㅋ",
+                "en": "ㅋㅎㅋㄹㅋㄹㄹㅋㅋㄹㅎㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "좀 순화버전 끓여와야겠다",
+                "en": "I should come up with a more toned down version."
+            },
+            {
+                "type": "hayeon",
+                "ko": "아까 너무 배부르게 먹어서",
+                "en": "I ate so much earlier,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "아직도 배부르네",
+                "en": "I'm still full."
+            },
+            {
+                "type": "hayeon",
+                "ko": "그냥 자야겠다…",
+                "en": "I should just go to sleep…"
+            },
+            {
+                "type": "fan",
+                "ko": "지금 누워있는 거 아냐?",
+                "en": "Aren't you lying down right now?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "아냐 방금퇴근했어",
+                "en": "No, I just got off work."
+            },
+            {
+                "type": "hayeon",
+                "ko": "아침에 먹은 꽃게무침 말한곤데",
+                "en": "I was talking about the marinated crab I ate this morning."
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹ",
+                "en": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹ"
+            },
+            {
+                "type": "fan",
+                "ko": "하연아 그거알아? 인터넷에서 웃을때 ㅋㅋㅋㅋㅋㅋㅋ만 쓰면 늙크크래",
+                "en": "Hayeon, did you know? Apparently, if you only use ㅋㅋㅋㅋㅋㅋㅋ when laughing online, it's considered old person laughter."
+            },
+            {
+                "type": "hayeon",
+                "ko": "와우",
+                "en": "Wow."
+            },
+            {
+                "type": "hayeon",
+                "ko": "난 영영크크였네",
+                "en": "I've been old person laughter forever, then."
+            },
+            {
+                "type": "fan",
+                "ko": "요즘 새로 나온 차트 봤어?! AAA 여자 아이돌 후보에 네 이름이 올랐더라!!!",
+                "en": "Did you see the new chart?! Your name was listed as a nominee for Female Idol at the AAA!!!"
+            },
+            {
+                "type": "hayeon",
+                "ko": "나 그거 봤어",
+                "en": "I saw that."
+            },
+            {
+                "type": "hayeon",
+                "ko": "진짜야??",
+                "en": "Is it for real??"
+            },
+            {
+                "type": "hayeon",
+                "ko": "너무 영광이다",
+                "en": "I'm so honored."
+            },
+            {
+                "type": "hayeon",
+                "ko": "더ㅠ열심히 해야겠당",
+                "en": "I should work even harder ㅠ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "모두들 감사합니다",
+                "en": "Thank you, everyone."
+            },
+            {
+                "type": "hayeon",
+                "ko": "저를 검색해주셔서",
+                "en": "For searching for me."
+            },
+            {
+                "type": "hayeon",
+                "ko": "저는 정하연입니다… ㅜ",
+                "en": "I am Jeong Hayeon… ㅜ"
+            },
+            {
+                "type": "fan",
+                "ko": "애기인줄",
+                "en": "I thought you were a baby."
+            },
+            {
+                "type": "hayeon",
+                "ko": "그건",
+                "en": "That's"
+            },
+            {
+                "type": "hayeon",
+                "ko": "Y/n한테만이징❤️",
+                "en": "Only for Y/n❤️"
+            },
+            {
+                "type": "hayeon",
+                "ko": "미국투어서부터",
+                "en": "Ever since the US tour,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "쌓인 빨래들이",
+                "en": "all the laundry that's piled up"
+            },
+            {
+                "type": "hayeon",
+                "ko": "나를 괴롭게한다",
+                "en": "has been tormenting me."
+            },
+            {
+                "type": "hayeon",
+                "ko": "저걸 언제 다 빨지",
+                "en": "When am I ever going to wash all that?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "항상 맘먹고 돌릴려고하면",
+                "en": "Whenever I finally decide to do a load,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "누가 돌리고있어",
+                "en": "someone else is already using the washing machine."
+            },
+            {
+                "type": "fan",
+                "ko": "가위바위보로 몰빵하자 멤버들이랑",
+                "en": "You should play rock paper scissors with the members and make the loser do all of it."
+            },
+            {
+                "type": "hayeon",
+                "ko": "가위바위보 진사람 건조까지",
+                "en": "The person who loses rock paper scissors has to do the drying too."
+            },
+            {
+                "type": "hayeon",
+                "ko": "다 시켜놓기",
+                "en": "Make them do the whole thing."
+            },
+            {
+                "type": "hayeon",
+                "ko": "좋다",
+                "en": "Sounds good."
+            },
+            {
+                "type": "fan",
+                "ko": "하연이가 지면 어떡해",
+                "en": "What if you lose, Hayeon?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "그럼 없었던 일",
+                "en": "Then it'll be like it never happened."
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㅋㄹㄹㅋ",
+                "en": "ㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㅋㄹㄹㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "아 맞아",
+                "en": "Oh, right."
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㅋㅋ도 길게쓰면 늙크크래",
+                "en": "Even ㅋㅋㅋ counts as old person laughter if you make it too long."
+            },
+            {
+                "type": "hayeon",
+                "ko": "짧게 ㅋㅎㅋㅋㄹ",
+                "en": "Keep it short, like ㅋㅎㅋㅋㄹ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이렇게 해야됨",
+                "en": "That's how you're supposed to do it."
+            },
+            {
+                "type": "hayeon",
+                "ko": "어렵다 요즘세상",
+                "en": "The world these days is so hard."
+            },
+            {
+                "type": "hayeon",
+                "ko": "지킬게 얼마나 많은지",
+                "en": "There are so many rules to keep up with."
+            },
+            {
+                "type": "fan",
+                "ko": "나 어느정도로 웃냐면\nᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍ",
+                "en": "This is how much I laugh\nᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍᱍ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이정돈데ㅠㅠ",
+                "en": "It's like this ㅠㅠ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "얼마나 박장대소인지 감도 안옴",
+                "en": "You can't even imagine how hard I burst out laughing."
+            },
+            {
+                "type": "hayeon",
+                "ko": "어때 요즘 말투지",
+                "en": "How's that? That's how people talk these days, right?"
+            },
+            {
+                "type": "fan",
+                "ko": "좀 지났지않아…?",
+                "en": "Isn't that a little outdated…?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "아 그런거야..?",
+                "en": "Oh, is that so..?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "힘들다..",
+                "en": "This is exhausting.."
+            },
+            {
+                "type": "fan",
+                "ko": "요즘 유행 따라가기 왜캐 힘든지 모르겠어서 뒤쳐진 채로 사는 중이야...",
+                "en": "I don't know why it's so hard to keep up with trends these days, so I've just accepted being behind..."
+            },
+            {
+                "type": "hayeon",
+                "ko": "나도",
+                "en": "Me too."
+            },
+            {
+                "type": "hayeon",
+                "ko": "곽연지가 맨날 놀림",
+                "en": "Kwak Yeonji teases me all the time."
+            },
+            {
+                "type": "hayeon",
+                "ko": "언니 그것도 몰라?ㅋ크키콬커커커컼ㅋ",
+                "en": "Unnie, you don't even know that? ㅋ크키콬커커커컼ㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "연지야 제발 조용. 조용!!!",
+                "en": "Yeonji, please be quiet. Quiet!!!"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이래도",
+                "en": "Even when I say that,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "응 아니야 응아니야",
+                "en": "she goes, 'Nope, nope, you're wrong.'"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이 초딩 한번 기강 잡아야지",
+                "en": "I need to put this elementary schooler in her place."
+            },
+            {
+                "type": "hayeon",
+                "ko": "하요이 씻으러가께",
+                "en": "Hayoi's gonna go wash up."
+            },
+            {
+                "type": "hayeon",
+                "ko": "오늘은 야식 패스",
+                "en": "No late night snack for me today."
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋ",
+                "en": "ㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "잘자구",
+                "en": "Sleep well."
+            },
+            {
+                "type": "hayeon",
+                "ko": "하랑해❤️❤️",
+                "en": "Haranghae❤️❤️"
+            }
+        ]
+    },
+    {
         "folder": "2026/12/07",
         "date": "2026-12-07",
         "messages": [
