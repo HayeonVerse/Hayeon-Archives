@@ -16394,7 +16394,7 @@
             "updated": 1796992531238
         },
         "2026/December/11 - Joobin Cosmo Talk": {
-            "fingerprint": "65aa102504643c2189c0b36acfd2cb791cce15a3",
+            "fingerprint": "c0b40297e152bb1c4c74ccf075e6471306d0fc6c",
             "album": {
                 "path": "2026/December/11 - Joobin Cosmo Talk",
                 "info": {
@@ -16403,14 +16403,15 @@
                     "source": "Archive",
                     "tags": [],
                     "video": [],
-                    "cover": "F988F6A4-930F-4184-A26D-DEA59B3A0002.jpg",
+                    "cover": "87EC2145-8095-47FF-BF0D-7C3F41A52CF2.jpg",
                     "files": [
+                        "87EC2145-8095-47FF-BF0D-7C3F41A52CF2.jpg",
                         "F988F6A4-930F-4184-A26D-DEA59B3A0002.jpg"
                     ],
                     "coverType": "image"
                 }
             },
-            "updated": 1796992531240
+            "updated": 1796994569233
         }
     }
 }
