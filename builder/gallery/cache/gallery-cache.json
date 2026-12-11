@@ -16333,6 +16333,84 @@
                 }
             },
             "updated": 1796733315463
+        },
+        "2026/December/11 - 3rd Wav Fanclub": {
+            "fingerprint": "7635639fe0f193f47b0662dc3b83f3b6b2931be6",
+            "album": {
+                "path": "2026/December/11 - 3rd Wav Fanclub",
+                "info": {
+                    "title": "3rd Wav Fanclub",
+                    "date": "December 11",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "37.jpg",
+                    "files": [
+                        "37.jpg",
+                        "38.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1796992531234
+        },
+        "2026/December/11 - 3rd Wav JP Fanclub": {
+            "fingerprint": "6ecb07ed1f143b5d0bb1bb72689a77a543222d9c",
+            "album": {
+                "path": "2026/December/11 - 3rd Wav JP Fanclub",
+                "info": {
+                    "title": "3rd Wav JP Fanclub",
+                    "date": "December 11",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "viewimage.png",
+                    "files": [
+                        "viewimage.png"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1796992531236
+        },
+        "2026/December/11 - Cosmo Blog TripleS Classroom of Christmas Fairies": {
+            "fingerprint": "de45eda8db6d769d6f0f5f5d8fd4e4621bf0e56c",
+            "album": {
+                "path": "2026/December/11 - Cosmo Blog TripleS Classroom of Christmas Fairies",
+                "info": {
+                    "title": "Cosmo Blog TripleS Classroom of Christmas Fairies",
+                    "date": "December 11",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "IMG_0181.jpg",
+                    "files": [
+                        "IMG_0181.jpg",
+                        "IMG_0197.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1796992531238
+        },
+        "2026/December/11 - Joobin Cosmo Talk": {
+            "fingerprint": "65aa102504643c2189c0b36acfd2cb791cce15a3",
+            "album": {
+                "path": "2026/December/11 - Joobin Cosmo Talk",
+                "info": {
+                    "title": "Joobin Cosmo Talk",
+                    "date": "December 11",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "F988F6A4-930F-4184-A26D-DEA59B3A0002.jpg",
+                    "files": [
+                        "F988F6A4-930F-4184-A26D-DEA59B3A0002.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1796992531240
         }
     }
 }
