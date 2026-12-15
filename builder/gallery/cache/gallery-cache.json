@@ -16488,7 +16488,7 @@
             "updated": 1797329534435
         },
         "2026/December/15 - Youtube Lucky Factory Studio": {
-            "fingerprint": "0d865ef8373dcfd9a0c6c2610d8ea8c2a64f1441",
+            "fingerprint": "36f7f2961ce071eaf3c7d40cd656bac1eb4cc688",
             "album": {
                 "path": "2026/December/15 - Youtube Lucky Factory Studio",
                 "info": {
@@ -16497,7 +16497,8 @@
                     "source": "Archive",
                     "tags": [],
                     "video": [
-                        "https://youtu.be/ULMxRBYRMhM"
+                        "https://youtu.be/ULMxRBYRMhM",
+                        "https://www.youtube.com/shorts/uClqwDiaFJE"
                     ],
                     "cover": "image-hd.jpg",
                     "files": [
@@ -16506,7 +16507,7 @@
                     "coverType": "image"
                 }
             },
-            "updated": 1797329534437
+            "updated": 1797338137607
         }
     }
 }
