@@ -16508,6 +16508,26 @@
                 }
             },
             "updated": 1797338137607
+        },
+        "2026/December/17 - 3rd Wav Fanclub": {
+            "fingerprint": "ae4c54cf1be600e45dfa2016837cffda67b5793f",
+            "album": {
+                "path": "2026/December/17 - 3rd Wav Fanclub",
+                "info": {
+                    "title": "3rd Wav Fanclub",
+                    "date": "December 17",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "19-1.jpg",
+                    "files": [
+                        "19-1.jpg",
+                        "19.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1797498084548
         }
     }
 }
