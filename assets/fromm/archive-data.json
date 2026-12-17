@@ -1,5 +1,278 @@
 [
     {
+        "folder": "2026/12/17",
+        "date": "2026-12-17",
+        "messages": [
+            {
+                "type": "hayeon",
+                "ko": "나 와떠",
+                "en": "I'm backkk."
+            },
+            {
+                "type": "hayeon",
+                "ko": "결국 저 날 그냥 귀신과 함께 잠들었어",
+                "en": "In the end, I just fell asleep with the ghost that day."
+            },
+            {
+                "type": "hayeon",
+                "ko": "지금 김채원이랑",
+                "en": "I'm with Kim Chaewon right now."
+            },
+            {
+                "type": "hayeon",
+                "ko": "마라로제찜닭 시켰여",
+                "en": "We ordered mala rosé jjimdak."
+            },
+            {
+                "type": "hayeon",
+                "ko": "육회 먹을려다 내가 기각했어",
+                "en": "We were going to get yukhoe, but I vetoed it."
+            },
+            {
+                "type": "hayeon",
+                "ko": "안땡겨 오늘",
+                "en": "I wasn't in the mood for it today."
+            },
+            {
+                "type": "fan",
+                "ko": "맞다 빈이한테 선물은 갑자기 왜 준거야??ㅋㅋㅋ",
+                "en": "Oh right, why did you suddenly give Bini a gift?? ㅋㅋㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "나 촬영 여기저기다니면서",
+                "en": "While going around to different shoots,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "받은 선물들이 많은데",
+                "en": "I received a lot of gifts."
+            },
+            {
+                "type": "hayeon",
+                "ko": "이번에 무슨 장터처럼 거실에 깔아놓고",
+                "en": "This time, I laid them all out in the living room like some kind of market,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "멤버들한테 다 나눠주고",
+                "en": "and handed them all out to the members."
+            },
+            {
+                "type": "hayeon",
+                "ko": "비싼화장품은 다 엄마주고",
+                "en": "I gave all the expensive cosmetics to my mom,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "채원한테도 오늘 틴트줬어",
+                "en": "and I gave Chaewon a lip tint today too."
+            },
+            {
+                "type": "hayeon",
+                "ko": "주빈이한테는 전부터 준다고 했었는데",
+                "en": "I'd been telling Joobin for a while that I'd give her something,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이번에 줬지",
+                "en": "so I gave it to her this time."
+            },
+            {
+                "type": "hayeon",
+                "ko": "요즘 밥을 맨날 김채원이랑 먹고",
+                "en": "These days, I eat with Kim Chaewon every single day,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "룸메마냥 붙어있는중인데",
+                "en": "and we're practically attached at the hip like roommates."
+            },
+            {
+                "type": "hayeon",
+                "ko": "오늘 레슨전까지 같이 있다가",
+                "en": "We were together until before our lesson today,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "혼자 편의점가서 김밥먹고왔다고",
+                "en": "but I went to the convenience store by myself and ate kimbap."
+            },
+            {
+                "type": "hayeon",
+                "ko": "화를 막 내는거야",
+                "en": "She got so mad at me."
+            },
+            {
+                "type": "hayeon",
+                "ko": "같이 먹어야되는데 혼자먹었다고 혼났어",
+                "en": "She scolded me for eating alone when we were supposed to eat together."
+            },
+            {
+                "type": "fan",
+                "ko": "채워니 자기 완전 안정형이라는데 동의해?",
+                "en": "Chaewon says she's totally the secure type. Do you agree?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "엥",
+                "en": "Huh?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "극극불안형인데",
+                "en": "She's extremely, extremely anxious."
+            },
+            {
+                "type": "hayeon",
+                "ko": "너가 왜 안정형이야 내가 맨날 널 침착하게해주는데",
+                "en": "I told her, 'How are you the secure type? I'm always the one calming you down.'"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이랬더니",
+                "en": "And then she was like,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "근거없이",
+                "en": "with absolutely no evidence,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "안정형이양!!!!",
+                "en": "“I'm the secure type!!!!”"
+            },
+            {
+                "type": "hayeon",
+                "ko": "반복중",
+                "en": "She just keeps repeating it."
+            },
+            {
+                "type": "hayeon",
+                "voice": "voice-01.mp3"
+            },
+            {
+                "type": "hayeon",
+                "ko": "웃기다",
+                "en": "That's funny."
+            },
+            {
+                "type": "hayeon",
+                "voice": "voice-02.mp3"
+            },
+            {
+                "type": "fan",
+                "ko": "두 사람 목소리가 좀 비슷한데 착각인가⋯",
+                "en": "Is it just me, or do your voices sound kind of similar…"
+            },
+            {
+                "type": "hayeon",
+                "ko": "그소리 진짜 많이 들어",
+                "en": "I hear that all the time."
+            },
+            {
+                "type": "hayeon",
+                "ko": "성대가 비슷한가봐",
+                "en": "I guess our vocal cords are similar."
+            },
+            {
+                "type": "hayeon",
+                "ko": "내일 머리 진짜 뭐하지",
+                "en": "What should I do with my hair tomorrow?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "아이디어 고갈이야",
+                "en": "I'm completely out of ideas."
+            },
+            {
+                "type": "fan",
+                "ko": "내일 팬싸야?",
+                "en": "Do you have a fansign tomorrow?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "내일 가대축이자낭…",
+                "en": "It's the Gayo Daechukje tomorrow…"
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㅎㅋㄹㅎㅋㅋㅎㅎㅋ",
+                "en": "ㅋㅎㅋㄹㅎㅋㅋㅎㅎㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "내가",
+                "en": "I've been"
+            },
+            {
+                "type": "hayeon",
+                "ko": "얘한테 드라마 입덕시키고있거든",
+                "en": "getting her hooked on dramas."
+            },
+            {
+                "type": "hayeon",
+                "ko": "타인은 지옥이다도 보라고 강요하고있거",
+                "en": "I'm even forcing her to watch Strangers from Hell."
+            },
+            {
+                "type": "hayeon",
+                "ko": "어제 더바디랑 타인은 지옥이다 완편보고잤어",
+                "en": "Yesterday, we watched all of The Body and Strangers from Hell before going to bed."
+            },
+            {
+                "type": "hayeon",
+                "ko": "호러 스릴러 느낌",
+                "en": "They're horror-thriller kind of shows."
+            },
+            {
+                "type": "hayeon",
+                "ko": "같이 보다가 중강에 잠들었여",
+                "en": "We were watching together, but she fell asleep halfway through."
+            },
+            {
+                "type": "hayeon",
+                "ko": "마라로제 너무 마시따",
+                "en": "Mala rosé is sooooo good."
+            },
+            {
+                "type": "hayeon",
+                "voice": "voice-03.mp3"
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㄹㄹㅋㅅㅋㅋㅅㅅㅋ",
+                "en": "ㅋㄹㄹㅋㅅㅋㅋㅅㅅㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "우리 또 드라마 보면서 다 먹구",
+                "en": "We'll finish eating while watching another drama,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "빨리 잘게",
+                "en": "then I'll go to bed early."
+            },
+            {
+                "type": "hayeon",
+                "ko": "낼 가대축이니까 많이 안머거야지..",
+                "en": "I shouldn't eat too much since the Gayo Daechukje is tomorrow.."
+            },
+            {
+                "type": "hayeon",
+                "ko": "잘자구",
+                "en": "Good night,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "하랑해~~❤️",
+                "en": "Haranghae~~❤️"
+            }
+        ]
+    },
+    {
         "folder": "2026/12/14",
         "date": "2026-12-14",
         "messages": [
