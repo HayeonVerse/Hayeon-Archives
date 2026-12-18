@@ -1,0 +1,153 @@
+
+{
+  "date": "2026-12-18",
+    "notices": [
+    {
+      "icon": "🌙",
+      "type": "event",
+      "text": "this message continued past midnight and is included in the messages for December 19.",
+      "position": 100
+    }
+  ],
+  "messages": [
+    {
+      "type": "hayeon",
+      "ko": "머해",
+      "en": "What are you doing?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "퇴근해따 난",
+      "en": "I'm off work now."
+    },
+    {
+      "type": "hayeon",
+      "ko": "오늘 메이크업에",
+      "en": "Today, with my makeup,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "흰색 속눈썹 붙혀봤는데",
+      "en": "I tried putting on white eyelashes,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "티가 안나서 운다",
+      "en": "but you can't even tell they're there. I'm crying."
+    },
+    {
+      "type": "fan",
+      "ko": "아 하연아 연지가 정하석이라는 이름 화석 같다고 전해달래 ㅋㅋㅋㅋㅋㅋ",
+      "en": "Ah, Hayeon, Yeonji told me to tell you that the name Jeong Haseok sounds like a fossil ㅋㅋㅋㅋㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그거 봤다.",
+      "en": "I saw that."
+    },
+    {
+      "type": "hayeon",
+      "ko": "이게",
+      "en": "This is"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아주",
+      "en": "just"
+    },
+    {
+      "type": "hayeon",
+      "ko": "칵그냥",
+      "en": "absolutely ridiculous."
+    },
+    {
+      "type": "hayeon",
+      "ko": "토네 언니랑 찍은 남자병 쇼츠 나왔더랔ㅎㅋㅋㄹㄹㅋ",
+      "en": "The short video I filmed with Tone unnie, where we had that 'acting like a guy' syndrome, came out ㅋㅎㅋㅋㄹㄹㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "잘생겼지",
+      "en": "Handsome, right?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나도 항마력딸려서 잘 못보겠긴 하더라",
+      "en": "Even I can barely watch it because it's so hard to sit through."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아니 겨울스냅 뜨는거 보니까",
+      "en": "But when I saw the winter snaps coming out,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "너무 이쁜거야",
+      "en": "they were so pretty."
+    },
+    {
+      "type": "hayeon",
+      "ko": "따로 찍은것도 곧 올라갈거야",
+      "en": "The ones I took separately will be posted soon too."
+    },
+    {
+      "type": "hayeon",
+      "image": "image-01.png"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이날 블루베리 찹쌀떡도 먹었어",
+      "en": "I also ate a blueberry chapssaltteok that day."
+    },
+    {
+      "type": "fan",
+      "ko": "입술에뭐묻힘?",
+      "en": "Is there something on your lips?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "닦아줄래..?",
+      "en": "Will you wipe it off for me..?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅎㅎ",
+      "en": "ㅎㅎ"
+    },
+    {
+      "type": "fan",
+      "ko": "알았어 (벅벅.)",
+      "en": "Okay. (Scrub, scrub.)"
+    },
+    {
+      "type": "hayeon",
+      "ko": "화장이 지워지잔아.",
+      "en": "You're going to rub my makeup off."
+    },
+    {
+      "type": "fan",
+      "ko": "아직 애인이 없으니까 하연이가 애인처럼 따뜻하게 입으라고 챙겨주면 안 돼？",
+      "en": "Since I don't have a partner yet, can't Hayeon look after me and tell me to dress warmly like a partner would?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "응?",
+      "en": "Huh?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "애인이 왜없어",
+      "en": "Why don't you have a partner?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "여기 있잖아",
+      "en": "I'm right here."
+    },
+    {
+      "type": "hayeon",
+      "ko": "킄ㅋㅎㅋ킄ㅋㅎㅋ킄ㅅㅋㅋ",
+      "en": "킄ㅋㅎㅋ킄ㅋㅎㅋ킄ㅅㅋㅋ"
+    }
+  ]
+}

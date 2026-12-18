@@ -16588,6 +16588,25 @@
                 }
             },
             "updated": 1797603750592
+        },
+        "2026/December/18 - Hayeon Cosmo Talk": {
+            "fingerprint": "b3ab282c0fb56b54fd274036f3d5755dc47238f4",
+            "album": {
+                "path": "2026/December/18 - Hayeon Cosmo Talk",
+                "info": {
+                    "title": "Hayeon Cosmo Talk",
+                    "date": "December 18",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "20261218145550_0.png",
+                    "files": [
+                        "20261218145550_0.png"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1797609403199
         }
     }
 }

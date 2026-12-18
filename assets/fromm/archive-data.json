@@ -1,5 +1,518 @@
 [
     {
+        "folder": "2026/12/19",
+        "date": "2026-12-19",
+        "notices": [
+            {
+                "icon": "🌙",
+                "type": "event",
+                "text": "This is a continuation of the messages from December 18, which continued past midnight.",
+                "position": 0
+            },
+            {
+                "icon": "📺",
+                "type": "event",
+                "text": "Hayeon joined Shion's live briefly, then returned",
+                "position": 60
+            }
+        ],
+        "messages": [
+            {
+                "type": "fan",
+                "ko": "그럼 따뜻하게 입으라 해줘",
+                "en": "Then tell me to dress warmly."
+            },
+            {
+                "type": "hayeon",
+                "ko": "따듯하게 입구 핫팩 100개챙겨다니고 목도리도 둘러 추워하지말고 차라리 더워서 땀을 흘려라",
+                "en": "Dress warmly, carry 100 hand warmers around, and wear a scarf. Don't be cold in fact, get so warm that you start sweating."
+            },
+            {
+                "type": "fan",
+                "ko": "땀흘리는건 싫어 화장 다 지워져..",
+                "en": "I don't want to sweat. My makeup will all come off.."
+            },
+            {
+                "type": "hayeon",
+                "ko": "노메이컵일때 제일 예쁜 너~~",
+                "en": "You're prettiest when you're not wearing makeup~~"
+            },
+            {
+                "type": "fan",
+                "ko": "손이 모두 얼어 보라색이 되었습니다",
+                "en": "My hands have all frozen and turned purple."
+            },
+            {
+                "type": "hayeon",
+                "ko": "손보라색일때 제일 예쁜 너~",
+                "en": "You're prettiest when your hands are purple~"
+            },
+            {
+                "type": "hayeon",
+                "ko": "아 맞아 어제",
+                "en": "Oh right, yesterday"
+            },
+            {
+                "type": "hayeon",
+                "ko": "웨이브가 준 편지 정주행하면서 보느라",
+                "en": "I stayed up reading through all the letters WAV gave me,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "늦게 잠들었단 말이지",
+                "en": "so I ended up going to bed late."
+            },
+            {
+                "type": "hayeon",
+                "ko": "눈도 침침한데 무드등 아래서 보려니까",
+                "en": "My eyes were already blurry, and trying to read them under a mood light"
+            },
+            {
+                "type": "hayeon",
+                "ko": "눈 도수가 낮아진거같지만",
+                "en": "felt like my eyesight was getting worse,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "너무 감동이라 눈물 ㅈㅈㅈㅉㅉㄹ 흘림",
+                "en": "but I was so touched that I cried so, so, so much."
+            },
+            {
+                "type": "hayeon",
+                "ko": "적힌 말들도 감동인데",
+                "en": "The words written in them were touching,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "예전에 있었던 일들 그리고 그때의 상황이 느껴져서",
+                "en": "but I could also feel the things that happened in the past and what things were like back then."
+            },
+            {
+                "type": "hayeon",
+                "ko": "많은 시간을 함께 거쳐 왔구나",
+                "en": "It made me feel like we'd been through so much time together."
+            },
+            {
+                "type": "hayeon",
+                "ko": "이런 마음",
+                "en": "That's how I felt."
+            },
+            {
+                "type": "hayeon",
+                "ko": "웨이브 한명한명이 일기처럼 적은",
+                "en": "Each WAV had written their letter almost like a diary,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "그 편지를 적고있는 상황 그리고 그 편지를 나한테 주던 순간들이",
+                "en": "and I could picture them writing those letters and the moments they handed them to me."
+            },
+            {
+                "type": "hayeon",
+                "ko": "모든 편지에서 생각나서",
+                "en": "Those memories came back to me with every single letter,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "울어떠",
+                "en": "so I cried."
+            },
+            {
+                "type": "fan",
+                "ko": "종종 코톡에 장문 남기는데 혹시 그것도 읽고는 해?",
+                "en": "I sometimes leave long messages on Cosmo Talk. Do you ever read those too?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "코톡은 다 본다니께",
+                "en": "I read all the Cosmo Talk messages, I tell you!"
+            },
+            {
+                "type": "hayeon",
+                "ko": "하나하나 얼마나 의미부여를 하면서 읽는데",
+                "en": "I read every single one and think about how meaningful each one is."
+            },
+            {
+                "type": "hayeon",
+                "ko": "이쁜말해줘서 고마워잉",
+                "en": "Thank you for saying such sweet things."
+            },
+            {
+                "type": "hayeon",
+                "ko": "이쁜말 안하는사람은 안고마워잉",
+                "en": "I'm not thanking the people who don't say sweet things, though."
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㄹㅋㄹㅋㄹㄹㅋㄹㅋㄹㅋ",
+                "en": "ㅋㄹㅋㄹㅋㄹㄹㅋㄹㅋㄹㅋ"
+            },
+            {
+                "type": "fan",
+                "ko": "하연이가 들었던 칭찬중 제일 기분좋은 칭찬이 있어??",
+                "en": "What's the nicest compliment Hayeon has ever received?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "칭찬이면 다 좋게 듣는 편이긴 한데",
+                "en": "I tend to take any compliment positively,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "그래도",
+                "en": "but still,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "잘하고 있다는 내용에 진심이 들어간 칭찬이",
+                "en": "compliments that sincerely tell me I'm doing well"
+            },
+            {
+                "type": "hayeon",
+                "ko": "좀 쿵 하게 만들지",
+                "en": "really hit me in the heart."
+            },
+            {
+                "type": "hayeon",
+                "ko": "정말 잘하고있는지 모르겠지만 그렇게 느껴줘서 고맙네 싶어",
+                "en": "I don't know if I'm really doing that well, but I'm grateful that you see me that way."
+            },
+            {
+                "type": "hayeon",
+                "ko": "아 맞아 그리고",
+                "en": "Oh right, and"
+            },
+            {
+                "type": "hayeon",
+                "ko": "영어를 잘 못해서",
+                "en": "I'm not very good at English,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "투어때 팬들한테 너무 미안한거야",
+                "en": "so I felt really sorry toward the fans during the tour."
+            },
+            {
+                "type": "hayeon",
+                "ko": "그래서 듀오링고 결제했어",
+                "en": "So I paid for Duolingo."
+            },
+            {
+                "type": "hayeon",
+                "ko": "열심히 하는중",
+                "en": "I'm studying hard."
+            },
+            {
+                "type": "hayeon",
+                "ko": "맨날 그 듀오링고 곰돌이랑 영상통화해",
+                "en": "I video call that Duolingo bear every day."
+            },
+            {
+                "type": "hayeon",
+                "ko": "이제부터 배운단어들을 통해 번연해 보아요.",
+                "en": "From now on, let's try translating using the words we've learned."
+            },
+            {
+                "type": "hayeon",
+                "ko": "하도 통화해서 성대모사도 할수있을듯",
+                "en": "I've called so much that I think I could even do an impression of it."
+            },
+            {
+                "type": "hayeon",
+                "ko": "영상통화 마지막에",
+                "en": "At the end of the video call,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이제 가볼게 오케이? 이러는데",
+                "en": "it says, 'I'm going to go now, okay?'"
+            },
+            {
+                "type": "hayeon",
+                "ko": "내가 싫다고 해도",
+                "en": "Even when I say no,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "매정하게 오케이 하고 떠나더라",
+                "en": "it coldly says 'Okay' and leaves."
+            },
+            {
+                "type": "hayeon",
+                "ko": "냉정한 세계야",
+                "en": "What a cold, cruel world."
+            },
+            {
+                "type": "fan",
+                "ko": "완전히 영통팬싸네...",
+                "en": "It's basically a video-call fansign..."
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅠㅠㅠㅠㅠㅠㅠ",
+                "en": "ㅠㅠㅠㅠㅠㅠㅠ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "그럼 그 곰돌이도",
+                "en": "Then that bear"
+            },
+            {
+                "type": "hayeon",
+                "ko": "나처럼 아쉽겠네",
+                "en": "must feel sad about saying goodbye, just like me."
+            },
+            {
+                "type": "hayeon",
+                "ko": "곰돌이 해보아요 쓸때마다 너무 귀여워",
+                "en": "It's so cute every time it says, 'Let's try it, bear!'"
+            },
+            {
+                "type": "hayeon",
+                "ko": "곰귀고싶다~",
+                "en": "I wanna be a bear~"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이렇게 하는거 맞아?",
+                "en": "Is that how you say it?"
+            },
+            {
+                "type": "fan",
+                "ko": "아 질투나",
+                "en": "Ah, I'm jealous."
+            },
+            {
+                "type": "hayeon",
+                "ko": "곰돌이도 질투나? ㅋㅎㅋㅎㅋㅎㅋㅎㅋ",
+                "en": "Are you jealous of the bear too? ㅋㅎㅋㅎㅋㅎㅋㅎㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "Y/n가 제일귀엽네",
+                "en": "Y/n is the cutest, after all."
+            },
+            {
+                "type": "fan",
+                "ko": "하혼해줄래",
+                "en": "Will you ha-hon me?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이건 뭐야",
+                "en": "What's this?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "결혼이야 이혼이야",
+                "en": "Is it marriage or divorce?"
+            },
+            {
+                "type": "fan",
+                "ko": "이혼인지 재혼인지",
+                "en": "Whether it's divorce or remarriage."
+            },
+            {
+                "type": "hayeon",
+                "ko": "아 재혼이야?",
+                "en": "Oh, so it's remarriage?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "시온언니 라이브 침투하고왔어",
+                "en": "I just barged into Shion unnie's live."
+            },
+            {
+                "type": "hayeon",
+                "ko": "씻기 귀찮당.:",
+                "en": "I can't be bothered to wash up.:"
+            },
+            {
+                "type": "fan",
+                "ko": "씻을수있음에 감사하다~~",
+                "en": "Let's be grateful that we can wash up~~"
+            },
+            {
+                "type": "hayeon",
+                "ko": "감사하당~~",
+                "en": "So grateful~~"
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㄹㅋㄹㅋㄹㅋㅅ",
+                "en": "ㅋㄹㅋㄹㅋㄹㅋㅅ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "나 화장 벅벅 지우러 가볼게ㅔ",
+                "en": "I'm gonna go scrub all this makeup off nowww."
+            },
+            {
+                "type": "hayeon",
+                "ko": "잘자구",
+                "en": "Good night,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "하랑해❤️❤️",
+                "en": "Haranghae❤️❤️"
+            }
+        ]
+    },
+    {
+        "folder": "2026/12/18",
+        "date": "2026-12-18",
+        "notices": [
+            {
+                "icon": "🌙",
+                "type": "event",
+                "text": "this message continued past midnight and is included in the messages for December 19.",
+                "position": 100
+            }
+        ],
+        "messages": [
+            {
+                "type": "hayeon",
+                "ko": "머해",
+                "en": "What are you doing?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "퇴근해따 난",
+                "en": "I'm off work now."
+            },
+            {
+                "type": "hayeon",
+                "ko": "오늘 메이크업에",
+                "en": "Today, with my makeup,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "흰색 속눈썹 붙혀봤는데",
+                "en": "I tried putting on white eyelashes,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "티가 안나서 운다",
+                "en": "but you can't even tell they're there. I'm crying."
+            },
+            {
+                "type": "fan",
+                "ko": "아 하연아 연지가 정하석이라는 이름 화석 같다고 전해달래 ㅋㅋㅋㅋㅋㅋ",
+                "en": "Ah, Hayeon, Yeonji told me to tell you that the name Jeong Haseok sounds like a fossil ㅋㅋㅋㅋㅋㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "그거 봤다.",
+                "en": "I saw that."
+            },
+            {
+                "type": "hayeon",
+                "ko": "이게",
+                "en": "This is"
+            },
+            {
+                "type": "hayeon",
+                "ko": "아주",
+                "en": "just"
+            },
+            {
+                "type": "hayeon",
+                "ko": "칵그냥",
+                "en": "absolutely ridiculous."
+            },
+            {
+                "type": "hayeon",
+                "ko": "토네 언니랑 찍은 남자병 쇼츠 나왔더랔ㅎㅋㅋㄹㄹㅋ",
+                "en": "The short video I filmed with Tone unnie, where we had that 'acting like a guy' syndrome, came out ㅋㅎㅋㅋㄹㄹㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "잘생겼지",
+                "en": "Handsome, right?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "나도 항마력딸려서 잘 못보겠긴 하더라",
+                "en": "Even I can barely watch it because it's so hard to sit through."
+            },
+            {
+                "type": "hayeon",
+                "ko": "아니 겨울스냅 뜨는거 보니까",
+                "en": "But when I saw the winter snaps coming out,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "너무 이쁜거야",
+                "en": "they were so pretty."
+            },
+            {
+                "type": "hayeon",
+                "ko": "따로 찍은것도 곧 올라갈거야",
+                "en": "The ones I took separately will be posted soon too."
+            },
+            {
+                "type": "hayeon",
+                "image": "image-01.png"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이날 블루베리 찹쌀떡도 먹었어",
+                "en": "I also ate a blueberry chapssaltteok that day."
+            },
+            {
+                "type": "fan",
+                "ko": "입술에뭐묻힘?",
+                "en": "Is there something on your lips?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "닦아줄래..?",
+                "en": "Will you wipe it off for me..?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅎㅎ",
+                "en": "ㅎㅎ"
+            },
+            {
+                "type": "fan",
+                "ko": "알았어 (벅벅.)",
+                "en": "Okay. (Scrub, scrub.)"
+            },
+            {
+                "type": "hayeon",
+                "ko": "화장이 지워지잔아.",
+                "en": "You're going to rub my makeup off."
+            },
+            {
+                "type": "fan",
+                "ko": "아직 애인이 없으니까 하연이가 애인처럼 따뜻하게 입으라고 챙겨주면 안 돼？",
+                "en": "Since I don't have a partner yet, can't Hayeon look after me and tell me to dress warmly like a partner would?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "응?",
+                "en": "Huh?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "애인이 왜없어",
+                "en": "Why don't you have a partner?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "여기 있잖아",
+                "en": "I'm right here."
+            },
+            {
+                "type": "hayeon",
+                "ko": "킄ㅋㅎㅋ킄ㅋㅎㅋ킄ㅅㅋㅋ",
+                "en": "킄ㅋㅎㅋ킄ㅋㅎㅋ킄ㅅㅋㅋ"
+            }
+        ]
+    },
+    {
         "folder": "2026/12/17",
         "date": "2026-12-17",
         "messages": [
