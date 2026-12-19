@@ -16607,6 +16607,27 @@
                 }
             },
             "updated": 1797609403199
+        },
+        "2026/December/19 - Youtube Shorts TripleS Official": {
+            "fingerprint": "8fb81e8fc9784c3c4f0a6bb3ebfbed83ad01f585",
+            "album": {
+                "path": "2026/December/19 - Youtube Shorts TripleS Official",
+                "info": {
+                    "title": "Youtube Shorts TripleS Official",
+                    "date": "December 19",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [
+                        "https://www.youtube.com/shorts/feo94HgoFGY"
+                    ],
+                    "cover": "image-hd.jpg",
+                    "files": [
+                        "image-hd.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1797659361001
         }
     }
 }
