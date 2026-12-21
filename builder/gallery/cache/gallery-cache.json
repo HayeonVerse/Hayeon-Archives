@@ -16628,6 +16628,40 @@
                 }
             },
             "updated": 1797659361001
+        },
+        "2026/December/21 - TripleS Chemiexplorer Post": {
+            "fingerprint": "1a27f2799ac96ecec1ef31d73f1df0b628848dfa",
+            "album": {
+                "path": "2026/December/21 - TripleS Chemiexplorer Post",
+                "info": {
+                    "title": "TripleS Chemiexplorer Post",
+                    "date": "December 21",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "1b324eb14a95027f-960.webp",
+                    "files": [
+                        "1b324eb14a95027f-960.webp",
+                        "3aef87ce0e2d8cf1-960.webp",
+                        "85f768acb3559b1a-960.webp",
+                        "87f3352a30796b73-960.webp",
+                        "02425fa4a037dda3-960.webp",
+                        "4064f3bf471caa71-960.webp",
+                        "2336685e9259e186-960.webp",
+                        "57822132588faeda-960.webp",
+                        "a1c2afc58b8eefb3-960.webp",
+                        "aac69bc316e87c8c-960.webp",
+                        "aeac71b783a4c6e3-960.webp",
+                        "bf62b38b9b4cac3a-960.webp",
+                        "cfecea44e388eb4c-960.webp",
+                        "e51abfa55778a2ad-960.webp",
+                        "f7629b7715509ab2-960.webp",
+                        "ff87d511dfdc7a56-960.webp"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1797854969383
         }
     }
 }
