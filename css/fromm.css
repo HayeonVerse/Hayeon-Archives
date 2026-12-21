@@ -2239,7 +2239,7 @@ font-weight:500;
 
 .search-results{
 
-    max-height:180px;
+    max-height: min(420px, 65vh);
     overflow-y:auto;
     overflow-x:auto;
     overscroll-behavior:contain;
@@ -2281,14 +2281,12 @@ font-weight:500;
 .search-result{
 
     display:flex;
-
+    width:100%;
+    text-align:left;
     justify-content:space-between;
-
     align-items:center;
-
-    gap:20px;
-
-    padding:16px 18px;
+    gap:16px;
+    padding:13px 16px;
 
     border-bottom:1px solid rgba(255,255,255,.05);
 
@@ -2588,4 +2586,120 @@ font-weight:500;
 
 .conversation-credit-name:hover {
     color: var(--mint);
+}
+
+
+/* ==========================================
+   HAYEON ARCHIVE — CONVERSATION BROWSER
+   Additive redesign layer; existing media and chat styles are preserved.
+========================================== */
+.ha-archive-browser {
+    margin: 28px 0 22px;
+    padding: 24px;
+    border: 1px solid rgba(82,217,187,.18);
+    border-radius: 22px;
+    background: linear-gradient(135deg, rgba(82,217,187,.09), rgba(255,255,255,.025));
+}
+.ha-archive-browser.ha-hidden { display: none !important; }
+.ha-archive-intro {
+    display: flex; align-items: end; justify-content: space-between;
+    gap: 22px; flex-wrap: wrap;
+}
+.ha-archive-kicker {
+    color: var(--mint); font-size: 10px; font-weight: 800;
+    letter-spacing: .18em;
+}
+.ha-archive-intro h2 { margin: 6px 0 5px; font-size: clamp(22px, 2.5vw, 29px); }
+.ha-archive-intro p { margin: 0; color: var(--text-light); font-size: 13px; }
+.ha-archive-filters { display: flex; gap: 9px; flex-wrap: wrap; }
+.ha-archive-filters label {
+    display: grid; gap: 5px; color: var(--text-light);
+    font-size: 11px; font-weight: 700;
+}
+.ha-archive-filters select {
+    min-width: 120px; padding: 9px 30px 9px 11px;
+    border: 1px solid var(--border); border-radius: 10px;
+    background: var(--card); color: var(--text); font: inherit; font-size: 12px;
+}
+.ha-archive-summary { margin: 20px 0 11px; color: var(--mint); font-size: 12px; font-weight: 800; }
+.ha-archive-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px; }
+.ha-archive-card {
+    display: flex; flex-direction: column; gap: 10px; min-width: 0;
+    padding: 16px; text-align: left; color: var(--text);
+    border: 1px solid rgba(255,255,255,.08); border-radius: 15px;
+    background: rgba(255,255,255,.035); cursor: pointer;
+    transition: border-color .18s ease, transform .18s ease, background .18s ease;
+}
+.ha-archive-card:hover {
+    transform: translateY(-2px); border-color: rgba(82,217,187,.45);
+    background: rgba(82,217,187,.07);
+}
+.ha-archive-card-top { display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+.ha-archive-card-top strong { font-size: 15px; }
+.ha-archive-card-top span { color: var(--mint); font-size: 17px; }
+.ha-archive-card-meta { color: var(--text-light); font-size: 11px; line-height: 1.5; }
+.ha-archive-empty {
+    grid-column: 1 / -1; padding: 42px 16px; text-align: center;
+    border: 1px dashed rgba(82,217,187,.25); border-radius: 16px;
+    color: var(--text-light);
+}
+.ha-archive-empty > span { color: var(--mint); font-size: 28px; }
+.ha-archive-empty h3 { margin: 8px 0 4px; color: var(--text); }
+.ha-archive-empty p { margin: 0; font-size: 12px; }
+.ha-conversation-context { margin: 7px 0 0; color: var(--text-light); font-size: 11px; line-height: 1.5; }
+.conversation-header h2 { font-size: 23px; }
+@media (max-width: 1000px) {
+    .ha-archive-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+    .ha-archive-browser { padding: 17px; margin-top: 18px; }
+    .ha-archive-filters { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+    .ha-archive-filters label:last-child { grid-column: 1 / -1; }
+    .ha-archive-filters select { width: 100%; min-width: 0; }
+    .ha-archive-grid { grid-template-columns: 1fr; gap: 8px; }
+    .ha-archive-card { padding: 14px; }
+    .conversation-header h2 { font-size: 20px; }
+}
+
+
+/* Message-level search results */
+.search-result-copy { display:flex; flex:1; min-width:0; flex-direction:column; gap:5px; }
+.search-result-copy strong { color:var(--text); font-size:12px; font-weight:700; }
+.search-result-copy strong i { color:var(--mint); font-style:normal; padding:0 3px; }
+.search-result-snippet { color:var(--text-light); font-size:12px; line-height:1.55; overflow-wrap:anywhere; }
+.search-result-snippet mark { color:var(--text); background:rgba(82,217,187,.24); border-radius:3px; padding:0 2px; }
+.search-result-arrow { color:var(--mint); flex:none; font-size:16px; }
+.search-result-empty { padding:18px; color:var(--text-light); font-size:13px; }
+.message.search-hit { outline:2px solid var(--mint); outline-offset:4px; border-radius:12px; transition:outline .2s ease; }
+
+/* Search result contrast: keep text readable in both light and dark themes. */
+.search-results .search-result {
+    background: var(--card);
+    color: var(--text);
+    border-bottom: 1px solid var(--border);
+}
+.search-results .search-result:hover,
+.search-results .search-result:focus-visible {
+    background: rgba(82, 217, 187, .12);
+    color: var(--text);
+    outline: none;
+}
+.search-results .search-result.active {
+    background: rgba(82, 217, 187, .18);
+    color: var(--text);
+}
+.search-results .search-result-copy strong {
+    color: var(--text);
+}
+.search-results .search-result-snippet {
+    color: var(--text);
+    opacity: .82;
+}
+.search-results .search-result-snippet mark {
+    color: var(--text);
+    background: rgba(82, 217, 187, .28);
+    font-weight: 700;
+}
+.search-results .search-result-empty {
+    color: var(--text);
 }

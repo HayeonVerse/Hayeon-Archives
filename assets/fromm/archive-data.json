@@ -143094,6 +143094,737 @@
         ]
     },
     {
+        "folder": "2024/02/13",
+        "date": "2024-02-13",
+        "credit": {
+            "label": "CREDIT",
+            "name": "@Ramen_SSS",
+            "url": "https://x.com/Ramen_SSS"
+        },
+        "messages": [
+            {
+                "type": "hayeon",
+                "ko": "자니…?",
+                "en": "Are you awake…?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "연락해도.. 될까..?",
+                "en": "Can I.. contact you..?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "나 콜라 마신거 아니야..",
+                "en": "I didn't drink cola.."
+            },
+            {
+                "type": "hayeon",
+                "ko": "안취했어",
+                "en": "I'm not drunk."
+            },
+            {
+                "type": "hayeon",
+                "ko": "너가 보고싶어서 왔어…",
+                "en": "I came because I miss you…"
+            },
+            {
+                "type": "fan",
+                "ko": "🌊 이러지마 우리 이미 끝난 사이잖아",
+                "en": "🌊 Don't do this. We're already over."
+            },
+            {
+                "type": "hayeon",
+                "ko": "어떻게그래!!!",
+                "en": "How could you say that!!!"
+            },
+            {
+                "type": "hayeon",
+                "ko": "너무 보고싶은데!!!",
+                "en": "I miss you so much!!!"
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㅎㅋㅎㅋㄹㅋㄹㄹㅋㅋㄹㄹㅋ",
+                "en": "ㅋㅎㅋㅎㅋㄹㅋㄹㄹㅋㅋㄹㄹㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "나 오늘 여기저기 많이 올라왔던데",
+                "en": "I heard I showed up in a lot of places today."
+            },
+            {
+                "type": "hayeon",
+                "ko": "봤어..?",
+                "en": "Did you see..?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "어때",
+                "en": "How was it?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "시그널에서 왜 조용하냐고?",
+                "en": "You asked why I was so quiet on SIGNAL?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "비밀인데",
+                "en": "It's a secret."
+            },
+            {
+                "type": "hayeon",
+                "ko": "졸렸어",
+                "en": "I was sleepy."
+            },
+            {
+                "type": "hayeon",
+                "ko": "미안..프로잡지 못한나라서….",
+                "en": "Sorry.. for not being able to stay professional…."
+            },
+            {
+                "type": "hayeon",
+                "ko": "근데 진짜",
+                "en": "But seriously,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "그날 시그널찍은게",
+                "en": "when we filmed SIGNAL that day,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "멤버들 다 졸려보이더랔ㅎㅋㄹㄹㅋㅎㅋ",
+                "en": "all the members looked sleepy ㅋㅎㅋㄹㄹㅋㅎㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "동기화",
+                "en": "Synchronization."
+            },
+            {
+                "type": "hayeon",
+                "ko": "춐춐은",
+                "en": "As for Chok Chok,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "보다가",
+                "en": "while watching it,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "잠들었어….",
+                "en": "I fell asleep…."
+            },
+            {
+                "type": "hayeon",
+                "ko": "미안…",
+                "en": "Sorry…"
+            },
+            {
+                "type": "hayeon",
+                "ko": "정말 아름답고",
+                "en": "It's really beautiful,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이쁜 영상이지만",
+                "en": "and pretty,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "그림그리는게 asmr로 딱이더라",
+                "en": "but watching someone draw is perfect ASMR."
+            },
+            {
+                "type": "hayeon",
+                "ko": "그니까 잠자기전에",
+                "en": "So before going to sleep,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "매일 틀고 자",
+                "en": "I play it every day."
+            },
+            {
+                "type": "hayeon",
+                "ko": "어떤데",
+                "en": "How about that?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "귀여운 나도 보고",
+                "en": "You get to see cute me too."
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋ",
+                "en": "ㅋ"
+            },
+            {
+                "type": "fan",
+                "ko": "🌊 하연아 wav를 얼만큼 사랑해..?",
+                "en": "🌊 Hayeon, how much do you love WAV..?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "인간의 한계로는 셀수없을만큼",
+                "en": "I love you more than a human could ever count."
+            },
+            {
+                "type": "hayeon",
+                "ko": "는",
+                "en": "는"
+            },
+            {
+                "type": "hayeon",
+                "ko": "얼만큼 사랑하는지",
+                "en": "How much I love you,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "말해.",
+                "en": "Tell me."
+            },
+            {
+                "type": "hayeon",
+                "ko": "어서",
+                "en": "Come on."
+            },
+            {
+                "type": "hayeon",
+                "ko": "올",
+                "en": "Come"
+            },
+            {
+                "type": "hayeon",
+                "ko": "와",
+                "en": "on"
+            },
+            {
+                "type": "hayeon",
+                "ko": "뭐야",
+                "en": "What?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "로맨틱하다",
+                "en": "That's romantic."
+            },
+            {
+                "type": "hayeon",
+                "ko": "뭐야 설레쟈나~",
+                "en": "What, that makes my heart flutter~"
+            },
+            {
+                "type": "hayeon",
+                "ko": "우리 심심한데",
+                "en": "We're bored, so"
+            },
+            {
+                "type": "hayeon",
+                "ko": "큐앤에이나 하자",
+                "en": "let's do a Q&A."
+            },
+            {
+                "type": "hayeon",
+                "ko": "어젠 문제 맞추기였으면",
+                "en": "Yesterday we guessed the answers to questions,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "오늘은 질문해",
+                "en": "but today, ask me questions."
+            },
+            {
+                "type": "fan",
+                "ko": "🌊 질문. 하연이는 왜 이렇게 사랑스럽나요",
+                "en": "🌊 Question: Why are you so lovable, Hayeon?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "그건 저도잘… 이렇게 태어나버려써 ㅎㅎ",
+                "en": "Even I don't really know… I was just born this way hehe."
+            },
+            {
+                "type": "fan",
+                "ko": "🌊 지금은 NXT 멤버들 전화번호 저장한거 바꿨어?",
+                "en": "🌊 Have you changed the saved phone numbers of the NXT members yet?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "주빈이만. 비니 였는데 주빈 으로바꿈\n걔가 내이름 정하연언니랑 해둬서😒😒",
+                "en": "Only Joobin. It used to be Bini, but I changed it to Joobin. She saved my name as 'Jeong Hayeon unnie' 😒😒"
+            },
+            {
+                "type": "fan",
+                "ko": "🌊 Q. 하연이 아이돌 안했다면 어떤 직업군 해보고 싶은지, 또 연기 전공인데 추후에 연기자와 가수 겸업 할 생각 있는지 궁금해",
+                "en": "🌊 Q. If you hadn't become an idol, what kind of job would you have wanted to try? And since you majored in acting, are you thinking about working as both an actor and a singer in the future?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "나는 배우가 옛날부터 꿈이였는데",
+                "en": "I've wanted to be an actress since a long time ago,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "어쩌다보니 회사에들어오게 되면서",
+                "en": "But somehow, as I ended up joining the company,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "아이돌이 꿈이 된 케이스라",
+                "en": "my dream became being an idol."
+            },
+            {
+                "type": "hayeon",
+                "ko": "나중에 연기도 보여드리고 싶은데 ",
+                "en": "I'd like to show you my acting someday, "
+            },
+            {
+                "type": "hayeon",
+                "ko": "지금은 트리플에스로서 웨이브한테 집중할래",
+                "en": "but for now, as tripleS, I want to focus on WAV."
+            },
+            {
+                "type": "hayeon",
+                "ko": "나 연기 에이스였어 미안한데 ㅋ",
+                "en": "I was an acting ace, just so you know ㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "날아다니지 그냥",
+                "en": "I was just flying around."
+            },
+            {
+                "type": "fan",
+                "ko": "🌊 만약 연기 하면 선역 vs 악역",
+                "en": "🌊 If you act, would you prefer a good role or a villain role?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "난 여태 악역을 많이 했어서 선한역해벌래",
+                "en": "I've played villains a lot so far, so I want to try a kind-hearted role."
+            },
+            {
+                "type": "hayeon",
+                "ko": "연기 배울때 악역했어 주로",
+                "en": "When I was learning acting, I mostly played villains."
+            },
+            {
+                "type": "hayeon",
+                "ko": "막 괴롭히고 그런 역할이라기보다",
+                "en": "Rather than roles where I bullied people or anything,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "빌런 막ㅋㄹㅋㅎㅋㄹㅋㄹ",
+                "en": "like a villain ㅋㄹㅋㅎㅋㄹㅋㄹ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "사이코패스",
+                "en": "A psychopath,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이런거",
+                "en": "things like that."
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋ",
+                "en": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "연기 아니고 그대로 하면 됐다고?…..",
+                "en": "You say I didn't need to act, I could just be myself?….."
+            },
+            {
+                "type": "hayeon",
+                "ko": "어허",
+                "en": "Ahem."
+            },
+            {
+                "type": "hayeon",
+                "ko": "내 동물 이모지?",
+                "en": "My animal emoji?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "나 뭐야?",
+                "en": "What am I?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "나 닮은게 너무 많아",
+                "en": "There are so many things I resemble."
+            },
+            {
+                "type": "hayeon",
+                "ko": "만의얼굴이야",
+                "en": "I'm a face with a thousand looks."
+            },
+            {
+                "type": "hayeon",
+                "ko": "햄스터 고양이 고슴도치 족제비 ",
+                "en": "Hamster, cat, hedgehog, weasel, "
+            },
+            {
+                "type": "hayeon",
+                "ko": "더많네…,?",
+                "en": "There are even more…,?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "아 나도 귀여운거 한다규",
+                "en": "Hey, I do cute things too."
+            },
+            {
+                "type": "hayeon",
+                "ko": "돼지 누구냐",
+                "en": "Who's the pig?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "…..",
+                "en": "….."
+            },
+            {
+                "type": "hayeon",
+                "ko": "트리플에스에 없는 동물",
+                "en": "An animal that isn't in tripleS."
+            },
+            {
+                "type": "hayeon",
+                "ko": "뭐있지?",
+                "en": "What could there be?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "나 고슴도치 닮았어?",
+                "en": "Do I look like a hedgehog?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "귀엽긴한데…",
+                "en": "It's cute, though…"
+            },
+            {
+                "type": "hayeon",
+                "ko": "족제비는 무섭잖아..",
+                "en": "A weasel is scary.."
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹ",
+                "en": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "근데 무슨느낌인지 알아서 킹받네",
+                "en": "But I get what you mean, so it's annoying."
+            },
+            {
+                "type": "hayeon",
+                "ko": "나 그럼 ",
+                "en": "Then I'll, "
+            },
+            {
+                "type": "hayeon",
+                "ko": "젤 많은걸로 할게",
+                "en": "go with the one that got the most votes."
+            },
+            {
+                "type": "hayeon",
+                "ko": "말해줘",
+                "en": "Tell me."
+            },
+            {
+                "type": "hayeon",
+                "ko": "햄스터랑 족제비가 지금 젤많아",
+                "en": "Hamster and weasel are the most popular right now."
+            },
+            {
+                "type": "hayeon",
+                "ko": "근데 족제비 이모티콘이 있어?",
+                "en": "But is there even a weasel emoji?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㄹㄹㅋㄹㅋㄹㅋㄹㅋㅋㄹ",
+                "en": "ㅋㄹㄹㅋㄹㅋㄹㅋㄹㅋㅋㄹ"
+            },
+            {
+                "type": "fan",
+                "ko": "🌊 🦶🐦‍⬛?",
+                "en": "🌊 🦶🐦‍⬛?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이러넼ㅋㄹㄹㅋㄹㅋㄹㄹㄹ",
+                "en": "i'm like this?ㅋㄹㄹㅋㄹㅋㄹㄹㄹ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "니엔언니가",
+                "en": "Nien unnie"
+            },
+            {
+                "type": "hayeon",
+                "ko": "여우 추천했다고요?",
+                "en": "recommended a fox?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "올~~",
+                "en": "Oh~~"
+            },
+            {
+                "type": "hayeon",
+                "ko": "멤버들은 다 날 여우상으로 보네",
+                "en": "The members all see me as a fox type."
+            },
+            {
+                "type": "hayeon",
+                "ko": "웨이브는 족제비곸ㄹㅎㅋㅋㅎㅋㅎㅎㅋ",
+                "en": "WAV says weasel ㅋㄹㅎㅋㅋㅎㅋㅎㅎㅋ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "신위언니가 여우이모지야?!",
+                "en": "Xinyu unnie is the fox emoji?!"
+            },
+            {
+                "type": "hayeon",
+                "ko": "그럼 앙대",
+                "en": "Then that won't work."
+            },
+            {
+                "type": "hayeon",
+                "ko": "햄스터도 많네",
+                "en": "There are lots of hamsters too."
+            },
+            {
+                "type": "hayeon",
+                "ko": "나 이런거 결정 못해",
+                "en": "I can't make decisions about things like this."
+            },
+            {
+                "type": "hayeon",
+                "ko": "살려줘!!!!",
+                "en": "Save me!!!!"
+            },
+            {
+                "type": "hayeon",
+                "ko": "자그럼",
+                "en": "Okay, then,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "햄스터 아니면 고슴도치로 가자",
+                "en": "let's go with either hamster or hedgehog."
+            },
+            {
+                "type": "hayeon",
+                "ko": "과반수로",
+                "en": "By majority vote,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "고슴도치가 되었어요",
+                "en": "I became a hedgehog."
+            },
+            {
+                "type": "hayeon",
+                "ko": "족제비도 맘에드는데",
+                "en": "I like weasels too,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "이모지가 없어서",
+                "en": "but since there's no emoji,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "탈락",
+                "en": "it's out."
+            },
+            {
+                "type": "hayeon",
+                "ko": "아이돌중에 이모지가",
+                "en": "Among idols, someone whose emoji is"
+            },
+            {
+                "type": "hayeon",
+                "ko": "고슴도치인사람은",
+                "en": "a hedgehog,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "내가 최초일거야",
+                "en": "I must be the first."
+            },
+            {
+                "type": "hayeon",
+                "ko": "웨이브가 정한거니까",
+                "en": "Since WAV chose it,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "괜찮이",
+                "en": "it's fine."
+            },
+            {
+                "type": "hayeon",
+                "ko": "좋아",
+                "en": "Good."
+            },
+            {
+                "type": "hayeon",
+                "ko": "🦔🦔",
+                "en": "🦔🦔"
+            },
+            {
+                "type": "hayeon",
+                "ko": "화나게하면",
+                "en": "If you make me angry,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "바로 찌르는거야",
+                "en": "I'll prick you right away."
+            },
+            {
+                "type": "hayeon",
+                "ko": "나 편의점 가서도 결정못해서",
+                "en": "Even when I went to the convenience store, I couldn't decide,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "20분동안 같은자리에 서있어서",
+                "en": "so I stood in the same spot for 20 minutes,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "알바분이 이상하게 쳐다본적도 있음ㅋㅋㅎㅋㅎㅋㅎㅋㄹㅋㄹㄹ",
+                "en": "and the clerk even gave me a weird lookㅋㅋㅎㅋㅎㅋㅎㅋㄹㅋㄹㄹ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "진심",
+                "en": "Seriously."
+            },
+            {
+                "type": "hayeon",
+                "ko": "멍때리면서",
+                "en": "While spacing out,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "아..뭐사지…",
+                "en": "I was like, 'Ah.. what should I get…'"
+            },
+            {
+                "type": "fan",
+                "ko": "🌊 알바분 무서웠겠다",
+                "en": "🌊 The part-timer must have been scared."
+            },
+            {
+                "type": "hayeon",
+                "ko": "진짜로",
+                "en": "For real."
+            },
+            {
+                "type": "hayeon",
+                "ko": "도시락을살지 컵밥을 살지였던거같은데",
+                "en": "I think I was deciding between buying a lunchbox or a cup rice bowl."
+            },
+            {
+                "type": "hayeon",
+                "ko": "결국컵밥",
+                "en": "In the end, the cup rice bowl."
+            },
+            {
+                "type": "hayeon",
+                "ko": "김치 날치알컵밥",
+                "en": "Kimchi and flying-fish-roe cup rice bowl."
+            },
+            {
+                "type": "hayeon",
+                "ko": "내최애",
+                "en": "My favorite."
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅇㅋㅇㅋ 다음에 고민될땐",
+                "en": "Okay, okay. Next time when you can't decide,"
+            },
+            {
+                "type": "hayeon",
+                "ko": " 한테 물어보러 올게",
+                "en": "한테 물어보러 올게"
+            },
+            {
+                "type": "hayeon",
+                "ko": "골라줘",
+                "en": "Pick for me."
+            },
+            {
+                "type": "hayeon",
+                "ko": "오늘",
+                "en": "Today,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "알찬 하루였다",
+                "en": "was a fulfilling day."
+            },
+            {
+                "type": "hayeon",
+                "ko": "맞지",
+                "en": "Right?"
+            },
+            {
+                "type": "hayeon",
+                "ko": "나와 야무지게 하루를 마무리했으니",
+                "en": "Since I wrapped up the day nicely with you,"
+            },
+            {
+                "type": "hayeon",
+                "ko": "어서 잠을 자도록.",
+                "en": "go get some sleep."
+            },
+            {
+                "type": "hayeon",
+                "ko": "우웅 난 방학이라니까안~",
+                "en": "Uuung, I told you I'm on vacation~"
+            },
+            {
+                "type": "hayeon",
+                "ko": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹ",
+                "en": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹ"
+            },
+            {
+                "type": "hayeon",
+                "ko": "난 잘구양",
+                "en": "I'm going to sleep now."
+            },
+            {
+                "type": "hayeon",
+                "ko": "잘자",
+                "en": "Good night."
+            },
+            {
+                "type": "hayeon",
+                "ko": "😘",
+                "en": "😘"
+            }
+        ]
+    },
+    {
         "folder": "2024/02/11",
         "date": "2024-02-11",
         "credit": {

@@ -712,6 +712,7 @@ App.getConversationIndex = function (conversation) {
 App.showConversation = function (conversation) {
 
     App.state.selectedConversation = conversation;
+document.getElementById("ha-archive-browser")?.classList.add("ha-hidden");
 
 
 App.cache.searchResults.classList.add("hidden");
@@ -882,7 +883,7 @@ const closeBtn =
         "nav-btn"
     );
 
-closeBtn.textContent = "✕ Close";
+closeBtn.textContent = "← Back to Archive";
 
 closeBtn.onclick = () => {
 
@@ -899,6 +900,11 @@ closeBtn.onclick = () => {
     history.replaceState({}, "", url);
 
     App.render();
+
+    window.setTimeout(() => {
+        document.querySelector(".fromm-topbar")?.scrollIntoView({ behavior: "smooth", block: "start" });
+        App.cache.search?.focus({ preventScroll: true });
+    }, 80);
 
 };
 
@@ -926,7 +932,9 @@ nav.append(
     nextBtn
 );
 
-header.append(title, info);
+const context = App.utils.create("p", "ha-conversation-context");
+context.textContent = "Archived fan messages and Jeong Hayeon's replies, preserved in their original order.";
+header.append(title, info, context);
 
 if (window.innerWidth <= 768) {
 
@@ -1044,76 +1052,21 @@ container.appendChild(bottomNav);
 ============================================ */
 
 App.buildSearchIndex = function () {
-
-    App.state.searchIndex = App.state.conversations.map(conversation => {
-
-        const date = new Date(conversation.date);
-
-        const keywords = new Set();
-
-        // Date formats
-        keywords.add(conversation.date);
-
-        keywords.add(String(date.getFullYear()));
-
-        keywords.add(
-            date.toLocaleString("en-US", {
-                month: "long"
-            }).toLowerCase()
-        );
-
-        keywords.add(
-            date.toLocaleString("en-US", {
-                month: "short"
-            }).toLowerCase()
-        );
-
-        keywords.add(String(date.getMonth() + 1));
-        keywords.add(String(date.getMonth() + 1).padStart(2, "0"));
-
-        keywords.add(String(date.getDate()));
-        keywords.add(String(date.getDate()).padStart(2, "0"));
-
-        keywords.add(
-            App.utils
-                .formatDate(conversation.date)
-                .toLowerCase()
-        );
-
-        // Message contents
-if (conversation.messages) {
-
-    conversation.messages.forEach(message => {
-
-        if (message.ko)
-            keywords.add(message.ko.toLowerCase());
-
-        if (message.en)
-            keywords.add(message.en.toLowerCase());
-
-        if (message.image || message.images?.length)
-            keywords.add("photo");
-
-        if (message.video || message.videos?.length)
-            keywords.add("video");
-
-        if (message.voice || message.voices?.length)
-            keywords.add("voice");
-
+    // Index each message independently so results can preview and jump to the
+    // exact matching message, like the Seoah archive.
+    App.state.searchIndex = [];
+    App.state.conversations.forEach(conversation => {
+        const date = conversation.date || "";
+        const dateText = App.utils.formatDate(date).toLowerCase();
+        (conversation.messages || []).forEach((message, index) => {
+            App.state.searchIndex.push({
+                conversation, message, index,
+                text: [message.ko, message.en].filter(Boolean).join(" "),
+                dateText,
+                type: message.type || "message"
+            });
+        });
     });
-
-}
-
-        return {
-
-            conversation,
-
-            keywords: [...keywords]
-
-        };
-
-    });
-
 };
 
 /* ============================================
@@ -1130,6 +1083,8 @@ App.init = async function () {
 
 cacheDOM();
 
+App.bindArchiveBrowser();
+
 App.initBackToTop();
 
 await App.loadArchive();
@@ -1138,31 +1093,20 @@ const params = new URLSearchParams(window.location.search);
 const requestedDate = params.get("date");
 
 if (requestedDate) {
-
     const conversation = App.state.conversations.find(
         c => c.date === requestedDate
     );
-
     if (conversation) {
         App.state.selectedConversation = conversation;
-    }
-
-} else {
-
-    const rememberedDate = App.loadLastConversation();
-
-    if (rememberedDate) {
-        App.state.selectedConversation =
-            App.state.conversations.find(
-                c => c.date === rememberedDate
-            ) || null;
-    }
-
-    if (!App.state.selectedConversation) {
-        App.state.selectedConversation =
-            App.state.conversations[0] || null;
+    } else {
+        const cleanURL = new URL(window.location);
+        cleanURL.searchParams.delete("date");
+        history.replaceState({}, "", cleanURL);
     }
 }
+
+// A normal visit starts at the archive browser instead of auto-opening
+// the previously viewed or newest conversation.
 
 App.state.initialized = true;
 App.render();
@@ -1765,6 +1709,8 @@ App.renderConversationBody = function (conversation) {
 
     conversation.messages.forEach((message, index) => {
 
+        message._archiveIndex = index;
+
 while (
     noticeIndex < notices.length &&
     notices[noticeIndex].position === index
@@ -2013,6 +1959,10 @@ App.renderMessage = function (message) {
 
     const bubble =
         App.utils.create("div", "message");
+
+    if (Number.isInteger(message._archiveIndex)) {
+        bubble.dataset.messageIndex = String(message._archiveIndex);
+    }
 
 const messageType =
     message.type === "hayeon"
@@ -2588,6 +2538,104 @@ App.openImage = function (src) {
    MASTER RENDER
 ============================================ */
 
+
+/* ============================================
+   HAYEON ARCHIVE BROWSER
+   ============================================ */
+
+App.archiveBrowserState = {
+    year: "all",
+    month: "all",
+    order: "newest"
+};
+
+App.renderArchiveBrowser = function () {
+    const grid = document.getElementById("ha-archive-grid");
+    const summary = document.getElementById("ha-archive-summary");
+    const yearSelect = document.getElementById("ha-archive-year");
+    const monthSelect = document.getElementById("ha-archive-month");
+    const orderSelect = document.getElementById("ha-archive-order");
+    if (!grid || !summary) return;
+
+    const months = App.config.months;
+    const conversations = [...(App.state.conversations || [])];
+    const years = [...new Set(conversations.map(c => String(c.date || "").slice(0, 4)).filter(Boolean))]
+        .sort((a, b) => b.localeCompare(a));
+
+    if (yearSelect && yearSelect.options.length !== years.length + 1) {
+        yearSelect.innerHTML = '<option value="all">All years</option>' +
+            years.map(y => `<option value="${y}">${y}</option>`).join("");
+    }
+    if (monthSelect && monthSelect.options.length !== months.length + 1) {
+        monthSelect.innerHTML = '<option value="all">All months</option>' +
+            months.map(m => `<option value="${m}">${m}</option>`).join("");
+    }
+    if (yearSelect) yearSelect.value = App.archiveBrowserState.year;
+    if (monthSelect) monthSelect.value = App.archiveBrowserState.month;
+    if (orderSelect) orderSelect.value = App.archiveBrowserState.order;
+
+    const monthNum = App.archiveBrowserState.month === "all"
+        ? "all"
+        : String(months.indexOf(App.archiveBrowserState.month) + 1).padStart(2, "0");
+
+    const visible = conversations.filter(c => {
+        const date = String(c.date || "");
+        return (App.archiveBrowserState.year === "all" || date.slice(0, 4) === App.archiveBrowserState.year) &&
+            (monthNum === "all" || date.slice(5, 7) === monthNum);
+    }).sort((a, b) => {
+        const cmp = String(a.date || "").localeCompare(String(b.date || ""));
+        return App.archiveBrowserState.order === "oldest" ? cmp : -cmp;
+    });
+
+    summary.textContent = `${visible.length} conversation${visible.length === 1 ? "" : "s"}`;
+    grid.innerHTML = "";
+
+    if (!visible.length) {
+        grid.innerHTML = '<div class="ha-archive-empty"><span>♡</span><h3>No conversations found</h3><p>Try another year or month.</p></div>';
+        return;
+    }
+
+    visible.forEach(conversation => {
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = "ha-archive-card";
+        const date = String(conversation.date || "");
+        const messageCount = Array.isArray(conversation.messages) ? conversation.messages.length : 0;
+        const noticeCount = Array.isArray(conversation.notices) ? conversation.notices.length : 0;
+        const meta = [`${messageCount} messages`];
+        if (noticeCount) meta.push(`${noticeCount} notice${noticeCount === 1 ? "" : "s"}`);
+        if (conversation.credit) meta.push("Contributor credit");
+
+        card.innerHTML = `
+            <span class="ha-archive-card-top">
+                <strong>${App.utils.escapeHTML(App.utils.formatDate(date))}</strong>
+                <span aria-hidden="true">↗</span>
+            </span>
+            <span class="ha-archive-card-meta">${meta.map(App.utils.escapeHTML).join(" · ")}</span>
+        `;
+        card.addEventListener("click", () => App.showConversation(conversation));
+        grid.appendChild(card);
+    });
+};
+
+App.bindArchiveBrowser = function () {
+    const year = document.getElementById("ha-archive-year");
+    const month = document.getElementById("ha-archive-month");
+    const order = document.getElementById("ha-archive-order");
+    year?.addEventListener("change", () => {
+        App.archiveBrowserState.year = year.value;
+        App.renderArchiveBrowser();
+    });
+    month?.addEventListener("change", () => {
+        App.archiveBrowserState.month = month.value;
+        App.renderArchiveBrowser();
+    });
+    order?.addEventListener("change", () => {
+        App.archiveBrowserState.order = order.value;
+        App.renderArchiveBrowser();
+    });
+};
+
 App.render = function () {
 
     const ui = App.loadUIState();
@@ -2611,79 +2659,39 @@ App.updateStatistics();
 App.buildTimeline();
 
 if (App.state.selectedConversation) {
-
+    document.getElementById("ha-archive-browser")?.classList.add("ha-hidden");
     App.showConversation(App.state.selectedConversation);
-
 } else {
-
-    App.buildTimeline();
-
-    App.cache.container.innerHTML = `
-         
-    `;
+    App.cache.container.innerHTML = "";
+    document.getElementById("ha-archive-browser")?.classList.remove("ha-hidden");
+    App.renderArchiveBrowser();
 }
 
 };
 
 App.matchConversation = function (entry, query) {
-
-    const tokens = query
-        .trim()
-        .toLowerCase()
-        .split(/\s+/)
-        .filter(Boolean);
-
-    let matches = 0;
-
-    for (const keyword of entry.keywords) {
-
-        const text = keyword.toLowerCase();
-
-        if (tokens.every(token => text.includes(token))) {
-            matches++;
-        }
-
-    }
-
-    return matches;
-
+    const tokens = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const haystack = `${entry.text} ${entry.dateText} ${entry.conversation.date}`.toLowerCase();
+    return tokens.every(token => haystack.includes(token)) ? tokens.length : 0;
 };
 
 App.findSearchResults = function (query) {
-
     const results = [];
-
     App.state.searchIndex.forEach(entry => {
-
-        const matches =
-            App.matchConversation(entry, query);
-
-        if (!matches) return;
-
-        results.push({
-
-            conversation: entry.conversation,
-
-            matches
-
-        });
-
+        const matches = App.matchConversation(entry, query);
+        if (matches) results.push({ ...entry, matches });
     });
-
+    const tokens = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
     results.sort((a, b) => {
-
-        if (b.matches !== a.matches)
-            return b.matches - a.matches;
-
-        return new Date(b.conversation.date) -
-               new Date(a.conversation.date);
-
+        const score = entry => {
+            const text = entry.text.toLowerCase();
+            return tokens.reduce((n, token) => n + (text.includes(token) ? 2 : 0), 0) +
+                (text.trim() === query.trim().toLowerCase() ? 10 : 0);
+        };
+        return score(b) - score(a) || b.conversation.date.localeCompare(a.conversation.date) || a.index - b.index;
     });
-
-    return results;
-
+    return results.slice(0, 150);
 };
-
 
 App.previewConversation = function (conversation) {
 
@@ -2777,16 +2785,6 @@ App.state.selectedSuggestion = -1;
         ] = result.matches;
 
     });
-
-    if (results.length === 1) {
-
-        App.showConversation(
-            results[0].conversation
-        );
-
-        return;
-
-    }
 
     App.render();
 
@@ -3211,90 +3209,47 @@ console.log(
 );
 
 App.renderSearchSuggestions = function(results){
-
     const box = App.cache.searchResults;
-
-    if(!box) return;
-
-    box.innerHTML="";
-
-    if(!results.length){
-
-        box.classList.add("hidden");
-
+    if (!box) return;
+    box.innerHTML = "";
+    if (!results.length) {
+        const empty = document.createElement("div");
+        empty.className = "search-result-empty";
+        empty.textContent = "No matching messages found. Try another word or phrase.";
+        box.appendChild(empty);
+        box.classList.remove("hidden");
         return;
-
     }
-
-box.onmouseleave = () => {
-
-    App.state.selectedSuggestion = -1;
-
-    App.restoreTimelinePreview();
-
-};
-
-    results.forEach((result,index)=>{
-
-        const item=document.createElement("div");
-
-        item.className="search-result";
-
-if (index === App.state.selectedSuggestion) {
-    item.classList.add("active");
-}
-
-        item.innerHTML=`
-
-            <div>
-
-                📅 ${App.utils.formatDate(result.conversation.date)}
-
-            </div>
-
-            <small>
-
-                ${result.conversation.messages.length} messages
-
-            </small>
-
-        `;
-
-item.onmouseenter = () => {
-
-    App.state.selectedSuggestion = index;
-
-    App.previewConversation(result.conversation);
-
-};
-
-item.onclick = ()=>{
-
-    box.classList.add("hidden");
-
-App.restoreTimelinePreview();
-
-    App.showConversation(result.conversation);
-
-    if (window.matchMedia("(max-width:768px)").matches){
-
-        document.getElementById("fromm-container")
-            ?.scrollIntoView({
-
-                behavior:"instant",
-
-                block:"start"
-
-            });
-
-    }
-
-};
-
+    results.forEach(result => {
+        const item = document.createElement("button");
+        item.type = "button";
+        item.className = "search-result";
+        const date = App.utils.escapeHTML(App.utils.formatDate(result.conversation.date));
+        const sender = result.type === "hayeon" ? "Jeong Hayeon" :
+            result.type === "fan" ? "Fan message" : App.utils.escapeHTML(result.type);
+        const safeText = App.utils.escapeHTML(result.text || "(Media message)");
+        const escapedQuery = (App.state.search || "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        let snippet = safeText;
+        if (escapedQuery) {
+            try { snippet = safeText.replace(new RegExp(`(${escapedQuery})`, "ig"), "<mark>$1</mark>"); }
+            catch { /* retain escaped text */ }
+        }
+        item.innerHTML = `<span class="search-result-copy"><strong>${date} <i>·</i> ${sender}</strong><span class="search-result-snippet">${snippet}</span></span><span class="search-result-arrow">↗</span>`;
+        item.addEventListener("click", () => {
+            box.classList.add("hidden");
+            App.restoreTimelinePreview();
+            App.showConversation(result.conversation);
+            window.setTimeout(() => {
+                const target = App.cache.viewer?.querySelector(`[data-message-index="${result.index}"]`);
+                if (target) {
+                    target.classList.add("search-hit");
+                    target.scrollIntoView({ behavior: "smooth", block: "center" });
+                    window.setTimeout(() => target.classList.remove("search-hit"), 2600);
+                }
+            }, 350);
+        });
         box.appendChild(item);
-
     });
-
     box.classList.remove("hidden");
+};
 
-}
