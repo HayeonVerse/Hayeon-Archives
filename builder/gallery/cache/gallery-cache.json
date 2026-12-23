@@ -16743,6 +16743,46 @@
                 }
             },
             "updated": 1798012590625
+        },
+        "2026/December/23 - X Post M2MPD Official": {
+            "fingerprint": "1cfb5eb2252e044670a5d07f5c94f50b1b85e433",
+            "album": {
+                "path": "2026/December/23 - X Post M2MPD Official",
+                "info": {
+                    "title": "X Post M2MPD Official",
+                    "date": "December 23",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "HaNzfKzaMAAfbEH.jpg",
+                    "files": [
+                        "HaNzfKzaMAAfbEH.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1798021130427
+        },
+        "2026/December/23 - Youtube M2 Official": {
+            "fingerprint": "ccafc03d9ce777fa4b665a9faf46583d5364cf94",
+            "album": {
+                "path": "2026/December/23 - Youtube M2 Official",
+                "info": {
+                    "title": "Youtube M2 Official",
+                    "date": "December 23",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [
+                        "https://youtu.be/OU6_DAx3rq0"
+                    ],
+                    "cover": "image-hd.jpg",
+                    "files": [
+                        "image-hd.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1798021130429
         }
     }
 }
