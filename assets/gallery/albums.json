@@ -48,6 +48,23 @@
         }
     },
     {
+        "path": "2026/December/23 - Youtube TripleS Official",
+        "info": {
+            "title": "Youtube TripleS Official",
+            "date": "December 23",
+            "source": "Archive",
+            "tags": [],
+            "video": [
+                "https://youtube.com/shorts/f9uUShHAirw?is=ZPmjuxzWmMVnJh2p"
+            ],
+            "cover": "image-hd.jpg",
+            "files": [
+                "image-hd.jpg"
+            ],
+            "coverType": "image"
+        }
+    },
+    {
         "path": "2026/December/22 - Hayeon Tour Diary",
         "info": {
             "title": "Hayeon Tour Diary",

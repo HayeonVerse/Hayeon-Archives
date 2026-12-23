@@ -16783,6 +16783,27 @@
                 }
             },
             "updated": 1798021130429
+        },
+        "2026/December/23 - Youtube TripleS Official": {
+            "fingerprint": "49477af3ba469851767c26381b3549a53bfb4511",
+            "album": {
+                "path": "2026/December/23 - Youtube TripleS Official",
+                "info": {
+                    "title": "Youtube TripleS Official",
+                    "date": "December 23",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [
+                        "https://youtube.com/shorts/f9uUShHAirw?is=ZPmjuxzWmMVnJh2p"
+                    ],
+                    "cover": "image-hd.jpg",
+                    "files": [
+                        "image-hd.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1798025894629
         }
     }
 }
