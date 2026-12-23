@@ -1,5 +1,36 @@
 [
     {
+        "path": "2026/December/23 - 3rd Wav Fanclub",
+        "info": {
+            "title": "3rd Wav Fanclub",
+            "date": "December 23",
+            "source": "Archive",
+            "tags": [],
+            "video": [],
+            "cover": "37.jpg",
+            "files": [
+                "37.jpg",
+                "38.jpg"
+            ],
+            "coverType": "image"
+        }
+    },
+    {
+        "path": "2026/December/22 - Hayeon Tour Diary",
+        "info": {
+            "title": "Hayeon Tour Diary",
+            "date": "December 22",
+            "source": "Archive",
+            "tags": [],
+            "video": [],
+            "cover": "Hayeon_tour_diary.png",
+            "files": [
+                "Hayeon_tour_diary.png"
+            ],
+            "coverType": "image"
+        }
+    },
+    {
         "path": "2026/December/22 - Youtube Shorts Lucky Factory Studio",
         "info": {
             "title": "Youtube Shorts Lucky Factory Studio",

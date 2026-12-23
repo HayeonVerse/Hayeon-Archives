@@ -16704,6 +16704,45 @@
                 }
             },
             "updated": 1797935355192
+        },
+        "2026/December/22 - Hayeon Tour Diary": {
+            "fingerprint": "74b90b499b91d155fb63cfca703cb1f7f90601b4",
+            "album": {
+                "path": "2026/December/22 - Hayeon Tour Diary",
+                "info": {
+                    "title": "Hayeon Tour Diary",
+                    "date": "December 22",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "Hayeon_tour_diary.png",
+                    "files": [
+                        "Hayeon_tour_diary.png"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1798012590623
+        },
+        "2026/December/23 - 3rd Wav Fanclub": {
+            "fingerprint": "3ff46f31a8f08034da0c0cb77915aff79727d2d1",
+            "album": {
+                "path": "2026/December/23 - 3rd Wav Fanclub",
+                "info": {
+                    "title": "3rd Wav Fanclub",
+                    "date": "December 23",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "37.jpg",
+                    "files": [
+                        "37.jpg",
+                        "38.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1798012590625
         }
     }
 }
