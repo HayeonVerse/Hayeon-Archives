@@ -16804,6 +16804,27 @@
                 }
             },
             "updated": 1798025894629
+        },
+        "2026/December/24 - Youtube Shorts M2 Official": {
+            "fingerprint": "e8fb212b7d31ec3d0a332be27762d0ece7e695be",
+            "album": {
+                "path": "2026/December/24 - Youtube Shorts M2 Official",
+                "info": {
+                    "title": "Youtube Shorts M2 Official",
+                    "date": "December 24",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [
+                        "https://youtube.com/shorts/-oBKb1OcG70?si=AM6ja2g6H7hpb9pa"
+                    ],
+                    "cover": "image-hd.jpg",
+                    "files": [
+                        "image-hd.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1798083933856
         }
     }
 }
