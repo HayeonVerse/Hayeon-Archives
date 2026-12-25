@@ -16846,6 +16846,26 @@
                 }
             },
             "updated": 1798165942655
+        },
+        "2026/December/25 - News Yahoo JP": {
+            "fingerprint": "2611f6d6656ce8f4770040065d37519b590cc4ab",
+            "album": {
+                "path": "2026/December/25 - News Yahoo JP",
+                "info": {
+                    "title": "News Yahoo JP",
+                    "date": "December 25",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [],
+                    "cover": "HaYnZSRa0AA6ViS.jpg",
+                    "files": [
+                        "HaYnZSRa0AA6ViS.jpg",
+                        "HaYnZSWaQAAfCZr.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1798208203190
         }
     }
 }
