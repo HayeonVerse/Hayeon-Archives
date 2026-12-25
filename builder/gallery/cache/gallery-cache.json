@@ -16825,6 +16825,27 @@
                 }
             },
             "updated": 1798083933856
+        },
+        "2026/December/25 - Youtube Shorts Lucky Factory Studio": {
+            "fingerprint": "9bab57ea3356029de2b1fc55865037f5e6617227",
+            "album": {
+                "path": "2026/December/25 - Youtube Shorts Lucky Factory Studio",
+                "info": {
+                    "title": "Youtube Shorts Lucky Factory Studio",
+                    "date": "December 25",
+                    "source": "Archive",
+                    "tags": [],
+                    "video": [
+                        "https://www.youtube.com/shorts/eLF5XoldyX0"
+                    ],
+                    "cover": "image-hd.jpg",
+                    "files": [
+                        "image-hd.jpg"
+                    ],
+                    "coverType": "image"
+                }
+            },
+            "updated": 1798165942655
         }
     }
 }
