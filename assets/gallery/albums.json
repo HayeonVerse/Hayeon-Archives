@@ -1,5 +1,21 @@
 [
     {
+        "path": "2026/December/28 - 3rd Wav Fanclub",
+        "info": {
+            "title": "3rd Wav Fanclub",
+            "date": "December 28",
+            "source": "Archive",
+            "tags": [],
+            "video": [],
+            "cover": "image_19.jpg",
+            "files": [
+                "image_19.jpg",
+                "image_44.jpg"
+            ],
+            "coverType": "image"
+        }
+    },
+    {
         "path": "2026/December/25 - News Yahoo JP",
         "info": {
             "title": "News Yahoo JP",
