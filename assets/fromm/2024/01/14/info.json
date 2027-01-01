@@ -1,17 +1,17 @@
 {
   "date": "2024-01-14",
-        "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
+  },
   "notices": [
-{
-  "icon": "🌙",
-  "type": "event",
-  "text": "this is a continuation of messages from January 13 that went past midnight.",
-  "position": 0
-},
+    {
+      "icon": "🌙",
+      "type": "event",
+      "text": "this is a continuation of messages from January 13 that went past midnight.",
+      "position": 0
+    },
     {
       "icon": "🕒",
       "type": "event",
@@ -902,7 +902,7 @@
     },
     {
       "type": "hayeon",
-      "ko": "…",
+      "ko": "….",
       "en": "…"
     },
     {
@@ -968,17 +968,17 @@
     {
       "type": "hayeon",
       "ko": "요 근래에 나오는것에 ",
-      "en": "If my cheeks look puffy in anything that comes out these days, please understand."
+      "en": "If I look puffy in anything that comes out these days,"
     },
     {
       "type": "hayeon",
       "ko": "볼빵빵이 있다면",
-      "en": "if I have puffy cheeks,"
+      "en": "with my cheeks all puffed up,"
     },
     {
       "type": "hayeon",
       "ko": "그건 이해해 주세여",
-      "en": "please understand that."
+      "en": "please understand."
     },
     {
       "type": "hayeon",
@@ -1073,12 +1073,12 @@
     {
       "type": "hayeon",
       "ko": "지금 웨이브는 뭘하고있을까~뭘 먹고있을까",
-      "en": "I always wonder what WAV is doing right now and what they're eating~"
+      "en": "I wonder what WAV is doing right now~ what they're eating~"
     },
     {
       "type": "hayeon",
       "ko": "늘 궁금해 하면서 ",
-      "en": "and I'm always curious."
+      "en": "I'm always curious about that."
     },
     {
       "type": "hayeon",
@@ -1168,7 +1168,7 @@
     {
       "type": "hayeon",
       "ko": "저 근데 진짜 ",
-      "en": "But I really am"
+      "en": "I'll come see you."
     },
     {
       "type": "hayeon",

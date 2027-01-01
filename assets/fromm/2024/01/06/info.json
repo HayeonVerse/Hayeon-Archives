@@ -4,23 +4,23 @@
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
-      "notices": [
-  {
-    "icon": "🖼️",
-    "type": "event",
-    "text": "Hayeon changed her Fromm profile picture.",
-    "image": "FPFP2.jpg",
-    "position": 0
   },
+  "notices": [
     {
-    "icon": "🖼️",
-    "type": "event",
-    "text": "Hayeon changed her Fromm profile background.",
-    "image": "FBG1.jpg",
-    "position": 0
-  }
-],
+      "icon": "🖼️",
+      "type": "event",
+      "text": "Hayeon changed her Fromm profile picture.",
+      "image": "FPFP2.jpg",
+      "position": 0
+    },
+    {
+      "icon": "🖼️",
+      "type": "event",
+      "text": "Hayeon changed her Fromm profile background.",
+      "image": "FBG1.jpg",
+      "position": 0
+    }
+  ],
   "messages": [
     {
       "type": "hayeon",
@@ -94,8 +94,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "점메추 해주세요",
-      "en": "Please recommend something for lunch!"
+      "ko": "Y/n 점메추 해주세요",
+      "en": "Y/n, please recommend something for lunch!"
     },
     {
       "type": "hayeon",
@@ -249,8 +249,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "하하ㅎ 저는 이제 연습하러 가봐야할거같아요오 ",
-      "en": "하하ㅎ I think I should head off to practice now."
+      "ko": "하하ㅎ Y/n 저는 이제 연습하러 가봐야할거같아요오 ",
+      "en": "하하ㅎ, Y/n, I think I should head off to practice now."
     },
     {
       "type": "hayeon",

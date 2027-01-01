@@ -1,18 +1,18 @@
 {
   "date": "2024-01-19",
-            "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
-    "notices": [
+  },
+  "notices": [
     {
       "icon": "🌙",
       "type": "event",
       "text": "this is a continuation of the messages from January 18, which continued past midnight.",
       "position": 0
     },
-   {
+    {
       "icon": "🕒",
       "type": "event",
       "text": "Later that day, Hayeon came back to Fromm",
@@ -177,8 +177,8 @@
     },
     {
       "type": "hayeon",
-      "ko": " 많이 드세여….",
-      "en": "Have lots of it…."
+      "ko": "Y/n 많이 드세여….",
+      "en": "Y/n, have lots of it…."
     },
     {
       "type": "hayeon",
@@ -511,9 +511,9 @@
       "en": "I like it, I like it~"
     },
     {
-      "type": "fan",
-      "ko": "   !! 몇시에잘거에요?",
-      "en": "   !! What time are you going to sleep?"
+      "type": "hayeon",
+      "ko": "Y/n!! 몇시에잘거에요?",
+      "en": "Y/n!! What time are you going to sleep?"
     },
     {
       "type": "hayeon",
@@ -672,8 +672,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "그럼 깜찍이 하연이는 이만",
-      "en": "Then this cute Hayeon is heading off"
+      "ko": "그럼 깜찍이 하연이는 이만, Y/n",
+      "en": "Then this cute Hayeon is heading off now, Y/n."
     },
     {
       "type": "hayeon",

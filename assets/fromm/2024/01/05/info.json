@@ -4,7 +4,7 @@
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
+  },
   "messages": [
     {
       "type": "hayeon",
@@ -117,9 +117,9 @@
       "en": "What are you doing right now?"
     },
     {
-      "type": "fan",
-      "ko": "🌊 마음속으로 가는중",
-      "en": "🌊 On my way into your hearts."
+      "type": "hayeon",
+      "ko": "마음속으로 가는중 Y/n",
+      "en": "I'm on my way into your heart, Y/n."
     },
     {
       "type": "hayeon",
@@ -357,9 +357,9 @@
       "en": "Late-night snack recommendations!"
     },
     {
-      "type": "fan",
-      "ko": "🌊 야식은 무조건 라면이죠",
-      "en": "🌊 Ramen is a must for a late-night snack."
+      "type": "hayeon",
+      "ko": "Y/n 야식은 무조건 라면이죠",
+      "en": "Y/n, ramen is a must for a late-night snack."
     },
     {
       "type": "hayeon",
@@ -402,9 +402,9 @@
       "en": "Haha."
     },
     {
-      "type": "fan",
-      "ko": "🌊 보면서도 웃겼어요",
-      "en": "🌊 It was funny even while watching it."
+      "type": "hayeon",
+      "ko": "보면서도 웃겼어요 Y/n",
+      "en": "It was funny even while watching it, Y/n"
     },
     {
       "type": "hayeon",

@@ -1,10 +1,10 @@
 {
   "date": "2024-02-08",
-                      "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
+  },
   "messages": [
     {
       "type": "hayeon",
@@ -178,8 +178,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "도 아무계획없이 새벽에 나가서 국밥집가보는거 추천",
-      "en": "You should try going out at dawn with no plans and visiting a gukbap place too"
+      "ko": "Y/n도 아무계획없이 새벽에 나가서 국밥집가보는거 추천",
+      "en": "I recommend that Y/n try going out at dawn with no plans and visiting a gukbap place too."
     },
     {
       "type": "hayeon",
@@ -393,8 +393,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "는 최애 음식뭐에요",
-      "en": "What’s your favorite food?"
+      "ko": "Y/n는 최애 음식뭐에요",
+      "en": "What's Y/n's favorite food?"
     },
     {
       "type": "hayeon",
@@ -478,8 +478,8 @@
     },
     {
       "type": "hayeon",
-      "ko": " 때문에",
-      "en": "Because of that"
+      "ko": "Y/n 때문에",
+      "en": "Because of Y/n."
     },
     {
       "type": "hayeon",

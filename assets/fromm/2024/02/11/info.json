@@ -1,26 +1,26 @@
 {
   "date": "2024-02-11",
-                          "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
-    "notices": [
-  {
-    "icon": "🖼️",
-    "type": "event",
-    "text": "Hayeon changed her Fromm profile picture.",
-    "image": "pfp.jpg",
-    "position": 50
   },
+  "notices": [
     {
-    "icon": "🖼️",
-    "type": "event",
-    "text": "Hayeon changed her Fromm background profile picture.",
-    "image": "fbg.jpg",
-    "position": 50
-  }
-],
+      "icon": "🖼️",
+      "type": "event",
+      "text": "Hayeon changed her Fromm profile picture.",
+      "image": "pfp.jpg",
+      "position": 50
+    },
+    {
+      "icon": "🖼️",
+      "type": "event",
+      "text": "Hayeon changed her Fromm background profile picture.",
+      "image": "fbg.jpg",
+      "position": 50
+    }
+  ],
   "messages": [
     {
       "type": "hayeon",
@@ -524,8 +524,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "Y/n",
-      "en": "Y/n"
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
     },
     {
       "type": "hayeon",

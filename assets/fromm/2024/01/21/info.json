@@ -1,10 +1,10 @@
 {
   "date": "2024-01-21",
-                "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
+  },
   "messages": [
     {
       "type": "hayeon",
@@ -398,6 +398,11 @@
     },
     {
       "type": "hayeon",
+      "ko": "Y/n",
+      "en": "Y/n"
+    },
+    {
+      "type": "hayeon",
       "ko": "인사하세요 다들",
       "en": "Everyone, say hello."
     },
@@ -420,6 +425,11 @@
       "type": "hayeon",
       "ko": "이제부터",
       "en": "from now on,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "Y/n",
+      "en": "Y/n"
     },
     {
       "type": "hayeon",

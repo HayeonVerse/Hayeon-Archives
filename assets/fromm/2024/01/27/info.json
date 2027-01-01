@@ -1,10 +1,10 @@
 {
   "date": "2024-01-27",
-      "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
+  },
   "messages": [
     {
       "type": "hayeon",
@@ -463,8 +463,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "도 깨울거임",
-      "en": "I'll wake you up too."
+      "ko": "Y/n도 깨울거임",
+      "en": "I'll wake Y/n up too."
     },
     {
       "type": "hayeon",

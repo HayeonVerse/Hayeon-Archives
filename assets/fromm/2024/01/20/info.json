@@ -1,10 +1,10 @@
 {
   "date": "2024-01-20",
-              "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
+  },
   "messages": [
     {
       "type": "hayeon",
@@ -38,8 +38,8 @@
     },
     {
       "type": "hayeon",
-      "ko": " 생각중..?",
-      "en": "Thinking about it..?"
+      "ko": "Y/n 생각중..?",
+      "en": "Thinking about, Y/n..?"
     },
     {
       "type": "hayeon",
@@ -93,8 +93,8 @@
     },
     {
       "type": "hayeon",
-      "ko": " 안좋아하는거? 그거어떻게 하는건데..",
-      "en": "What do you mean, not liking it? How do you even do that.."
+      "ko": "Y/n 안좋아하는거? 그거어떻게 하는건데..",
+      "en": "What do you mean, not liking Y/n? How do you even do that.."
     },
     {
       "type": "fan",
@@ -328,8 +328,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "상황극에서라도 맞이고 싶었나봐요 ㅋㅋㅋㅋ",
-      "en": "so I guess I wanted to be the oldest, even if only in pretend play ㅋㅋㅋㅋ"
+      "ko": "상황극에서라도 맞이고 싶었나봐요 ㅋㅋㅋㅋ Y/n",
+      "en": "I guess I wanted to be the oldest, even if only in pretend play, Y/n ㅋㅋㅋㅋ"
     },
     {
       "type": "hayeon",
@@ -429,7 +429,7 @@
     {
       "type": "fan",
       "ko": "🌊 그러면 린이 '거기가 아니라 저기야' 알려줄듯",
-      "en": "🌊 Then Rin would be like, 'It's not there, it's over there,' and show you."
+      "en": "🌊 Then Lynn would be like, 'It's not there, it's over there,' and show you."
     },
     {
       "type": "hayeon",
@@ -528,8 +528,8 @@
     },
     {
       "type": "hayeon",
-      "ko": " 도 좋은거만 보세요!",
-      "en": " You should only look at good things too!"
+      "ko": "Y/n도 좋은거만 보세요!",
+      "en": "Y/n, you should only look at good things too!"
     },
     {
       "type": "hayeon",
@@ -589,17 +589,17 @@
     {
       "type": "hayeon",
       "ko": "웨이브 존재만으로 ~",
-      "en": "Wavve, just being~"
+      "en": "WAV, just by being here~"
     },
     {
       "type": "hayeon",
       "ko": "버스타고가면서",
-      "en": "When I listen to that"
+      "en": "While riding the bus,"
     },
     {
       "type": "hayeon",
       "ko": "저거 들으먼",
-      "en": "while riding the bus,"
+      "en": "when I listen to that,"
     },
     {
       "type": "hayeon",

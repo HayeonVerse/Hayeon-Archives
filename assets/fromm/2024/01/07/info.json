@@ -4,7 +4,7 @@
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
+  },
   "messages": [
     {
       "type": "hayeon",
@@ -487,9 +487,9 @@
       "en": "Oh, light purple because your name is Hayeon? ㅋㄹㅌㄹㅋㄹㅋㅋㅋ"
     },
     {
-      "type": "fan",
-      "ko": "좋타",
-      "en": "Nice!"
+      "type": "hayeon",
+      "ko": "좋타 Y/n",
+      "en": "Nice, Y/n!"
     },
     {
       "type": "hayeon",

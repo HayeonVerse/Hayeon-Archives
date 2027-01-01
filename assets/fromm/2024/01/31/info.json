@@ -1,24 +1,24 @@
 {
   "date": "2024-01-31",
-        "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
-      "notices": [
+  },
+  "notices": [
     {
       "icon": "🌙",
       "type": "event",
       "text": "this is a continuation of the messages from January 30, which continued past midnight.",
       "position": 0
     },
-          {
+    {
       "icon": "🕒",
       "type": "event",
       "text": "Later that day, Hayeon came back to Fromm",
       "position": 44
     }
-],
+  ],
   "messages": [
     {
       "type": "hayeon",
@@ -102,8 +102,8 @@
     },
     {
       "type": "hayeon",
-      "ko": " 사랑 먹을게요 냠^^",
-      "en": "I'll eat it 냠^^"
+      "ko": "Y/n 사랑 먹을게요 냠^^",
+      "en": "I'll eat up Y/n's love, yum^^"
     },
     {
       "type": "hayeon",
@@ -237,8 +237,8 @@
     },
     {
       "type": "hayeon",
-      "ko": " 오늘두 잘자용!",
-      "en": "Sleep well today too!"
+      "ko": "Y/n 오늘두 잘자용!",
+      "en": "Good night to you too, Y/n!"
     },
     {
       "type": "hayeon",
@@ -357,8 +357,8 @@
     },
     {
       "type": "fan",
-      "ko": "너도 우리반에 좋아하는사람있어?",
-      "en": "Do you also like someone in our class?"
+      "ko": "🌊 너도 우리반에 좋아하는사람있어?",
+      "en": "🌊 Do you also like someone in our class?"
     },
     {
       "type": "hayeon",
@@ -457,8 +457,8 @@
     },
     {
       "type": "hayeon",
-      "ko": " 의 하루를 응원하고싶어서 일찍와썽",
-      "en": "I came early because I wanted to cheer you on today"
+      "ko": "Y/n의 하루를 응원하고싶어서 일찍와썽",
+      "en": "I came early because I wanted to cheer Y/n on today."
     },
     {
       "type": "hayeon",

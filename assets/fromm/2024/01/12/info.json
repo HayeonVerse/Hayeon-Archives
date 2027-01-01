@@ -1,10 +1,10 @@
 {
   "date": "2024-01-12",
-    "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
+  },
   "messages": [
     {
       "type": "hayeon",
@@ -88,8 +88,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "낼 일정있다 하면 12시 안엔자요",
-      "en": "If I have plans the next day, I go to bed before 12"
+      "ko": "Y/n, 낼 일정있다 하면 12시 안엔자요",
+      "en": "Y/n, if I have plans the next day, I go to bed before midnight."
     },
     {
       "type": "hayeon",
@@ -363,8 +363,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "라이브에서 물어본다구요?",
-      "en": "You're going to ask during the live?"
+      "ko": "Y/n, 라이브에서 물어본다구요?",
+      "en": "You're going to ask during the live, Y/n?"
     },
     {
       "type": "hayeon",
@@ -398,13 +398,13 @@
     },
     {
       "type": "hayeon",
-      "ko": "랑 같이 말하니까 잠들지않고 라이브를 볼수있겠군요",
-      "en": "I can stay awake and watch the live while chatting with you"
+      "ko": "Y/n이랑 같이 말하니까 잠들지않고 라이브를 볼수있겠군요",
+      "en": "I can stay awake and watch the live while talking with Y/n."
     },
     {
       "type": "hayeon",
-      "ko": "도 좋죠? 저랑 기다리니까 ~",
-      "en": "It's nice too, right? Since you're waiting with me ~"
+      "ko": "Y/n도 좋죠? 저랑 기다리니까 ~",
+      "en": "You like that too, right, Y/n? Since you're waiting with me~"
     },
     {
       "type": "hayeon",

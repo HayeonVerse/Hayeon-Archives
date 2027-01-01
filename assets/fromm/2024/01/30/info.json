@@ -1,12 +1,12 @@
 {
   "date": "2024-01-30",
-      "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
-      "notices": [
-      {
+  },
+  "notices": [
+    {
       "icon": "🕒",
       "type": "event",
       "text": "Later that day, Hayeon came back to Fromm",
@@ -18,7 +18,7 @@
       "text": "this message continued past midnight and is included in January 31.",
       "position": 156
     }
-],
+  ],
   "messages": [
     {
       "type": "hayeon",
@@ -72,8 +72,8 @@
     },
     {
       "type": "hayeon",
-      "ko": " 대답해!!",
-      "en": "Answer me!!"
+      "ko": "Y/n 대답해!!",
+      "en": "Answer me, Y/n!!"
     },
     {
       "type": "hayeon",
@@ -342,8 +342,8 @@
     },
     {
       "type": "hayeon",
-      "ko": " 잘자요❤️",
-      "en": "Good night❤️"
+      "ko": "Y/n 잘자요❤️",
+      "en": "Good night, Y/n❤️"
     },
     {
       "type": "hayeon",

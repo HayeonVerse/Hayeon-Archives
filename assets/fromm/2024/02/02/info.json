@@ -1,11 +1,11 @@
 {
   "date": "2024-02-02",
-            "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
-    "notices": [
+  },
+  "notices": [
     {
       "icon": "🌙",
       "type": "event",
@@ -201,8 +201,8 @@
     },
     {
       "type": "hayeon",
-      "ko": " 도 만나고",
-      "en": "and meet you too"
+      "ko": "Y/n도 만나고",
+      "en": "and get to meet Y/n like this"
     },
     {
       "type": "hayeon",
@@ -261,8 +261,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "을",
-      "en": "you"
+      "ko": "Y/n을",
+      "en": "Y/n"
     },
     {
       "type": "hayeon",

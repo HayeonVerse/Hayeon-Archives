@@ -1,11 +1,11 @@
 {
   "date": "2024 01 18",
-          "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
-    "notices": [
+  },
+  "notices": [
     {
       "icon": "🌙",
       "type": "event",
@@ -55,9 +55,9 @@
       "en": "Did you get good seats?!!"
     },
     {
-      "type": "fan",
-      "ko": "이 있는곳이 곧 좋은자리죠",
-      "en": "Wherever you are is a good seat"
+      "type": "hayeon",
+      "ko": "Y/n이 있는곳이 곧 좋은자리죠",
+      "en": "Wherever Y/n is, that's a good seat."
     },
     {
       "type": "hayeon",
@@ -416,8 +416,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "태워드릴까요?",
-      "en": "Would you like me to give you a ride?"
+      "ko": "태워드릴까요, Y/n?",
+      "en": "Would you like me to give you a ride, Y/n?"
     },
     {
       "type": "hayeon",

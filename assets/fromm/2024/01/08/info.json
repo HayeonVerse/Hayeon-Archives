@@ -4,7 +4,7 @@
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
+  },
   "messages": [
     {
       "type": "hayeon",
@@ -108,8 +108,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "아 ",
-      "en": "Ah"
+      "ko": "아 Y/n",
+      "en": "Ah, Y/n."
     },
     {
       "type": "hayeon",

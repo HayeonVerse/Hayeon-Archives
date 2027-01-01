@@ -1,10 +1,10 @@
 {
   "date": "2024-02-01",
-          "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
+  },
   "messages": [
     {
       "type": "hayeon",
@@ -363,8 +363,8 @@
     },
     {
       "type": "hayeon",
-      "ko": " 만 믿을게요~~",
-      "en": "I'll trust you~~"
+      "ko": "Y/n만 믿을게요~~",
+      "en": "I'll trust Y/n~~"
     },
     {
       "type": "fan",

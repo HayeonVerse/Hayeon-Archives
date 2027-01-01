@@ -1,10 +1,10 @@
 {
   "date": "2024-02-13",
-                            "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
+  },
   "messages": [
     {
       "type": "hayeon",
@@ -178,18 +178,18 @@
     },
     {
       "type": "hayeon",
-      "ko": "는",
-      "en": "는"
+      "ko": "Y/n는",
+      "en": "As for Y/n,"
     },
     {
       "type": "hayeon",
       "ko": "얼만큼 사랑하는지",
-      "en": "How much I love you,"
+      "en": "how much you love me"
     },
     {
       "type": "hayeon",
       "ko": "말해.",
-      "en": "Tell me."
+      "en": "tell me."
     },
     {
       "type": "hayeon",
@@ -668,8 +668,8 @@
     },
     {
       "type": "hayeon",
-      "ko": " 한테 물어보러 올게",
-      "en": "한테 물어보러 올게"
+      "ko": "Y/n한테 물어보러 올게",
+      "en": "I'll come ask Y/n."
     },
     {
       "type": "hayeon",

@@ -1,25 +1,25 @@
 {
   "date": "2024-01-28",
-    "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
-      "notices": [
-  {
-    "icon": "🖼️",
-    "type": "event",
-    "text": "Hayeon changed her Fromm profile picture.",
-    "image": "FPFP4.jpg",
-    "position": 0
   },
-      {
+  "notices": [
+    {
+      "icon": "🖼️",
+      "type": "event",
+      "text": "Hayeon changed her Fromm profile picture.",
+      "image": "FPFP4.jpg",
+      "position": 0
+    },
+    {
       "icon": "🕒",
       "type": "event",
       "text": "Later that day, Hayeon came back to Fromm",
       "position": 154
     }
-],
+  ],
   "messages": [
     {
       "type": "hayeon",
@@ -728,8 +728,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "가 남았네",
-      "en": "There’s one left"
+      "ko": "Y/n가 남았네",
+      "en": "Y/n is the one left."
     },
     {
       "type": "hayeon",
@@ -863,8 +863,8 @@
     },
     {
       "type": "hayeon",
-      "ko": "가",
-      "en": "Go"
+      "ko": "Y/n가",
+      "en": "Y/n, go"
     },
     {
       "type": "hayeon",

@@ -1,10 +1,10 @@
 {
   "date": "2024-01-24",
-                  "credit": {
+  "credit": {
     "label": "CREDIT",
     "name": "@Ramen_SSS",
     "url": "https://x.com/Ramen_SSS"
-},
+  },
   "messages": [
     {
       "type": "hayeon",
@@ -383,8 +383,8 @@
     },
     {
       "type": "hayeon",
-      "ko": " 것도 딸까요?",
-      "en": "Should I get that number too?"
+      "ko": "Y/n 것도 딸까요?",
+      "en": "Should I get Y/n's number too?"
     },
     {
       "type": "hayeon",
