@@ -1,0 +1,398 @@
+{
+  "date": "2024-02-22",
+                  "credit": {
+    "label": "CREDIT",
+    "name": "@Ramen_SSS",
+    "url": "https://x.com/Ramen_SSS"
+},
+    "notices": [
+    {
+      "icon": "🌙",
+      "type": "event",
+      "text": "this message continued past midnight and is included in February 23.",
+      "position": 200
+    }
+  ],
+  "messages": [
+    {
+      "type": "hayeon",
+      "ko": "나 와따..",
+      "en": "I’m here.."
+    },
+    {
+      "type": "hayeon",
+      "ko": "라이브 봤어?",
+      "en": "Did you watch the live?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이뻣다구?",
+      "en": "You said I was pretty?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그럴리가",
+      "en": "No way"
+    },
+    {
+      "type": "hayeon",
+      "ko": "오늘 완전 비수기 모드였어",
+      "en": "I was totally in off-season mode today"
+    },
+    {
+      "type": "hayeon",
+      "ko": "땡땡 부었어…",
+      "en": "I was so puffy…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 넘 슬펐짜나",
+      "en": "I was so sad, you know"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 과자 제일 열심히 맛있게 줏어먹던데 흠흠",
+      "en": "🌊 You were the one eating the snacks the most enthusiastically, hmm hmm"
+    },
+    {
+      "type": "hayeon",
+      "ko": "야무지더라 ㅋ",
+      "en": "You were so thorough ㅋ"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 하연아.. 근데 맨날 항상 부었다고만 \n얘기하는데 안부은날이 언제니\n크흠...",
+      "en": "🌊 Hayeon.. but you always say you’re puffy\nWhen are you ever not puffy?\nAhem..."
+    },
+    {
+      "type": "hayeon",
+      "ko": "한터.",
+      "en": "Hanteo."
+    },
+    {
+      "type": "hayeon",
+      "ko": "부기관리 좀 했었지",
+      "en": "I did take care of the puffiness"
+    },
+    {
+      "type": "hayeon",
+      "ko": "너눈에 이쁘면 돼써~~",
+      "en": "As long as I look pretty in your eyes~~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "니엔언니한테 뽀뽀 첨이냐구?",
+      "en": "Was it your first time kissing Nien Unnie?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "전에도 했었어",
+      "en": "I did it before too"
+    },
+    {
+      "type": "hayeon",
+      "ko": "오늘 나경언니한테도 많이했어",
+      "en": "I kissed Nakyoung Unnie a lot today too"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㅋㄹㅋㄹㄹㅋㅋㄹ",
+      "en": "ㅋㄹㅋㄹㅋㄹㄹㅋㅋㄹ"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 6 수민\n7 나경\n8 유빈\n9 카에데\n12 연지\n13 니엔\n15 신위\n16 마유\n17 린\n18 주빈\n20 시온",
+      "en": "🌊 6 Soomin\n7 Nakyoung\n8 Yubin\n9 Kaede\n12 Yeonji\n13 Nien\n15 Xinyu\n16 Mayu\n17 Lynn\n18 JooBin\n20 Shion"
+    },
+    {
+      "type": "hayeon",
+      "ko": "정리해둔거야?",
+      "en": "Did you organize that?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㅋㄹㄹㅋㄹㅋㅋㄹㄹㅋㅋㄹㅋㄹㅋㄹ",
+      "en": "ㅋㄹㅋㄹㄹㅋㄹㅋㅋㄹㄹㅋㅋㄹㅋㄹㅋㄹ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "대박이다",
+      "en": "That’s amazing"
+    },
+    {
+      "type": "hayeon",
+      "ko": "혜린이도 넣어줘",
+      "en": "Add Hyerin too"
+    },
+    {
+      "type": "hayeon",
+      "ko": "채연언니한테\n안해써 아직",
+      "en": "I haven’t done it for Chaeyeon Unnie yet"
+    },
+    {
+      "type": "hayeon",
+      "ko": "차차",
+      "en": "Little by little"
+    },
+    {
+      "type": "hayeon",
+      "ko": "채워 나가는걸로",
+      "en": "We’ll fill it in"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㅎㅋㅎㅋㅎㅋㅎ",
+      "en": "ㅋㅎㅋㅎㅋㅎㅋㅎ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "웅웅 마지막은 너야",
+      "en": "Yep yep, you’re the last one"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아 맞다",
+      "en": "Oh, right"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그 사람화나게\n하는법 알아?",
+      "en": "Do you know how to make someone angry?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "첫번째는 말을 하다 마는거고",
+      "en": "The first one is to stop talking halfway through"
+    },
+    {
+      "type": "hayeon",
+      "ko": "❤️",
+      "en": "❤️"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 그거 잘해",
+      "en": "I’m good at that"
+    },
+    {
+      "type": "hayeon",
+      "ko": "모든말이던 농담으로 만드는",
+      "en": "Making everything anyone says into a joke"
+    },
+    {
+      "type": "hayeon",
+      "ko": "표정",
+      "en": "Expression"
+    },
+    {
+      "type": "hayeon",
+      "ko": "찾아봐봨ㅋㅋㅋㅋㅋ",
+      "en": "Look it up ㅋㅋㅋㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나중에 해줄게",
+      "en": "I’ll show you later"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㅎㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋ",
+      "en": "ㅋㅎㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋ"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 언니들이랑 라이브 한 소감은?",
+      "en": "🌊 How did you feel about doing the live with the unnies?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "생각보다 편했어",
+      "en": "It was more comfortable than I expected"
+    },
+    {
+      "type": "hayeon",
+      "ko": "쭈글할줄 알았는데",
+      "en": "I thought I’d be all timid"
+    },
+    {
+      "type": "hayeon",
+      "ko": "하연 본체가 20프로는 나오더라",
+      "en": "About 20% of the real Hayeon came out"
+    },
+    {
+      "type": "hayeon",
+      "ko": "들어가있으라니까 ㅋ",
+      "en": "I told you to stay in there ㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 완벽하게\n친해지면",
+      "en": "When I become really close with someone"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나와 본체는",
+      "en": "My real self comes out"
+    },
+    {
+      "type": "hayeon",
+      "ko": "지금은 알아가는중❤️",
+      "en": "I’m still getting to know everyone ❤️"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 본체 100프로 볼때까지 정하연 좋아한다",
+      "en": "🌊 I’ll keep liking Jeong Hayeon until I get to see 100% of the real you"
+    },
+    {
+      "type": "hayeon",
+      "ko": "보면 떠난다는거임?",
+      "en": "So if I see it, does that mean you’ll leave?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "안보여줄래",
+      "en": "I won’t show you"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 하연이 프롬에서만 날라다닌다는 소문이 있더라",
+      "en": "🌊 I heard a rumor that Hayeon only comes alive on Fromm"
+    },
+    {
+      "type": "hayeon",
+      "ko": "야야 누구야",
+      "en": "Hey, hey, who said that?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "누가 소문냈어 ",
+      "en": "Who started that rumor?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "프롬은 ",
+      "en": "On Fromm,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내사람들만있고",
+      "en": "it’s just my people here,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "편해서 ",
+      "en": "so I’m comfortable,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "막 나오는데",
+      "en": "and I just let it all out"
+    },
+    {
+      "type": "hayeon",
+      "ko": "촬영은 아직 친해지는중인\n언니들이라",
+      "en": "With filming, they’re still unnies I’m getting to know,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭔지 알지?",
+      "en": "You know what I mean?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "활동하고",
+      "en": "As we promote"
+    },
+    {
+      "type": "hayeon",
+      "ko": "하다보면",
+      "en": "and spend more time together,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "더 친해지지\n않을까?",
+      "en": "won’t we become closer?"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 컴백하면 금방 친해진다\n\nカムバックしたらすぐ仲良くなる",
+      "en": "🌊 We’ll get close quickly once you make a comeback\n\nWe’ll get close quickly once you make a comeback"
+    },
+    {
+      "type": "hayeon",
+      "ko": "마자마자",
+      "en": "Exactly, exactly"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 뒤에 4명 더 들어오면 기분이 어떨 것 같아?",
+      "en": "🌊 How do you think you’ll feel when four more members join later?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "흠",
+      "en": "Hmm"
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 처음 경험하는거라",
+      "en": "It’s my first time experiencing something like this,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "신기한데",
+      "en": "So it’s fascinating,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "재밌을듯",
+      "en": "and I think it’ll be fun"
+    },
+    {
+      "type": "hayeon",
+      "ko": "설레 벌써",
+      "en": "I’m already excited"
+    },
+    {
+      "type": "hayeon",
+      "ko": "새로운멤버랑",
+      "en": "With the new members,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "라이브 해보고싶어",
+      "en": "I want to try doing a live"
+    },
+    {
+      "type": "hayeon",
+      "ko": "둘이 오붓하게",
+      "en": "Just the two of us, having a cozy time"
+    },
+    {
+      "type": "hayeon",
+      "ko": "차 한잔마시면서",
+      "en": "while drinking a cup of tea"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 공개땐 말이지",
+      "en": "When I was first revealed, you know,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "하면서",
+      "en": "while doing that"
+    },
+    {
+      "type": "hayeon",
+      "ko": "우웅~ 모가 힘들어쪄! 우웅 내가 최애야? ㅎㅎㅎ",
+      "en": "Well~ What was so hard? Well~ Am I your favorite? ㅎㅎㅎ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "어때 선배미",
+      "en": "How’s my senior-like vibe?"
+    }
+  ]
+}

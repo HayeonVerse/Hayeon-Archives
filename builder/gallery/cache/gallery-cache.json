@@ -16971,7 +16971,7 @@
             "updated": 1798711169577
         },
         "2027/January/01 - X Post TripleS Official": {
-            "fingerprint": "f8a2f8bcb420df961eb9ada936c5d72db173796d",
+            "fingerprint": "248dce175b83b80b7c932ea075809d0506fd9487",
             "album": {
                 "path": "2027/January/01 - X Post TripleS Official",
                 "info": {
@@ -16982,12 +16982,16 @@
                     "video": [],
                     "cover": "Ha4VPREbcAAjROw.jpg",
                     "files": [
-                        "Ha4VPREbcAAjROw.jpg"
+                        "Ha4VPREbcAAjROw.jpg",
+                        "Ha8C2VibYAEKmfJ.jpg",
+                        "Ha8C3TMa0AA8pLm.jpg",
+                        "Ha8C12Fa0AAGkzm.jpg",
+                        "Ha8C22hbEAAYXb8.jpg"
                     ],
                     "coverType": "image"
                 }
             },
-            "updated": 1798738789687
+            "updated": 1798853140313
         }
     }
 }

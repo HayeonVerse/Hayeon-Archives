@@ -1,0 +1,894 @@
+{
+  "date": "2024-02-19",
+                  "credit": {
+    "label": "CREDIT",
+    "name": "@Ramen_SSS",
+    "url": "https://x.com/Ramen_SSS"
+},
+    "notices": [
+    {
+      "icon": "🌙",
+      "type": "event",
+      "text": "this is a continuation of the messages from February 18, which continued past midnight.",
+      "position": 0
+    },
+    {
+      "icon": "🕒",
+      "type": "event",
+      "text": "Later that day, Hayeon came back to Fromm",
+      "position": 25
+    }
+  ],
+  "messages": [
+    {
+      "type": "hayeon",
+      "ko": "❤️",
+      "en": "❤️"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그럴리 없었으면 좋겠지만",
+      "en": "I hope that never happens, but"
+    },
+    {
+      "type": "hayeon",
+      "ko": "너무 힘들고 지칠때",
+      "en": "when things get really hard and exhausting,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나한테 얘기해줘….",
+      "en": "please talk to me…."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 있잖아!!!",
+      "en": "I’m here, you know!!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "난늘",
+      "en": "I’m always"
+    },
+    {
+      "type": "hayeon",
+      "ko": "Y/n",
+      "en": "Y/n"
+    },
+    {
+      "type": "hayeon",
+      "ko": "편이애",
+      "en": "on your side."
+    },
+    {
+      "type": "hayeon",
+      "ko": "진짜로",
+      "en": "Really."
+    },
+    {
+      "type": "hayeon",
+      "ko": "너무 진지해서 미안한데",
+      "en": "I’m sorry for getting so serious, but"
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 데뷔하기전부터",
+      "en": "Even before debuting,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나한테 팬이 생길까?",
+      "en": "I wondered, ‘Would I ever have fans?’"
+    },
+    {
+      "type": "hayeon",
+      "ko": "생각하고",
+      "en": "And I thought,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "만약생긴다면",
+      "en": "if I ever did,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "정말 잘해줘야지",
+      "en": "I should treat them really well."
+    },
+    {
+      "type": "hayeon",
+      "ko": "정말 고마울것같다",
+      "en": "I thought I’d be so grateful."
+    },
+    {
+      "type": "hayeon",
+      "ko": "생각했어",
+      "en": "That’s what I thought."
+    },
+    {
+      "type": "hayeon",
+      "ko": "근데 이렇게 응원해주는 팬들이\n있으니까",
+      "en": "But having fans who support me like this\n"
+    },
+    {
+      "type": "hayeon",
+      "ko": "너무 행복하고",
+      "en": "makes me so happy,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "감사해",
+      "en": "and so grateful."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 하는말 빠짐없이 진심인거 꼭 알아줘",
+      "en": "Please know that every single thing I say is sincere."
+    },
+    {
+      "type": "hayeon",
+      "ko": "❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️",
+      "en": "❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️"
+    },
+    {
+      "type": "hayeon",
+      "ko": "오늘은 이만 푹쉬구!!",
+      "en": "Get plenty of rest for today!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "낼 또 연락할게",
+      "en": "I’ll contact you again tomorrow."
+    },
+    {
+      "type": "hayeon",
+      "ko": "안녕🤍",
+      "en": "Bye🤍"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭐해~",
+      "en": "What are you doing~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 너생각중",
+      "en": "I’m thinking about you."
+    },
+    {
+      "type": "hayeon",
+      "ko": "통했나?",
+      "en": "Were we thinking the same thing?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "오늘 월요일인데",
+      "en": "It’s Monday today,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "힘들었으?",
+      "en": "Was it tiring?"
+    },
+    {
+      "type": "hayeon",
+      "image": "image-01.png"
+    },
+    {
+      "type": "hayeon",
+      "ko": "힘내 💕",
+      "en": "Cheer up 💕"
+    },
+    {
+      "type": "hayeon",
+      "ko": "한터후 숙소온 하연이야",
+      "en": "It’s Hayeon, back at the dorm after Hanteo."
+    },
+    {
+      "type": "hayeon",
+      "ko": "이날은 막찍어도 ",
+      "en": "Today, even when I took random pictures,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "괜찮게 나와서 기분좋은날",
+      "en": "they turned out pretty well, so I’m in a good mood."
+    },
+    {
+      "type": "hayeon",
+      "ko": "크흨ㅋㅋㅋㅋ",
+      "en": "크흨ㅋㅋㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "또 뭘그렇게",
+      "en": "Why are you"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뚫어져라봐~",
+      "en": "staring so intensely~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뷰끄럽넹~",
+      "en": "I’m embarrassed~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "모야 풀뱅하연떳넹",
+      "en": "What, full bangs Hayeon has appeared~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "우헤헤",
+      "en": "Uhehehe"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 하연이는 앞머리 까볼생각 있어??",
+      "en": "🌊 Hayeon, have you thought about showing your forehead?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아직은…시도해보지 않았엉",
+      "en": "Not yet… I haven't tried it."
+    },
+    {
+      "type": "hayeon",
+      "ko": "앞머리를 까는날이 올까?",
+      "en": "Will the day ever come when I show my forehead?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "과연",
+      "en": "I wonder…"
+    },
+    {
+      "type": "hayeon",
+      "ko": " 아직은 앞머리 조아",
+      "en": "I still like having bangs."
+    },
+    {
+      "type": "hayeon",
+      "image": "image-02.png"
+    },
+    {
+      "type": "hayeon",
+      "ko": "앞머리가 있어야",
+      "en": "I need my bangs"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내 시그니처포즈를",
+      "en": "to do"
+    },
+    {
+      "type": "hayeon",
+      "ko": "할수있다구",
+      "en": "my signature pose."
+    },
+    {
+      "type": "hayeon",
+      "ko": "난능",
+      "en": "I"
+    },
+    {
+      "type": "hayeon",
+      "ko": "포즈중에",
+      "en": "when I do that pose,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "앞머리에 손두고",
+      "en": "put my hand on my bangs"
+    },
+    {
+      "type": "hayeon",
+      "ko": "찍어",
+      "en": "and take the picture."
+    },
+    {
+      "type": "hayeon",
+      "ko": "스웩",
+      "en": "Swag."
+    },
+    {
+      "type": "hayeon",
+      "ko": "이거시가 하연이의 바이브",
+      "en": "This is Hayeon’s vibe."
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 휴대전화 케이스, 곰입니까❓🧸",
+      "en": "🌊 Is your phone case a bear? ❓🧸"
+    },
+    {
+      "type": "hayeon",
+      "ko": "마자여~ 제\n최애가 곰돌이그등요",
+      "en": "That's right~ My favorite is a teddy bear, you know."
+    },
+    {
+      "type": "hayeon",
+      "ko": "곰 안됨",
+      "en": "No bears."
+    },
+    {
+      "type": "hayeon",
+      "ko": "곰돌이여야대",
+      "en": "It has to be a teddy bear."
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 곰돌이랑 곰이랑 다른거야?",
+      "en": "🌊 Are teddy bears and bears different?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "달라 이목구비가",
+      "en": "They're different. Their facial features are different."
+    },
+    {
+      "type": "hayeon",
+      "ko": "곰은 우왁 야생 크흑",
+      "en": "A bear is like, WHOA, WILD... GAH!."
+    },
+    {
+      "type": "hayeon",
+      "ko": "이렇게생겼고",
+      "en": "It looks like this,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "곰돌이는 오옹 뿌잉 아잉",
+      "en": "while a teddy bear is like, Ooh, ppyuing, aing~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "일케생김",
+      "en": "That's what it looks like."
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 학교에",
+      "en": "At school,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "인형이랑 필통 담요다 ",
+      "en": "my dolls, pencil case, and blanket"
+    },
+    {
+      "type": "hayeon",
+      "ko": "곰돌이라서",
+      "en": "were all teddy bears,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내 주변만 갈색이였어",
+      "en": "so everything around me was brown."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㅋㄹㅋㅋㄹㅋㄹㄹ",
+      "en": "ㅋㄹㅋㄹㅋㅋㄹㅋㄹㄹ"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 곰돌이랑 곰이랑 다른거야?",
+      "en": "🌊 Are teddy bears and bears different?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그래서 완전 세트였짘ㅋㅋㅋ",
+      "en": "So we were a complete setㅋㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "🫐",
+      "en": "🫐"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 블루베리할래",
+      "en": "I’ll be a blueberry."
+    },
+    {
+      "type": "hayeon",
+      "ko": "복붙 실수했넹",
+      "en": "I made a copy paste mistake."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그래서 머리도 갈색?? 이라는 질문이였어",
+      "en": "The question was, ‘So is your hair brown too??’"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 ",
+      "en": "I"
+    },
+    {
+      "type": "hayeon",
+      "ko": "블루베리 조아",
+      "en": "like blueberries."
+    },
+    {
+      "type": "hayeon",
+      "ko": "나요즘 블루베리 빠졌어",
+      "en": "I’ve been really into blueberries lately."
+    },
+    {
+      "type": "hayeon",
+      "ko": "너무 마시써",
+      "en": "They’re so yummy."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그리고 동글동글귀여워",
+      "en": "And they’re round and cute."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그리고 내가조아하는 보라색이야",
+      "en": "And they’re my favorite color, purple."
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 에?? 블루베리가 보라색이야?? 파란색이지",
+      "en": "🌊 Huh?? Blueberries are purple?? They’re blue."
+    },
+    {
+      "type": "hayeon",
+      "ko": "넘어가자구 ㅎ",
+      "en": "Let's just move on, hehe."
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 블루베리 할래에",
+      "en": "I wanna be a blueberryyy."
+    },
+    {
+      "type": "hayeon",
+      "ko": "시켜주어!!!!!!!",
+      "en": "Let me be one!!!!!!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 블루베리 한다구!!!!!!!!!!!!",
+      "en": "I said I’m gonna be a blueberry!!!!!!!!!!!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나는 인간 블루베리라고!!!!!!!!",
+      "en": "I’m a human blueberry!!!!!!!!"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 알겠어 정블루베리야",
+      "en": "🌊 Okay, Jeong Blueberry."
+    },
+    {
+      "type": "hayeon",
+      "ko": "웅.",
+      "en": "Yeah."
+    },
+    {
+      "type": "hayeon",
+      "ko": "🫐",
+      "en": "🫐"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이거야",
+      "en": "This one."
+    },
+    {
+      "type": "hayeon",
+      "ko": "이거로해",
+      "en": "Use this one."
+    },
+    {
+      "type": "hayeon",
+      "ko": "알게찌?",
+      "en": "Got it?"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 🦔🫐🦔🫐",
+      "en": "🌊 🦔🫐🦔🫐"
+    },
+    {
+      "type": "hayeon",
+      "ko": "…..이런혼종은 당황스럽긴하네",
+      "en": "…..This kind of hybrid is a little bewildering."
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 블루도치 vs 고슴베리",
+      "en": "🌊 Blue hedgehog vs. hedgehog berry."
+    },
+    {
+      "type": "hayeon",
+      "ko": "안고를꺼야.….",
+      "en": "I'm not choosing.…."
+    },
+    {
+      "type": "hayeon",
+      "ko": "고슴도치 정이 안가",
+      "en": "I don’t really like hedgehogs."
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 정이 안 가면 그냥 하연이네",
+      "en": "🌊 If you don't feel attached to it, then it's just Hayeon."
+    },
+    {
+      "type": "hayeon",
+      "ko": "..아니라고",
+      "en": "..No, I'm not."
+    },
+    {
+      "type": "hayeon",
+      "image": "image-03.png"
+    },
+    {
+      "type": "hayeon",
+      "ko": "블루베리 하연 히힛",
+      "en": "Blueberry Hayeon, heehee."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아왜!!!",
+      "en": "Ah, why!!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 그린건데!!!",
+      "en": "I drew it!!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "파란토마토라 그랬냐!!!!??",
+      "en": "Did you say it was a blue tomato!!!!??"
+    },
+    {
+      "type": "hayeon",
+      "image": "image-04.png"
+    },
+    {
+      "type": "hayeon",
+      "ko": "원본이다.",
+      "en": "This is the original."
+    },
+    {
+      "type": "hayeon",
+      "ko": "쳇",
+      "en": "Tch."
+    },
+    {
+      "type": "hayeon",
+      "ko": "대충그린거야.",
+      "en": "I just drew it roughly."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그림\n잘그린다고",
+      "en": "I’m good at\ndrawing."
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 다음엔 제대로 그려서 보여주자 못 그린다고 한 웨이브들 콧대를 눌러줘",
+      "en": "🌊 Next time, draw it properly and show us. Put those Waves who said you can't draw in their place."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아라써 두고봐 아주",
+      "en": "Okay, just you wait. Seriously."
+    },
+    {
+      "type": "hayeon",
+      "image": "image-05.png"
+    },
+    {
+      "type": "hayeon",
+      "ko": "육각단이랑",
+      "en": "With the Hexagon Squad"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나",
+      "en": "and me,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "어때?",
+      "en": "how is it?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "멋있지",
+      "en": "Cool, right?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㅋㄹ",
+      "en": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㅋㄹ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나는 주빈이다!!!!!!",
+      "en": "I am JooBin!!!!!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋ",
+      "en": "ㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내 목소리가 쫌 커",
+      "en": "My voice is kinda loud."
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "hayeon",
+      "ko": "데려가줘서 고마워 누구냐",
+      "en": "Thanks for taking me with you. Who was it?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 돌아왔다.",
+      "en": "I’m back."
+    },
+    {
+      "type": "hayeon",
+      "ko": "너무하네!!!",
+      "en": "That’s so mean!!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "대장 바뀐다고?",
+      "en": "You’re saying the leader is changing?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "안돼!!!!",
+      "en": "No!!!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "대장은 나라고 정하연!!!!",
+      "en": "I’m the leader, Jeong Hayeon!!!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "hayeon",
+      "ko": "치킨 시키지마라",
+      "en": "Don’t order chicken."
+    },
+    {
+      "type": "hayeon",
+      "ko": "콱그냥",
+      "en": "I swear, I’ll…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "주빈이 내앞에서 한정텐션이야",
+      "en": "JooBin is only this energetic around me."
+    },
+    {
+      "type": "hayeon",
+      "ko": "날 사랑한다니까 얘는",
+      "en": "This kid says she loves me."
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 어느 누가 정하연을 안사랑하겠어",
+      "en": "🌊 Who wouldn't love Jeong Hayeon?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "마자~❤️",
+      "en": "That's right~❤️"
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "hayeon",
+      "ko": "…",
+      "en": "…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "큼",
+      "en": "Ahem."
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 하연아 린이가 너 사랑한대!",
+      "en": "🌊 Hayeon, Lynn says she loves you!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "진짜?",
+      "en": "Really?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "언제 그랬데에~",
+      "en": "When did she say that~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "육각단이 그랬듯이",
+      "en": "Just like the Hexagon Squad,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내 매력에 빠졌나바",
+      "en": "she must’ve fallen for my charm."
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㄹㅋㄹㅋㄹㅋㅋㄹㅋㄹㅋㄹㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㄹㅋㄹㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㅋㄹㄹㅋㄹㅋㄹㄹㅋㅋㄹㄹㅋ",
+      "en": "ㅋㄹㄹㅋㄹㅋㄹㅋㅋㄹㅋㄹㅋㄹㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㄹㅋㄹㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㅋㄹㄹㅋㄹㅋㄹㄹㅋㅋㄹㄹㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㄹㅋㄹㅋㅋㅎㄹㅋㅎㅋㄹㅋㅎㅋㅋㄹㅎㅋㅋㄹㄹㅋㄹㅎㅋㅋㄹㄹㅋㄹㄹㅋㄹㄹㅋㄹㄹㅋㄹㅋㅋㄹㄹㅋㄹㄹㅋㄹㅋㄹ",
+      "en": "ㅋㄹㄹㅋㄹㅋㅋㅎㄹㅋㅎㅋㄹㅋㅎㅋㅋㄹㅎㅋㅋㄹㄹㅋㄹㅎㅋㅋㄹㄹㅋㄹㄹㅋㄹㄹㅋㄹㄹㅋㄹㅋㅋㄹㄹㅋㄹㄹㅋㄹㅋㄹ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㅋㅎㅋㄹㄹㅋㅋㄹㅋㄹㅋㄹㄹㅋㄹㅋㄹㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㄹㅋㄹㅋㄹㅋㄹ",
+      "en": "ㅋㄹㅋㅎㅋㄹㄹㅋㅋㄹㅋㄹㅋㄹㄹㅋㄹㅋㄹㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㄹㅋㄹㅋㄹㅋㄹ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "hayeon",
+      "ko": "얘 이상해…..",
+      "en": "This kid is weird….."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아냐",
+      "en": "No."
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 안이상해",
+      "en": "I’m not weird."
+    },
+    {
+      "type": "hayeon",
+      "ko": "사랑해 ",
+      "en": "I love you."
+    },
+    {
+      "type": "hayeon",
+      "ko": "워아이니",
+      "en": "Wo ai ni."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아이럽유",
+      "en": "I love you."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아이시떼루",
+      "en": "Aishiteru."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㅋㄹㅋㄹㅎㅋㅋㄹㅋㄹㄹㅋ",
+      "en": "ㅋㄹㅋㄹㅋㄹㅎㅋㅋㄹㅋㄹㄹㅋ"
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 하연아 사랑해",
+      "en": "🌊 Hayeon, I love you."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가더",
+      "en": "I love you more."
+    },
+    {
+      "type": "fan",
+      "ko": "🌊 주빈아 사랑해",
+      "en": "🌊 JooBin, I love you."
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "hayeon",
+      "ko": "너 누구야",
+      "en": "Who are you?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "주빈이가",
+      "en": "JooBin"
+    },
+    {
+      "type": "hayeon",
+      "ko": "로블럭스하재;;;",
+      "en": "told me to play Roblox;;;"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이 초딩",
+      "en": "This elementary schooler."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 또 해줘야지",
+      "en": "I have to play with her again."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㄹ",
+      "en": "ㅋㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋㄹ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 로블럭스 고수야",
+      "en": "I’m a Roblox pro."
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "hayeon",
+      "ko": "안뇽",
+      "en": "Byeee."
+    },
+    {
+      "type": "hayeon",
+      "ko": "낼바!❤️",
+      "en": "See you tomorrow!❤️"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 이기고 올겡\nㅎㅎ",
+      "en": "I’ll go win and come back.\nㅎㅎ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "빠잉",
+      "en": "Bye."
+    }
+  ]
+}

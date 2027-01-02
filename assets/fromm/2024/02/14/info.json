@@ -1,5 +1,10 @@
 {
   "date": "2024-02-14",
+    "credit": {
+    "label": "CREDIT",
+    "name": "@Ramen_SSS",
+    "url": "https://x.com/Ramen_SSS"
+  },
   "messages": [
     {
       "type": "hayeon",
@@ -809,7 +814,7 @@
     {
       "type": "hayeon",
       "ko": "구슬아이스크림 사줬어",
-      "en": "bought me some mini-scoop ice cream"
+      "en": "bought me some mini scoop ice cream"
     },
     {
       "type": "hayeon",
