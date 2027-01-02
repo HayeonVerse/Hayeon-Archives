@@ -1,0 +1,918 @@
+{
+  "date": "2024-03-03",
+                      "credit": {
+    "label": "CREDIT",
+    "name": "@Ramen_SSS",
+    "url": "https://x.com/Ramen_SSS"
+},
+    "notices": [
+    {
+      "icon": "🕒",
+      "type": "event",
+      "text": "Later that day, Hayeon came back to Fromm (the chat before this is starting at midnight)",
+      "position": 126
+    }
+  ],
+  "messages": [
+    {
+      "type": "hayeon",
+      "ko": "모해모해",
+      "en": "What are you doing, what are you doing?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "와 나 배터질거같애",
+      "en": "Wow, I feel like my stomach's going to burst."
+    },
+    {
+      "type": "hayeon",
+      "ko": "요즘 유빈언니랑",
+      "en": "These days, with Yubin Unnie,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "야식 맨날머고….",
+      "en": "I've been having late-night snacks every day…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "어젠 마라탕 오늘 닭발",
+      "en": "Yesterday it was malatang, and today it's spicy chicken feet."
+    },
+    {
+      "type": "hayeon",
+      "ko": "마시쪄….",
+      "en": "It's so yummy…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "다들 배불러서 안먹는데",
+      "en": "Everyone else is too full to eat,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 계속들어가",
+      "en": "but I just keep eating."
+    },
+    {
+      "type": "hayeon",
+      "ko": "나좀 말려봐",
+      "en": "Someone stop me."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 정하연 닭발 먹는데 옆에서 주먹밥 말아주고 싶네",
+      "en": "🫡 Jeong Hayeon, I want to roll you some rice balls while you eat chicken feet."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㄱ 야무지게 먹어드림",
+      "en": "ㄱ I'll eat them very enthusiastically."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 ㅋㅋㅋㅋㅋㅋ 내 손까지 먹을까봐 무섭다",
+      "en": "🫡ㅋㅋㅋㅋㅋㅋ I'm scared you'll eat my hand too."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그게 무슨 말이야… ",
+      "en": "What does that even mean…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나도 가려서 먹어…",
+      "en": "I do pick and choose what I eat…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㅎㄹㅋㄹㅋㅎㅋㅎㅎㅋㅎㅋㅎㅋㅎ",
+      "en": "ㅋㅎㄹㅋㄹㅋㅎㅋㅎㅎㅋㅎㅋㅎㅋㅎ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 야식멤에 왜껴버림",
+      "en": "🫡 How did you end up joining the late-night snack crew?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나도모름 어쩌다보니 껴있음",
+      "en": "I don't know either. Somehow I ended up in it."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 포동포동",
+      "en": "🫡 Chubby."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그런 기분나쁜단어는 뭐야;;",
+      "en": "What kind of unpleasant word is that;;"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연아 뜬금없지만 내가 니 많이 보고싶다",
+      "en": "🫡 Hayeon, this is random, but I miss you so much."
+    },
+    {
+      "type": "hayeon",
+      "ko": "야 뭐라냐",
+      "en": "Hey, what are you saying?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가더지",
+      "en": "I miss you more."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 오브젝트 이쁘더라?",
+      "en": "🫡 The Objekt was pretty, right?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "고래? ",
+      "en": "The whale?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "고맙다^^ 부끄럽네 참",
+      "en": "Thanks^^ I'm embarrassed, honestly."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연이 이제 스스로도 고양이라고 생각하는 것 같은데 아무래도 하연이 고양이 맞는 듯 그치?",
+      "en": "🫡 I think Hayeon now considers herself a cat too. I guess Hayeon really is a cat, right?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그냥 자연스럽게 나오는 포즈긴해",
+      "en": "It's just a pose that comes naturally."
+    },
+    {
+      "type": "hayeon",
+      "ko": "할포즈 고갈되면",
+      "en": "When I run out of poses to do,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "고양이 강아지 뭐 호랑이",
+      "en": "I do cats, dogs, tigers,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "다해 ㅋㄹㅋㄹㄹㄹㅋㄹㅋㅋㅎㅋㅎㅋㄹㅋㄹ",
+      "en": "I do them all ㅋㄹㅋㄹㄹㄹㅋㄹㅋㅋㅎㅋㅎㅋㄹㅋㄹ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 경례 없어서 살짝 아쉬웠음",
+      "en": "🫡 I was a little disappointed there wasn't a salute."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그건 실제로 만나서 먼저하면 해준다니까??",
+      "en": "I told you I'd do one if you did it first when we meet in person, didn't I??"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㄹㅇㄹㅇ",
+      "en": "For real, for real."
+    },
+    {
+      "type": "hayeon",
+      "ko": "하자",
+      "en": "Let's do it."
+    },
+    {
+      "type": "hayeon",
+      "ko": "귀여울듯ㅋㅋㅋㅋㅋㅋㅋㅋㅎㄹㅋ",
+      "en": "That'd be cuteㅋㅋㅋㅋㅋㅋㅋㅋㅎㄹㅋ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 아 미안하지만 실제로 만나면 나 부끄러워서 못 할거같애",
+      "en": "🫡 I'm sorry, but I think I'd be too shy to do it in person."
+    },
+    {
+      "type": "hayeon",
+      "ko": "자 모든육각단은 지금 자신의 엠비티아이가 E인지 I인지 적는다 실시",
+      "en": "Okay, all Hexagon Club members, write down whether your MBTI is E or I. Go!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "와 뭐야?",
+      "en": "Whoa, what?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "과반수가 I 네?",
+      "en": "The majority are I's, huh?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "대박이다",
+      "en": "That's amazing."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내앞에서는 E해줘",
+      "en": "Be an E when you're with me."
+    },
+    {
+      "type": "hayeon",
+      "ko": "편하게 육각! 하먼",
+      "en": "If you casually go, 'Hexagon!'"
+    },
+    {
+      "type": "hayeon",
+      "ko": "받아줄겤ㅋㅋㅎㅋㅎㅎㅋ",
+      "en": "I'll play alongㅋㅋㅎㅋㅎㅎㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "귀엽다",
+      "en": "Cute."
+    },
+    {
+      "type": "hayeon",
+      "ko": "다 I인겤ㅋㅋㅋㅋ",
+      "en": "They're all I'sㅋㅋㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "어어 I가 98프로 E가2프로야",
+      "en": "Yeah, it's 98% I and 2% E."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㄹㄹㅋㄹㅋㄹㅋㅋㅎㅋㅎㅋㅎ",
+      "en": "ㄹㄹㅋㄹㅋㄹㅋㅋㅎㅋㅎㅋㅎ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 한번 육각은 영원한 육각",
+      "en": "🫡 Once a Hexagon, forever a Hexagon."
+    },
+    {
+      "type": "hayeon",
+      "ko": "나도 한번 육각대장이면 영원하지",
+      "en": "If I'm the Hexagon Club leader once, I'm the leader forever too."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 돼장 감동이야ㅠㅠ",
+      "en": "🫡 Leader, I'm touchedㅠㅠ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "오타가 심하시네",
+      "en": "You're making so many typos."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 팬사인회 앉자마자 육각!! 하면 반응 잘해줄거야??",
+      "en": "🫡 If I say 'Hexagon!!' as soon as I sit down at a fansign, will you react enthusiastically??"
+    },
+    {
+      "type": "hayeon",
+      "ko": "재밌겠넼ㄹㅋㅎㅋㅎㅋㄹ진짜 귀여울듯",
+      "en": "That'd be funㅋㅋㅎㅋㅎㅋㄹ It'd be so cute, really."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 난 팬싸 못가겠다… 피카츄 옷도 입어야하잖아",
+      "en": "🫡 I don't think I can go to a fansign… I'd have to wear a Pikachu costume too, right?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "알았어 봐줄게 피카츄는 안입는걸로 ㅋ",
+      "en": "Okay, I'll let you off. No Pikachu costume then ㅋ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 제가 트리플에스에 가입하면 하연이한테 뽀뽀를 받을 수 있나요?",
+      "en": "🫡 If I join tripleS, can I get a kiss from Hayeon?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "당신이 5명 작은s중 한명입니까.?",
+      "en": "Are you one of the five little S's?"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 대신 조용히 피캬 피캬~ 정도는 할 수 있을듯…",
+      "en": "🫡 Instead, I think I could quietly go 'Pika Pika~'…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그게 육각! 보다 이상한거…알지?",
+      "en": "You know that's even weirder than 'Hexagon!'… right?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "옆에 사람이 있다면",
+      "en": "If there's someone next to me,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "피캬피캬 하자마자",
+      "en": "the moment I go 'Pika Pika',"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭐라고요?",
+      "en": "they'll be like, 'What did you say?'"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이럴듯",
+      "en": "That's how it'd go."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 ASMR 피카피카",
+      "en": "🫡 ASMR Pikachu"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아옼ㅋㅋㅋㅋㅋㅋㅋㄹㅋ",
+      "en": "Awwㅋㅋㅋㅋㅋㅋㅋㄹㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "활동하고",
+      "en": "When we're promoting,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "팬싸하고 하면",
+      "en": "and doing fansigns,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "우리 재밌게 놀자 ",
+      "en": "let's have fun together."
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭔지알지?",
+      "en": "You know what I mean, right?"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연이 팬싸템은 어떤 이상한 게 나올지 기대된다",
+      "en": "🫡 I'm looking forward to seeing what weird fansign props Hayeon will come up with."
+    },
+    {
+      "type": "hayeon",
+      "ko": "..벌써 상상했어",
+      "en": "..I've already imagined it."
+    },
+    {
+      "type": "hayeon",
+      "ko": "막 소현언니 장미물고 유연언니 토끼 머리띠쓰고 막 그러는데",
+      "en": "Like, Sohyun Unnie holding a rose in her mouth, and Yooyeon Unnie wearing bunny ears and stuff,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나혼자 육각안경을 쓴다던지…..",
+      "en": "while I'm the only one wearing Hexagon glasses….."
+    },
+    {
+      "type": "hayeon",
+      "ko": "에이 설마ㅎ",
+      "en": "Come on, surely notㅎ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나도 이쁠래….",
+      "en": "I want to look pretty too…."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 외계인 안경 + 꿀벌옷 할래??? ㅋㅋㅋ",
+      "en": "🫡 Are you going to wear alien glasses + a bee costume??? ㅋㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "다른의미로 나만 보일듯 …ㅎ",
+      "en": "I'll stand out for a different reason …ㅎ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 근데 하연이는 아무래도 그런 캐릭터니까...",
+      "en": "🫡 But Hayeon is that kind of character, after all..."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 언제부터…\n난 갱쟝히 조용하고 책좋아하며 뜨개질이 취미지만 정의로운 상여자인데?",
+      "en": "Since when was I…\nI'm actually a very quiet, book-loving, knitting-loving, righteous woman, you know?"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 (새벽에 혼자 노란 교복입고 콩나물국밥을 먹으며)",
+      "en": "🫡 (Alone at dawn, wearing a yellow school uniform and eating bean sprout soup with rice)"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그런 부연설명은 필요가 없습니다만?",
+      "en": "I don't need that kind of additional explanation, thank you."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 육각단 대장이니까\n육각단 드레스 코드 정해줘 (피카츄 옷 말구…)",
+      "en": "🫡 Since you're the leader of the Hexagon Club,\nset a dress code for the Hexagon Club (just not a Pikachu costume…)"
+    },
+    {
+      "type": "hayeon",
+      "ko": "음",
+      "en": "Hmm."
+    },
+    {
+      "type": "hayeon",
+      "ko": "육각단 하면 생각나는 색은",
+      "en": "When I think of the Hexagon Club's color,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "초록색이야",
+      "en": "it's green."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋ",
+      "en": "ㅋㅋㄹㅋㄹㅋㄹㅋㄹㄹㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "비장하게",
+      "en": "With a serious expression."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 근데 하연이가 좋아한다고 말해준 색에 초록은 없는걸…\n💚🥹",
+      "en": "🫡 But green isn't among the colors Hayeon said she likes…\n💚🥹"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아 ㅇㅋ",
+      "en": "Oh, okay."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그럼 노란색 ㄱ",
+      "en": "Then yellow, let's go."
+    },
+    {
+      "type": "hayeon",
+      "ko": "마침 피카츄옷도 노란색이네….?",
+      "en": "The Pikachu costume is yellow too, by the way….?"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 육각단 탈퇴는 어디서 신청하나요",
+      "en": "🫡 Where do I apply to leave the Hexagon Club?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "정하연한테 말해서요. 들어오는건 쉬워도 나가는건 쉽지 않아요",
+      "en": "You have to tell Jeong Hayeon. It's easy to join, but not so easy to leave."
+    },
+    {
+      "type": "hayeon",
+      "ko": "다들 집에 많은색은 검정이지",
+      "en": "Everyone probably has a lot of black clothes at home."
+    },
+    {
+      "type": "hayeon",
+      "ko": "검정옷에 노란색 악세사리를\n하자",
+      "en": "Let's wear black clothes with yellow accessories,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭐 키링을 단다거나",
+      "en": "like attaching a keyring,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "팔찌나",
+      "en": "or a bracelet,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "모자나 신발 가방",
+      "en": "a hat, shoes, or a bag."
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭔지 알즤~?",
+      "en": "You know what I mean~?"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 육각단 가입 신청 안했는데 프롬 하면 자동 가입 인가요",
+      "en": "🫡 If I didn't apply to join the Hexagon Club, do I automatically become a member just by using Fromm?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "당연하지 구독하는순간\n부터가 육각단 가입버튼이지 뭐",
+      "en": "Of course. The moment you subscribe, that's basically the Hexagon Club join button."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 꿀벌이자나...",
+      "en": "🫡 You're a bee..."
+    },
+    {
+      "type": "hayeon",
+      "ko": "꿀벌들이\n육각봉집을 만드니까 의미부여하잨ㅋㅋ",
+      "en": "Bees make hexagonal honeycombs, so let's give it that meaningㅋㅋㅋ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 육각단 간부인 말벌되는 조건 없어???",
+      "en": "🫡 Is there a condition for becoming a hornet, an executive of the Hexagon Club???"
+    },
+    {
+      "type": "hayeon",
+      "ko": "정하연만 사랑하기가 조건이야\n( 다른여자는 좋아만해 ㅎ)",
+      "en": "The condition is loving only Jeong Hayeon.\n(You can just like other girlsㅎ)"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ질투가 너무 많습니다 대장님!!",
+      "en": "🫡ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ You're way too jealous, Leader!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "왜!!!! 나도 그럼막 육각단말고 \n쭈먹콩단 좋아하고 막 큐티단 좋아하고 그런다?!???????",
+      "en": "Why!!!! Then I'll go and like the Jjumeok-kong Club instead of the Hexagon Club,\nand the Cutie Club and stuff?!???????"
+    },
+    {
+      "type": "hayeon",
+      "ko": "질투 할꺼자너~",
+      "en": "You're going to get jealous~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "서로 좋게 가자고^^응?ㅎ",
+      "en": "Let's keep things friendly between us^^ okay?ㅎ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㅋㄹㅋㄹㄹㅋㄹㄹㅋ",
+      "en": "ㅋㄹㅋㄹㅋㄹㄹㅋㄹㄹㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "요즘 바쁘기두하고",
+      "en": "I've been busy lately too,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "알다시피",
+      "en": "as you know,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "열심히 준비중이니까",
+      "en": "we're working hard on preparations,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "많이\n기대하고 기다려",
+      "en": "so look forward to it and wait for us."
+    },
+    {
+      "type": "hayeon",
+      "ko": "열심히할기",
+      "en": "I'll work hard."
+    },
+    {
+      "type": "hayeon",
+      "ko": "열심히 하는중이구",
+      "en": "We're working hard,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "우리 모두가",
+      "en": "all of us,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "화이팅하자!!",
+      "en": "so let's do our best!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "우리의컴백은 웨이브의\n컴백이나\n마찬가지니까",
+      "en": "Our comeback is basically Wav's comeback too,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "같이\n화이팅 하자",
+      "en": "so let's do our best together."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 난 하연이가 우리 생각해주고 우리한테 잠깐이라도 와주는것만으로도 고마워\n언제나 열심히 하고 노력하는거 알아\n하연이가 노력한 만큼 행복했으면 좋겠다",
+      "en": "🫡 I'm thankful that Hayeon thinks of us and comes to see us, even if it's just for a little while.\nI know you're always working hard and doing your best.\nI hope you're as happy as the effort you put in."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그렇게\n생각해주는 육각단이라 다행이야 나도 육각단을 위해 노력할게!",
+      "en": "I'm glad the Hexagon Club thinks that way. I'll work hard for the Hexagon Club too!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내사람드라 ",
+      "en": "My people,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "하랑하구",
+      "en": "I love you,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "오늘도 좋은꿈꿔",
+      "en": "Have sweet dreams tonight too."
+    },
+    {
+      "type": "hayeon",
+      "ko": "잘쟈!!!",
+      "en": "Good night!!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "하이",
+      "en": "Hiii."
+    },
+    {
+      "type": "hayeon",
+      "ko": "머해",
+      "en": "What are you doing?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 내일이 되지않았으면한다..",
+      "en": "I don't want tomorrow to come.."
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 못일어나…",
+      "en": "I won't be able to wake up…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "진짜루",
+      "en": "For real."
+    },
+    {
+      "type": "hayeon",
+      "ko": "살려줘….",
+      "en": "Save me…."
+    },
+    {
+      "type": "hayeon",
+      "ko": "근데 나는",
+      "en": "But I"
+    },
+    {
+      "type": "hayeon",
+      "ko": "알람울리자 마자 깨는성격이라",
+      "en": "am the type who wakes up as soon as my alarm rings,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "일어나는건 잘해",
+      "en": "so I'm good at getting up."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아 배고파",
+      "en": "Ah, I'm hungry."
+    },
+    {
+      "type": "hayeon",
+      "ko": "나오늘 먹은게",
+      "en": "What I ate today"
+    },
+    {
+      "type": "hayeon",
+      "ko": "시리얼이랑 감자빵 하나뿐이야",
+      "en": "was just cereal and one potato bun."
+    },
+    {
+      "type": "hayeon",
+      "ko": "밀푀유나베 먹어도 되겠지?",
+      "en": "It's okay if I eat mille-feuille nabe, right?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "유빈언니의 유혹에 넘어가 버렸어",
+      "en": "I gave in to Yubin Unnie's temptation."
+    },
+    {
+      "type": "hayeon",
+      "ko": "배고파……..",
+      "en": "I'm hungry…….."
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 낼은 진짜 야식 끊을려고",
+      "en": "Tomorrow, I'm really going to quit late-night snacking."
+    },
+    {
+      "type": "hayeon",
+      "ko": "오늘은 내가 점심 안먹어서 먹는거야",
+      "en": "I'm eating today because I skipped lunch."
+    },
+    {
+      "type": "hayeon",
+      "ko": "과연 정하연",
+      "en": "As expected of Jeong Hayeon."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내일 지각을 안할것인가",
+      "en": "Will she manage not to be late tomorrow?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 학교를 다닌다는것과\n맞지 않는사람인거같아",
+      "en": "I don't think I'm the kind of person who's suited to going to school."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 학교 급식런 1등은 잘할거 같음 ㅋㅋ",
+      "en": "🫡 I bet you'd be first in the school lunch dashㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "어케알았어….막 뛰어갔었지…..",
+      "en": "How did you know…. I used to run there….."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연아 유연이가 너 햄스터 닮았데",
+      "en": "🫡 Hayeon, Yooyeon said you look like a hamster."
+    },
+    {
+      "type": "hayeon",
+      "ko": "마자 오늘 말해줬어…",
+      "en": "Right, she told me today…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "다양한 동물 들었지만 요근래 제일 맘에드는 동물을 말해준건 유연언니가 첨이야…",
+      "en": "I've been compared to various animals, but Yooyeon Unnie is the first to name an animal I've really liked in a while…"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연아 유연언니한테 플러팅 언제 해 ",
+      "en": "🫡 Hayeon, when are you going to flirt with Yooyeon Unnie?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "유연언니 귀여워…이뻐…근데\n아직 ㅎㅎ 덜친해졌어",
+      "en": "Yooyeon Unnie is cute… pretty… but\nwe're not that close yetㅎㅎ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "활동하다보면 친해질거같은데\n",
+      "en": "I think we'll get closer as we promote."
+    },
+    {
+      "type": "hayeon",
+      "ko": "으히히",
+      "en": "Ehehe."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 플러팅 성공한사람있어?",
+      "en": "🫡 Has anyone successfully flirted with you?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "유연언니 제외 전부다라고 볼수있지",
+      "en": "You could say everyone except Yooyeon Unnie."
+    },
+    {
+      "type": "hayeon",
+      "ko": "서연언니?",
+      "en": "Seoyeon Unnie?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "언니가 나 귀엽다고 해줬어 ㅎ",
+      "en": "She told me I'm cuteㅎ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "멤버들 다 넘 착해…",
+      "en": "All the members are so kind…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "깜짝놀랄정도였어",
+      "en": "I was surprised, honestly."
+    },
+    {
+      "type": "hayeon",
+      "ko": "사람이 많아서  ",
+      "en": "There are so many people,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이정도로 사이좋을줄은 몰랐었는데",
+      "en": "I didn't expect everyone to get along this well,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "있어보니까",
+      "en": "but after spending time with them,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "한명한명이\n다 착해서 가능한듯…",
+      "en": "I think it's possible because each and every one of them is so kind…"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연이가 제일 착한거\n육각단은 다 알아 🫡",
+      "en": "🫡 The Hexagon Club all knows Hayeon is the kindest of all."
+    },
+    {
+      "type": "hayeon",
+      "ko": "훗. 맞는말이지^",
+      "en": "Hmph. That's right^"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 나는 진짜 안착함 정하연 마음에 안착~",
+      "en": "🫡 I'm really not kind. I'm going to settle into Jeong Hayeon's heart~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "~~ 내마음 자리있어~ 드르와",
+      "en": "~~ There's room in my heart~ Come on in."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연이를 빨리 만나고 싶습니다",
+      "en": "🫡 I want to meet Hayeon soon."
+    },
+    {
+      "type": "hayeon",
+      "ko": "나도 ",
+      "en": "Me too."
+    },
+    {
+      "type": "hayeon",
+      "ko": "나요즘 활동할 생각만해",
+      "en": "These days, all I think about is promotions."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연이 엔딩포즈 생각해놓은거 있어??",
+      "en": "🫡 Have you thought of an ending pose, Hayeon?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "과연 24인중 내가 할수있을까…?",
+      "en": "I wonder if I'll be able to do it among the 24 members…?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그럼 조켓당",
+      "en": "That'd be nice."
+    },
+    {
+      "type": "hayeon",
+      "ko": "밀푀유나베가 와써",
+      "en": "The mille-feuille nabe has arrived."
+    },
+    {
+      "type": "hayeon",
+      "ko": "우히히",
+      "en": "Hehe."
+    },
+    {
+      "type": "hayeon",
+      "ko": "미안 너무 배고파써",
+      "en": "Sorry, I was so hungry."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅎㅎㅎ 미리 잘자! 난 이거 먹구 곤히 잘께….",
+      "en": "ㅎㅎㅎ Good night in advance! I'll eat this and then sleep soundly…."
+    },
+    {
+      "type": "hayeon",
+      "ko": "하랑해!!!!😍😍😍",
+      "en": "haranghae!!!!😍😍😍"
+    }
+  ]
+}
