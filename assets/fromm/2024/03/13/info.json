@@ -1,0 +1,583 @@
+{
+  "date": "2024-03-13",
+                            "credit": {
+    "label": "CREDIT",
+    "name": "@Ramen_SSS",
+    "url": "https://x.com/Ramen_SSS"
+},
+  "notices": [
+    {
+      "icon": "🖼️",
+      "type": "event",
+      "text": "Hayeon changed her Fromm background profile picture.",
+      "image": "FBG3.png",
+      "position": 0
+    },
+    {
+      "icon": "🖼️",
+      "type": "event",
+      "text": "Hayeon changed her Fromm background profile picture again.",
+      "image": "FBG4.png",
+      "position": 0
+    }
+  ],
+  "messages": [
+    {
+      "type": "hayeon",
+      "ko": "모해에",
+      "en": "What are you doooing"
+    },
+    {
+      "type": "hayeon",
+      "ko": "흐헿ㅎ헤ㅔ",
+      "en": "Heuhehㅎheㅔ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "으어 넘피곤해에",
+      "en": "Ugh, I'm so tiredddd"
+    },
+   {
+      "type": "hayeon",
+      "video": "video-01.mp4"
+    },
+    {
+      "type": "hayeon",
+      "ko": "자",
+      "en": "Okay"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 이쁘길래 보내봄",
+      "en": "I thought I looked pretty, so I sent it"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋ",
+      "en": "ㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "저 날 이뻐서 ",
+      "en": "I looked pretty that day"
+    },
+    {
+      "type": "hayeon",
+      "ko": "사진 많이 찍구 영상도 마니찍고",
+      "en": "I took lots of photos and videos too"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 프사 바꿀건데",
+      "en": "I'm going to change my profile picture"
+    },
+    {
+      "type": "hayeon",
+      "image": "image-01.png"
+    },
+    {
+      "type": "hayeon",
+      "image": "image-02.png"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭐가좋아?",
+      "en": "Which one do you like?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅎㅋㅋㅎㄹㅋㅎㅋㅎㅎㅋ",
+      "en": "ㅎㅋㅋㅎㄹㅋㅎㅋㅎㅎㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "다수결로 간다",
+      "en": "I'll let the majority decide"
+    },
+    {
+      "type": "hayeon",
+      "ko": "1당첨",
+      "en": "Number 1 wins"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 아 둘다조은데 1이 더설레",
+      "en": "🫡 Ah, I like both, but number 1 makes my heart flutter more"
+    },
+    {
+      "type": "hayeon",
+      "ko": "막 설레고그래~",
+      "en": "It makes your heart flutter and everything~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "배경사진?",
+      "en": "The background photo?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "음",
+      "en": "Hmm"
+    },
+    {
+      "type": "hayeon",
+      "ko": "마땅한 사진이 없네…",
+      "en": "I don't have any suitable photos…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "감성으로?",
+      "en": "For the aesthetic?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅇㅋ ",
+      "en": "ㅇㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "서치좀 하고올게",
+      "en": "I'll go search for a bit"
+    },
+    {
+      "type": "hayeon",
+      "ko": "귀여운거있나",
+      "en": "I wonder if there's anything cute"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 정했어",
+      "en": "I've decided"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이쁜 꽃사진이야",
+      "en": "It's a pretty flower photo"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 말고 ㅋ",
+      "en": "Not me, though ㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "진짜 꽃말이야 ㅎ",
+      "en": "I mean an actual flower ㅎ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "바꿨음",
+      "en": "Changed it"
+    },
+    {
+      "type": "hayeon",
+      "ko": "떳어?",
+      "en": "Can you see it?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "네이버에 치니까",
+      "en": "When I searched on Naver"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나오던데",
+      "en": "It came up"
+    },
+    {
+      "type": "hayeon",
+      "ko": "…",
+      "en": "…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅇㅋ 내가 찍은 하늘사진으로간다",
+      "en": "ㅇㅋ I'll go with a sky photo I took"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 ㅋㅋㅋㅋ 할머니방 벽지같애",
+      "en": "🫡 ㅋㅋㅋㅋ It looks like the wallpaper in a grandma's room"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아 왜그래에!",
+      "en": "Why are you saying thattt!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "? 할머니 방 벽지가 어때서",
+      "en": "? What's wrong with grandma's room wallpaper?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "너지금!",
+      "en": "You, right now!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅎㅎㅎ",
+      "en": "ㅎㅎㅎ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "바꿈",
+      "en": "Changed it"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 우리 엄마 배사같다",
+      "en": "🫡 It looks like my mom's profile background photo"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그만큼 센스 있으시다는거지",
+      "en": "That means she has great taste"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나중에 괜찮은 사진 나오면",
+      "en": "When I get a decent photo later"
+    },
+    {
+      "type": "hayeon",
+      "ko": "바꿀께….",
+      "en": "I'll change it…."
+    },
+    {
+      "type": "hayeon",
+      "ko": "임시로 하자",
+      "en": "Let's use this temporarily"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 이름",
+      "en": "My name"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭐로 하는게 좋아?",
+      "en": "What should I set it as?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "알람올때 기분좋은 이름",
+      "en": "A name that makes me feel happy when the notification comes"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 입금?",
+      "en": "🫡 A deposit?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "..:",
+      "en": "..:"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내꺼?",
+      "en": "Mine?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내꺼하연 ",
+      "en": "My Hayeon"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아님",
+      "en": "Or"
+    },
+    {
+      "type": "hayeon",
+      "ko": "하연대장",
+      "en": "Captain Hayeon"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭐할래",
+      "en": "Which one do you want"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연돼장 어떰",
+      "en": "🫡 How about Captain Hayeon (돼장)?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "좋을리가",
+      "en": "There's no way I'd like that"
+    },
+    {
+      "type": "hayeon",
+      "ko": "사실 내가",
+      "en": "Actually, I"
+    },
+    {
+      "type": "hayeon",
+      "ko": "지인들 폰에",
+      "en": "on my acquaintances' phones"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내이름을",
+      "en": "my name"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내꺼 하연으로",
+      "en": "to 'My Hayeon'"
+    },
+    {
+      "type": "hayeon",
+      "ko": "바꾸고 다녔거든",
+      "en": "I used to go around changing it"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅎㅎ",
+      "en": "ㅎㅎ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 협박ㄷ",
+      "en": "🫡 That's blackmailㄷ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "협박 아니라고",
+      "en": "I'm telling you, it's not blackmail"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 근데 하연이 연락처가 없어서 저장을 못 하는데 연락처를 주면 내꺼 하연으로 저장할게!",
+      "en": "🫡 But I don't have Hayeon's contact, so I can't save it. If you give me your number, I'll save you as My Hayeon!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "넘어갈뻔~",
+      "en": "I almost fell for that~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 너꺼인건 이미 아니까",
+      "en": "I already know I'm yours, anyway"
+    },
+    {
+      "type": "hayeon",
+      "ko": "하연대장",
+      "en": "Captain Hayeon"
+    },
+    {
+      "type": "hayeon",
+      "ko": "기",
+      "en": "ki"
+    },
+    {
+      "type": "hayeon",
+      "ko": "어떤데",
+      "en": "How is it"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 육! 각!",
+      "en": "🫡 Attention!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "쉬어",
+      "en": "At ease"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 육까악!!🦅.육까악!!🦅.육까악!!🦅육까악!!🦅.육까악!!🦅.육까악!!🦅육까악!!🦅.육까악!!🦅.육까악!!🦅육까악!!🦅.육까악!!🦅.육까악!!🦅",
+      "en": "🫡 HEXA-CAW!!🦅.HEXA-CAW!!🦅.HEXA-CAW!!🦅HEXA-CAW!!🦅.HEXA-CAW!!🦅.HEXA-CAW!!🦅HEXA-CAW!!🦅.HEXA-CAW!!🦅.HEXA-CAW!!🦅HEXA-CAW!!🦅.HEXA-CAW!!🦅.HEXA-CAW!!🦅"
+    },
+    {
+      "type": "hayeon",
+      "ko": "제발 조용히좀 해",
+      "en": "Please be quiet already"
+    },
+    {
+      "type": "hayeon",
+      "ko": "기가 다빨리네",
+      "en": "You're draining all my energy"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 우리가 부끄러워?",
+      "en": "🫡 Are you embarrassed by us?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "😒",
+      "en": "😒"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 에이 설마..",
+      "en": "🫡 No way.."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그치그치 아무래도 ㅎ",
+      "en": "Right, right, of course ㅎ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 대장한테 고백하면 어디로 이송됩니까",
+      "en": "🫡 If I confess to the captain, where will I be transferred?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내 마음속…? 흫",
+      "en": "Into my heart…? 흫"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 아 족발 먹고 싶다 갈비탕 먹고 싶다 뼈해장국 먹고 싶다",
+      "en": "🫡 I want jokbal, galbitang, and bone hangover soup"
+    },
+    {
+      "type": "hayeon",
+      "ko": "배고프게 하지마",
+      "en": "Don't make me hungry"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 살빠졌다는 소리 많이 들어써 ㅎㅎ",
+      "en": "I've been hearing a lot that I've lost weight ㅎㅎ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 주변분들이 착하시네요",
+      "en": "🫡 The people around you are so kind"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그런거냐",
+      "en": "Is that what it is"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연아 살 그만 빼\n이미 너무 말랐어",
+      "en": "🫡 Hayeon, stop losing weight\nYou're already so thin"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그럴까아~?",
+      "en": "Should I~?"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 오늘 시그널보니까 ㄹㅇ 귀엽던데",
+      "en": "🫡 I saw today's Signal and you were seriously cute"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아니 나 머리 왜저럼",
+      "en": "Why is my hair like that"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아무도 안말해줬어",
+      "en": "Nobody told me"
+    },
+    {
+      "type": "hayeon",
+      "ko": "산발인것을.",
+      "en": "That it was all messy."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 내추럴한 매력으로 포장하죠",
+      "en": "🫡 Let's pass it off as natural charm"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅇㅋ~",
+      "en": "ㅇㅋ~"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 난 볼살볼살 열매먹은 하연이가 좋아",
+      "en": "🫡 I like Hayeon who ate the Cheek-Cheek Fruit"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그런거 먹은적 없습니다~",
+      "en": "I've never eaten anything like that~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 학교가야뎀",
+      "en": "I have to go to school"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나도 가기 싫음",
+      "en": "I don't want to go either"
+    },
+    {
+      "type": "hayeon",
+      "ko": "더 놀고싶은데",
+      "en": "I want to keep playing"
+    },
+    {
+      "type": "hayeon",
+      "ko": "자볼게….",
+      "en": "I'm going to sleep…."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 상태메세지에 포도 뭔지 알려주고가",
+      "en": "🫡 Tell me what the grape in your status message means before you go"
+    },
+    {
+      "type": "hayeon",
+      "ko": "블루베리라거…",
+      "en": "It's blueberry, though…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 블루베리잖아",
+      "en": "I'm the blueberry, you know"
+    },
+    {
+      "type": "hayeon",
+      "ko": "세뇌가 풀렸나…",
+      "en": "Did the brainwashing wear off…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "내 상징티콘",
+      "en": "My signature emoji"
+    },
+    {
+      "type": "hayeon",
+      "ko": "블루베리임",
+      "en": "is a blueberry"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㅋㄹㄹㅋㄹㄹㄹㅋㄹㅋ",
+      "en": "ㅋㄹㅋㄹㄹㅋㄹㄹㄹㅋㄹㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 잘게",
+      "en": "I'm going to sleep"
+    },
+    {
+      "type": "hayeon",
+      "ko": "하랑해 알지?",
+      "en": "You know I harang you, right?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "화이팅!",
+      "en": "Fighting!"
+    }
+  ]
+}

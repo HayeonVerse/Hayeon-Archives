@@ -1,0 +1,968 @@
+{
+  "date": "2024-03-11",
+                          "credit": {
+    "label": "CREDIT",
+    "name": "@Ramen_SSS",
+    "url": "https://x.com/Ramen_SSS"
+},
+    "notices": [
+    {
+      "icon": "🌙",
+      "type": "event",
+      "text": "this is a continuation of the messages from March 10, which continued past midnight.",
+      "position": 0
+    },
+    {
+      "icon": "🕒",
+      "type": "event",
+      "text": "Later that day, Hayeon came back to Fromm",
+      "position": 81
+    }
+  ],
+  "messages": [
+    {
+      "type": "hayeon",
+      "ko": "내가 사회자야",
+      "en": "I'm the host."
+    },
+    {
+      "type": "hayeon",
+      "ko": "자 비밀채팅으로",
+      "en": "Okay, let's move to the private chat."
+    },
+    {
+      "type": "hayeon",
+      "ko": "한명씩 알려줄게",
+      "en": "I'll tell you one by one."
+    },
+    {
+      "type": "hayeon",
+      "ko": ": 마피아",
+      "en": ": Mafia"
+    },
+    {
+      "type": "hayeon",
+      "ko": "자 다 정해졌어",
+      "en": "Okay, everyone has been assigned."
+    },
+    {
+      "type": "hayeon",
+      "ko": "자기소개해봐",
+      "en": "Introduce yourself."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연아 공개채팅으로 말한것 같은데?",
+      "en": "🫡 Hayeon, I think you said that in the public chat?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그럴리가",
+      "en": "No way."
+    },
+    {
+      "type": "hayeon",
+      "ko": "다양한 직업이 나왔네요",
+      "en": "We got a variety of roles."
+    },
+    {
+      "type": "hayeon",
+      "ko": "예예 ",
+      "en": "Yes, yes."
+    },
+    {
+      "type": "hayeon",
+      "ko": "밤이되었습니다",
+      "en": "It is night."
+    },
+    {
+      "type": "hayeon",
+      "ko": "마피아는 고갤들어 죽일사람을 선택하세요",
+      "en": "Mafia, raise your heads and choose someone to kill."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 정하연 ㄱㄱㄱㄱㄱ",
+      "en": "🫡 Jeong Hayeon, go go go go go"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그런 선동은 좋지 않아요.",
+      "en": "That's not a good way to influence people."
+    },
+    {
+      "type": "hayeon",
+      "ko": "이 말 이후로 모두가 저를 선택하였어요;;",
+      "en": "After that, everyone chose me;;"
+    },
+    {
+      "type": "hayeon",
+      "ko": "당신 누구야!!",
+      "en": "Who are you!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "자 의사",
+      "en": "Okay, doctor."
+    },
+    {
+      "type": "hayeon",
+      "ko": "살ㄹ릴사람선택하세요 ",
+      "en": "Choose someone to save. "
+    },
+    {
+      "type": "hayeon",
+      "ko": "예~",
+      "en": "Yeees~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "경찰 조사하세요",
+      "en": "Police, investigate."
+    },
+    {
+      "type": "hayeon",
+      "ko": "의사는 마피아를 살렸고 경찰은 조사를 실패하였습니다",
+      "en": "The doctor saved the mafia, and the police failed their investigation."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그리고 마피아는",
+      "en": "And the mafia..."
+    },
+    {
+      "type": "hayeon",
+      "ko": "선량하고 귀엽고 사랑스러운 이것이 인간인가 요정인가\n싶은 사회자 정하연을 지목했지만\n마피아 따위에겐죽지않는 상여자라 죽지 않았습니다",
+      "en": "They chose their host, Jeong Hayeon—so kind, cute, and lovely that you'd wonder if she was human or a fairy. But I'm a badass woman who doesn't die at the hands of some mafia, so I survived."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋ",
+      "en": "ㅋ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 채팅 빠르다?",
+      "en": "🫡 The chat is fast?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㄱㅅ",
+      "en": "Thanks"
+    },
+    {
+      "type": "hayeon",
+      "ko": "오타 하나도 없쥬?",
+      "en": "Not a single typo, right?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "레전드쥬?",
+      "en": "Legendary, right?"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 이번판 무효",
+      "en": "🫡 This round is invalid"
+    },
+    {
+      "type": "hayeon",
+      "ko": "응 아니쥬?",
+      "en": "Nope, right?"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 이런 말투 쓸때 하연이가 아직 아기구나.. 를 실감해",
+      "en": "🫡 When you talk like this, it reminds me that Hayeon is still a baby..."
+    },
+    {
+      "type": "hayeon",
+      "ko": "왜 이럴때 실감함? 얼굴만봐도 귀염뽀짝 아긴뎅? 웅?",
+      "en": "Why does that remind you? I'm a cute little baby even just by looking at my face. Right?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아 ",
+      "en": "Ah"
+    },
+    {
+      "type": "hayeon",
+      "ko": "학교",
+      "en": "School"
+    },
+    {
+      "type": "hayeon",
+      "ko": "맞다",
+      "en": "Right"
+    },
+    {
+      "type": "hayeon",
+      "ko": "하ㅏ핳하하ㅏㅎ하하ㅏ핳ㅎ하하ㅏㅏ",
+      "en": "하ㅏ핳하하ㅏㅎ하하ㅏ핳ㅎ하하ㅏㅏ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "핳하라ㅏㅎ하라라ㅏㅏㄹ",
+      "en": "핳하라ㅏㅎ하라라ㅏㅏㄹ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "응 수고~ 월요일~~~",
+      "en": "Yeah, good work~ Monday~~~"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연이 진짜 애기같음 학교간다고 할 때마다..",
+      "en": "🫡 Hayeon really looks like a little baby whenever she says she's going to school.."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아니 그냥 애기라니까? 후훙?",
+      "en": "I told you, I'm just a baby? Heuheung?"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 아 진짜 귀척쩔오",
+      "en": "🫡 Ah, seriously, you're so good at acting cute."
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 잠깼다 하연아.",
+      "en": "🫡 I'm awake now, Hayeon."
+    },
+    {
+      "type": "hayeon",
+      "ko": "이러나라 고냥",
+      "en": "Wake uppp, kitty."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연이 귀척애교로 알람쓴다 ㅅㄱ",
+      "en": "🫡 I'll use Hayeon's cute aegyo as my alarm, thanks"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㄴㅇㅅ~~",
+      "en": "N-I-C-E~~"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 애교 더죠! 또죠! 또쥬!",
+      "en": "🫡 More aegyo! Give us more! More, please!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭐해쮸까!!!!!",
+      "en": "What should I do for you!!!!!"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 육각단 대장인데 귀여운거 보다는 카리스마 시크 도도가 더 어울리는거 아닌지?",
+      "en": "🫡 You're the leader of the Hexagon Squad, so wouldn't charisma, chic, and aloofness suit you better than cuteness?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아니? 난 가리는거 없어 그게바로 내 매력ㅋ",
+      "en": "No? I don't discriminate. That's my charmㅋ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 띠드버거 ㄱ",
+      "en": "🫡 Cheese burger, go"
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "hayeon",
+      "ko": "후헤헷?",
+      "en": "Heuhehet?"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 기싱꿍꼬또 알아??",
+      "en": "🫡 Do you know the baby-talk phrase \"I had a ghost dream\"??"
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 귀신같아요",
+      "en": "🫡 You're freakishly good at guessing."
+    },
+    {
+      "type": "hayeon",
+      "ko": "뭐랬냐",
+      "en": "What did you say?"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 방망이 안들면 그거 ㄱ",
+      "en": "🫡 If you're not holding a bat, then that one, go"
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 신기할정도로 모르는 밈이 없네 ",
+      "en": "🫡 It's amazing how there's no meme you don't know"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㄹㅋ",
+      "en": "ㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㅋㄹㄹㄹㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이거 아는사람?",
+      "en": "Anyone know this?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "무한도전이잖아ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "en": "Infinite Challenge, rightㅋㅋㅋㅋㅋㅋㅋㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "박명수선배님께서",
+      "en": "Senior Park Myung-soo..."
+    },
+    {
+      "type": "hayeon",
+      "ko": "101프로드립을",
+      "en": "a Produce 101 joke..."
+    },
+    {
+      "type": "hayeon",
+      "ko": "치신",
+      "en": "made."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋㄹㅋㄹㅋㄹㄹㅋㄹㄹㅋ",
+      "en": "ㅋㄹㅋㄹㅋㄹㄹㅋㄹㄹㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "자자",
+      "en": "Okay, okay."
+    },
+    {
+      "type": "hayeon",
+      "ko": "오늘의 tmi",
+      "en": "Today's TMI"
+    },
+   {
+      "type": "hayeon",
+      "video": "video-01.mp4"
+    },
+    {
+      "type": "hayeon",
+      "ko": "오늘 정하연 이쁨",
+      "en": "Jeong Hayeon looks pretty today."
+    },
+    {
+      "type": "hayeon",
+      "ko": "화장 좀 잘된듯~",
+      "en": "I think my makeup turned out pretty well~"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 오잉 하여나 계속 봐도 꽃 영상인데? 잘못보낸 듯",
+      "en": "🫡 Huh? Hayeon, even after watching it again, it's a flower video? I think you sent the wrong one"
+    },
+    {
+      "type": "hayeon",
+      "ko": "엇!! 아 잘못보냈나봐 ㅠㅠ 미안미안",
+      "en": "Oh!! I guess I sent the wrong one ㅠㅠ Sorry, sorry."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 마피아 잡은거 같아",
+      "en": "🫡 I think we've caught the mafia"
+    },
+    {
+      "type": "hayeon",
+      "ko": "엎드리세요.",
+      "en": "Get down."
+    },
+    {
+      "type": "hayeon",
+      "ko": "밤이 되었습니다 하연 아가는 이만 자도록",
+      "en": "Night has fallen, baby Hayeon is going to sleep now."
+    },
+    {
+      "type": "hayeon",
+      "ko": "할게요",
+      "en": "I will."
+    },
+    {
+      "type": "hayeon",
+      "ko": "잘자~~~~~",
+      "en": "Good night~~~~~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "하랑행",
+      "en": "Love youuu"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅎㅇ",
+      "en": "Hi"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 기다리다가 지쳐 죽는 줄 알아짜나",
+      "en": "🫡 I thought I was going to die waiting for you"
+    },
+    {
+      "type": "hayeon",
+      "ko": "주그지는 말구~😎",
+      "en": "Don't die, though~😎"
+    },
+    {
+      "type": "hayeon",
+      "ko": "오늘 어땠어",
+      "en": "How was your day?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "베스트vs워스트",
+      "en": "Best vs. worst"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그러코만…",
+      "en": "I see…"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나는 워스트야",
+      "en": "I'm the worst."
+    },
+    {
+      "type": "hayeon",
+      "ko": "일단 첫번째",
+      "en": "First of all, number one:"
+    },
+    {
+      "type": "hayeon",
+      "ko": "일찍일어남",
+      "en": "Woke up early"
+    },
+    {
+      "type": "hayeon",
+      "ko": "두번째 학교감",
+      "en": "Second, went to school"
+    },
+    {
+      "type": "hayeon",
+      "ko": "세번째 아직도 월요일임",
+      "en": "Third, it's still Monday"
+    },
+    {
+      "type": "hayeon",
+      "ko": "네번째 아무이유없이 머리아픔",
+      "en": "Fourth, my head hurts for no reason"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 요즘 운이 없어",
+      "en": "I've been unlucky lately."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 열려는 문만 고정문이거나",
+      "en": "The doors I try to open are always fixed shut,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "버스를 놓치거나",
+      "en": "or I miss the bus,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "전혀 부딪힐만하지\n않은곳에 부딪히거나",
+      "en": "or I bump into things in places where there's no reason to bump into anything."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅎㅎㅎㅎㅎㅎㅎㅎㅎㅎㅎㅎ",
+      "en": "ㅎㅎㅎㅎㅎㅎㅎㅎㅎㅎㅎㅎ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 평소에 쓰레기나 떨어진거 주우면서 운 쌓자",
+      "en": "🫡 Let's build up some good karma by picking up trash or things that have fallen on the ground"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그건 늘 하는거라~~",
+      "en": "I do that all the time~~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 바른시민",
+      "en": "I'm a good citizen."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 농담도 잘하네~~",
+      "en": "🫡 You're good at joking~~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "😒😒",
+      "en": "😒😒"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아니 나 오늘",
+      "en": "No, but today,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "완전 건강하게\n살았자나",
+      "en": "I lived a really healthy life."
+    },
+    {
+      "type": "hayeon",
+      "ko": "단백질 쉐이크에",
+      "en": "With a protein shake,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "소고기\n다이어트 파스타",
+      "en": "beef\n diet pasta,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "막 이런거먹구 운동도 했다구~",
+      "en": "and stuff like that, and I even exercised~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "아 근데 지금 배고파서 구운 계란에 그래놀라 먹는데 이건 괜찮지…?ㅎ",
+      "en": "Ah, but I'm hungry now, so I'm eating a boiled egg and granola. That's okay, right…?ㅎ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 야식이라 건강하게 산거 리셋됨",
+      "en": "🫡 A late-night snack resets all that healthy living"
+    },
+    {
+      "type": "hayeon",
+      "ko": "시간 되돌리기 하면 됨",
+      "en": "I can just turn back time."
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅋ",
+      "en": "ㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "마식겠쥐?",
+      "en": "Looks tasty, right?"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 sounds like a commercial ",
+      "en": "🫡 sounds like a commercial"
+    },
+    {
+      "type": "hayeon",
+      "ko": "\nThank you",
+      "en": "\nThank you"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그냥 엠버서더 할게요",
+      "en": "I'll just become an ambassador."
+    },
+    {
+      "type": "hayeon",
+      "ko": "그래놀라",
+      "en": "Granola"
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    },
+    {
+      "type": "hayeon",
+      "ko": "쩝쩝",
+      "en": "Munch munch"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 이번 건 좀 더럽?게 먹는 것 같아요",
+      "en": "🫡 I think you're eating a bit more messily this time"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그냥 들어라고",
+      "en": "Just listen to it."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연아 너 이상형이 뭐야?",
+      "en": "🫡 Hayeon, what's your ideal type?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "말해줄때가 온거같다",
+      "en": "I think it's time I told you."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내 이상형은",
+      "en": "My ideal type is"
+    },
+    {
+      "type": "hayeon",
+      "ko": "육각형",
+      "en": "a well-rounded person."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 너무 뻔하쥬?",
+      "en": "🫡 That's so predictable, right?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "놀라세요~",
+      "en": "Be surprised~"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 얼굴이 육각형으로 생긴 사람인가요?",
+      "en": "🫡 Is it someone whose face is shaped like a hexagon?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그건 로블럭스아님?",
+      "en": "Isn't that Roblox?"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연아 우리가 육각단이니까 이상형이 육각형이면 암튼 우리라는거지.??",
+      "en": "🫡 Since we're the Hexagon Squad, if your ideal type is a hexagon, that means it's us, right??"
+    },
+    {
+      "type": "hayeon",
+      "ko": "웅",
+      "en": "Yeah."
+    },
+    {
+      "type": "hayeon",
+      "ko": "얼굴이 육각형말고;;",
+      "en": "Not a hexagon-shaped face;;"
+    },
+    {
+      "type": "hayeon",
+      "ko": "마음씨가 육각형인사람",
+      "en": "Someone with a well-rounded heart."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 모난사람인거네?",
+      "en": "🫡 So, someone who's prickly?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 말안해",
+      "en": "I'm not telling you."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 그럼 소 할래?",
+      "en": "🫡 Then do you want to be a cow?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "? ㅎ",
+      "en": "? ㅎ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 아하!!",
+      "en": "🫡 Aha!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "킹받는 말투쓰지 마라고;;",
+      "en": "Don't use that annoying way of talking;;"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연이 학교에는 육각단 없어?",
+      "en": "🫡 Isn't there a Hexagon Squad at Hayeon's school?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "셀수가 없지 뭐",
+      "en": "There are too many to count, I guess."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 0명이니까",
+      "en": "🫡 Because there are zero people"
+    },
+    {
+      "type": "hayeon",
+      "ko": "….",
+      "en": "…."
+    },
+    {
+      "type": "hayeon",
+      "ko": "너네 다같이 손잡고 나가!!!!!",
+      "en": "You all hold hands and get out!!!!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "혼자 있을시간이 필요하다.",
+      "en": "I need some time alone."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 손잡는거 좀 부끄럽네…>.<",
+      "en": "🫡 Holding hands is kind of embarrassing…>.<"
+    },
+    {
+      "type": "hayeon",
+      "ko": "그런 반응 하지 말라고!!!!!!!!",
+      "en": "Don't react like that!!!!!!!!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "킹받음의 max",
+      "en": "Maximum level of irritation"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 교실 옆자리가 하연이면 재밌어질듯",
+      "en": "🫡 It'd be fun if Hayeon sat next to me in class"
+    },
+    {
+      "type": "hayeon",
+      "ko": "배꼽 빠지지",
+      "en": "You'd laugh your belly button off."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 난 정하연 뒷자리 할래 나 좀 자게 가려주셈",
+      "en": "🫡 I'll sit behind Jeong Hayeon. Cover me so I can sleep"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이를거임 ㅅㄱ",
+      "en": "I'm telling on you, just so you know."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연이도 자서 엎드릴텐데 어떻게 숨냐?",
+      "en": "🫡 Hayeon would be sleeping with her head down too, so how would you hide?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "야야",
+      "en": "Hey, hey."
+    },
+    {
+      "type": "hayeon",
+      "ko": "맞는말 하지마라",
+      "en": "Don't say things that are true."
+    },
+    {
+      "type": "hayeon",
+      "ko": "….ㅋ",
+      "en": "….ㅋ"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연아 이럴 때는 거짓말도 좀 해!!@@!",
+      "en": "🫡 Hayeon, you should lie a little in times like this!!@@!"
+    },
+    {
+      "type": "hayeon",
+      "ko": "어떻게 그래!!! 난 거짓말따윈 안하는 \n상여잔데!!!!",
+      "en": "How could I do that!!! I'm a badass woman who never tells lies!!!!"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 학교 다닐때 상탄거 자랑 좀 해줘",
+      "en": "🫡 Tell us about an award you won while you were in school"
+    },
+    {
+      "type": "hayeon",
+      "ko": "이런거 말해도 되나 입이 근질한데",
+      "en": "Can I say this? I'm itching to tell you."
+    },
+    {
+      "type": "hayeon",
+      "ko": "어느 한 예고 뮤지컬대회\n최우수상 ㅋ",
+      "en": "At a certain arts high school's musical competition\nGrand Prize ㅋ"
+    },
+    {
+      "type": "hayeon",
+      "ko": "멋있지",
+      "en": "Impressive, right?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "서편제 살다보면",
+      "en": "'Seopyeonje - As I Live'"
+    },
+    {
+      "type": "hayeon",
+      "ko": "대회곡이였다",
+      "en": "That was the competition song."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 참가자 정하연 1명??",
+      "en": "🫡 Was Jeong Hayeon the only participant??"
+    },
+    {
+      "type": "hayeon",
+      "ko": "무려 100명이였다구",
+      "en": "There were as many as 100 people."
+    },
+    {
+      "type": "hayeon",
+      "ko": "아 뿌듯하네 또",
+      "en": "Ah, I'm proud again."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 참가상 타면 꿀잼",
+      "en": "🫡 Getting a participation award would be hilarious"
+    },
+    {
+      "type": "hayeon",
+      "ko": "위 학생은 대회를 해보려고 한것만으로 노력이 가상하여 노력이 가상 드립니다",
+      "en": "For simply making the effort to enter the competition, this student is awarded the 'Admirable Effort' award."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 수상 또 없어?",
+      "en": "🫡 No other awards?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "응 아쉽게도..",
+      "en": "Unfortunately, no.."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 상 받은거 말고 또 자랑할 거 있어??",
+      "en": "🫡 Anything else you want to brag about besides winning an award??"
+    },
+    {
+      "type": "hayeon",
+      "ko": "음",
+      "en": "Hmm"
+    },
+    {
+      "type": "hayeon",
+      "ko": "귀여운 내얼굴?",
+      "en": "My cute face?"
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 자랑할거.",
+      "en": "🫡 Something to brag about."
+    },
+    {
+      "type": "hayeon",
+      "ko": "단호하네 쩝..",
+      "en": "You're so decisive, geez.."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 하연아 나중에 노래 커버 같은거도 올려줄 생각 있어요?",
+      "en": "🫡 Hayeon, do you think you might upload song covers or something in the future?"
+    },
+    {
+      "type": "hayeon",
+      "ko": "난 하고싶지이",
+      "en": "I do want to~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "나 하고싶은게 너무 많아서 탈이다 ",
+      "en": "There are so many things I want to do, that's the problem."
+    },
+    {
+      "type": "hayeon",
+      "ko": "내가 불렀으면 좋겠는 노래 가볍게\n추천 ㄱ",
+      "en": "Recommend some songs you'd like me to sing, casually."
+    },
+    {
+      "type": "hayeon",
+      "ko": "ㅇㅋㅇㅌ",
+      "en": "Okay, got it."
+    },
+    {
+      "type": "hayeon",
+      "ko": "고려해보겠으",
+      "en": "I'll think about it."
+    },
+    {
+      "type": "fan",
+      "ko": "🫡 뽀로로 노래가 제일 잘 어울리긴 할듯",
+      "en": "🫡 The Pororo song probably suits you best"
+    },
+    {
+      "type": "hayeon",
+      "ko": "노는게\n젤조아~~",
+      "en": "Playing is\n the best~~"
+    },
+    {
+      "type": "hayeon",
+      "ko": "암튼",
+      "en": "Anyway,"
+    },
+    {
+      "type": "hayeon",
+      "ko": "연습해볼게",
+      "en": "I'll try practicing."
+    },
+    {
+      "type": "hayeon",
+      "ko": "오늘은 이만 잘준비 하러 가볼게….",
+      "en": "I'll go get ready for bed now…."
+    },
+    {
+      "type": "hayeon",
+      "ko": "[missing voice message]",
+      "en": "[missing voice message]"
+    }
+  ]
+}
